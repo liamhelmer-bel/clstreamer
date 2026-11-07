@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "clstreamer",
+  "project_id": "a4609496-c217-435a-b451-ee52cb8b9fc8"
+}
