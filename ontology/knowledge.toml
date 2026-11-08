@@ -1,0 +1,457 @@
+# Typed research evidence graph. Preserve previous results; link corrections explicitly.
+[ontology]
+id = "clstreamer"
+version = 1
+recorded_utc = "2026-11-08T04:00:00Z"
+guide = "ontology/GUIDE.md"
+scope = "Versioned experimental evidence, data provenance, methods, results and limitations; task status belongs in Beads."
+classes = ["Dataset", "Method", "Experiment", "Result", "Finding", "Constraint", "Pipeline", "Environment", "Verification"]
+predicates = ["uses", "evaluates", "derived_from", "compares_with", "constrained_by", "verified_by", "supersedes"]
+evidence_classes = ["design_proposal", "registered_protocol", "measured_comparison", "exploratory_refinement", "data_audit", "operational_observation", "failed_attempt", "automated_checks"]
+evidence_policy = "Observed performance on these splits is not deployment validity. Distinguish held-out comparisons, exploratory reused holdouts, audit observations and software checks."
+
+[[nodes]]
+id = "design"
+type = "Method"
+label = "Frozen decoder classification proposal"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "design_proposal"
+detail = "Freeze decoder blocks, select truncation depth, pool hidden states, fit small heads. Proposed rank-four head and residual OOD scores require comparisons. The prototype does not implement an LLM annotation service, streaming drift adaptation or internal weight editing."
+sources = ["DESIGN.md", "README.md"]
+
+[[nodes]]
+id = "baseline-methods"
+type = "Method"
+label = "Established lexical, encoder and structured classifiers"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "measured_comparison"
+detail = "Word and character TFIDF plus validation-selected logistic regression; frozen MiniLM linear probe and supervised fine-tuning. Supplied tabular logs add train-only path lookup, onehot logistic, decision tree, ExtraTrees and gradient boosting. Use matched labels/splits and explicit preprocessing."
+sources = ["src/clstreamer/benchmark.py", "src/clstreamer/finetune.py", "src/clstreamer/kaggle_benchmark.py"]
+
+[[nodes]]
+id = "feature-pipeline"
+type = "Pipeline"
+label = "Content-keyed frozen features and truncated inference"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "automated_checks"
+detail = "Raw decoder block hooks at depths 6/12/18/24/30; last-real-token and masked mean pooling normalized to unit length. Later blocks physically removed. Cache keys include inputs, model contents, runtime, precision and requested features. Dynamic int8 heads require refitting."
+sources = ["src/clstreamer/features.py", "tests/test_invariants.py"]
+
+[[nodes]]
+id = "evaluation-policy"
+type = "Constraint"
+label = "Matched baselines and validation-only selection"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "registered_protocol"
+detail = "Report all methods and negative outcomes. Original C grid .1/1/10/100; shallowest depth within .01 validation macroF1 of best. Test reuse makes follow-up refinements exploratory. Include raw repeated timing, CPU time and per-class recall; process CPU is not energy. Do not equate improvement over a full decoder with advantage over smaller established methods."
+sources = ["AGENTS.md", "README.md", "src/clstreamer/evaluation.py"]
+
+[[nodes]]
+id = "host-20261107"
+type = "Environment"
+label = "AMD CPU and ROCm experiment environments"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "operational_observation"
+detail = "Ryzen AI MAX+395, Radeon 8060S gfx1151, approximately124GiB unified RAM. CPU torch2.6 and separate ROCm torch2.10/ROCm7.2.4 environments. Four-thread profiles, FP32 and optional BF16/int8. Check dated receipts and current /home/models guidance before reuse; no power measurements."
+sources = ["results/hardware_cpu.json", "requirements.lock", "requirements-rocm.lock", "scripts/setup-rocm.sh"]
+
+[[nodes]]
+id = "datasets-original"
+type = "Dataset"
+label = "BGL, CSIC2010 and selected CLINC intents"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "data_audit"
+detail = "Original user Kaggle URL unavailable at first run. Alternatives: deduplicated BGL sample template-disjoint split, CSIC decoded-request grouping and 12 selected CLINC intents. At most400 training examples,30 per intent. Pinned hashes/revisions and exact splits retained. CSIC is synthetic; CLINC is a selected subset, not the standard full benchmark."
+sources = ["results/input_manifest.json", "src/clstreamer/data.py", "results/REPORT.md"]
+
+[[nodes]]
+id = "first-study-20261107"
+type = "Experiment"
+label = "Initial three-task comparison and refinements"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "measured_comparison"
+detail = "Frozen135M decoder against word/character TFIDF and frozen22M MiniLM; head/depth/pooling/quantization/cascade/fine-tuning/OOD follow-ups. Local one-seed research measurements. Same holdouts reused during refinement; not published benchmark numbers. No general advantage over existing techniques found."
+sources = ["results/REPORT.md", "results/TABLES.md", "results/comparison.csv", "results/run1/results.json"]
+
+[[nodes]]
+id = "bgl-result-20261107"
+type = "Result"
+label = "Six-block mean decoder matches smaller MiniLM on BGL"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "measured_comparison"
+detail = "CPU4 FP32: selected six-block mean decoder macroF1 .973333 at803records/s; MiniLM .973333 at1511/s; wordTFIDF .783616 at119432/s. Full30-block last decoder .728323 at164/s. Truncation helps relative to full decoder but establishes no win over MiniLM. Test has only10 positives and5 templates,712normal rows share one template; uncertainty over event families is large."
+sources = ["results/REPORT.md", "results/comparison.csv", "results/run1/results.json"]
+
+[[nodes]]
+id = "http-result-20261107"
+type = "Result"
+label = "Character model beats initial decoder on HTTP"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "measured_comparison"
+detail = "CPU4 FP32: characterTFIDF macroF1 .789545 at8588/s, MiniLM .643127 at96/s, selected full decoder .722406 at9.68/s. Character model is about887times faster and uses about2490times less CPU per record than decoder. Synthetic requests and near-family overlap limit generalization."
+sources = ["results/REPORT.md", "results/comparison.csv"]
+
+[[nodes]]
+id = "intent-result-20261107"
+type = "Result"
+label = "MiniLM wins selected intent comparison"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "measured_comparison"
+detail = "MiniLM macroF1 .980537 at589/s; characterTFIDF .958196 at28385/s; decoder .902057 at49/s. Decoder neither matches accuracy nor inference speed of smaller encoder. Selected12-intent/one-seed comparison, not full CLINC benchmark."
+sources = ["results/REPORT.md", "results/comparison.csv"]
+
+[[nodes]]
+id = "lowrank-negative-20261107"
+type = "Finding"
+label = "Rank-four head provides no established benefit"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "exploratory_refinement"
+detail = "Factorized UV probe with first-two-class contrastive direction and within-class SVD,100AdamW steps, merged to linear map for inference. Did not improve decoder in original trials. It is still a linear classifier, with an optimization/regularization choice rather than a more expressive inference model."
+sources = ["src/clstreamer/probes.py", "results/run1/results.json", "results/REPORT.md"]
+
+[[nodes]]
+id = "quantization-20261107"
+type = "Result"
+label = "Int8 needs matching representation refit"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "exploratory_refinement"
+detail = "Refitted int8 BGL decoder restores .973333 macroF1 at2720/s versus .6639 with reused float head; HTTP/CLINC decoder degrade. MiniLM int8 CLINC about.98062 at2162/s. Speed gains are workload dependent and do not establish a universal decoder advantage. GPU BF16 also profiled separately."
+sources = ["results/comparison.csv", "results/REPORT.md", "results/profiles.log"]
+
+[[nodes]]
+id = "finetune-20261107"
+type = "Result"
+label = "Supervised MiniLM fine-tuning baseline"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "exploratory_refinement"
+detail = "Validation selects epoch0 for BGL and intents,epoch8 for HTTP. HTTP macroF1 .73305 remains below characterTFIDF .789545. Full encoder training tried,not only frozen comparisons. Epoch0 eligible to avoid reporting a forced degradation."
+sources = ["src/clstreamer/finetune.py", "results/REPORT.md", "results/comparison.csv"]
+
+[[nodes]]
+id = "http-long-input-20261107"
+type = "Result"
+label = "Longer and decoded HTTP serialization helps modestly"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "exploratory_refinement"
+detail = "Raw256-token decoder macroF1 about.77727; URL-decoded256 about.7780. Truncation falls below1% from about39%, but slower and still below lexical baseline. Follow-up reused the same test."
+sources = ["results/http_refinements.json", "src/clstreamer/refine_http.py", "results/REPORT.md"]
+
+[[nodes]]
+id = "cascade-negative-20261107"
+type = "Finding"
+label = "Cascade costs fail to transfer reliably"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "exploratory_refinement"
+detail = "BGL routed99.86%of test despite validation routing budgets; confidence distribution shifted. HTTP25percent cascade macroF1 about.795245 is exploratory,CLINC remains belowMiniLM. Validation route fraction is not a bound on deployment compute."
+sources = ["results/run1/results.json", "results/REPORT.md"]
+
+[[nodes]]
+id = "ood-negative-20261107"
+type = "Finding"
+label = "Encoder confidence beats decoder PCA OOD"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "exploratory_refinement"
+detail = "MiniLM confidence AUROC .97964, character confidence .969, decoderPCA95 .87997 andrank4 .7677. At approximately95%ID acceptance MiniLM OOSrecall84.33% versus decoderPCA36.67%. Residual novelty is not automatically useful OOD detection."
+sources = ["results/ood_baselines.json", "results/REPORT.md"]
+
+[[nodes]]
+id = "calibration-shift-20261107"
+type = "Finding"
+label = "BGL threshold tuning reveals severe template shift"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "exploratory_refinement"
+detail = "Validation-tuned word/decoder thresholds cause over690false positives on test; character validation-maxF1 threshold gives10TP2FP macroF1 .95384; MiniLM default gives9TP0FP .97333. One validation negative template does not certify a low false-positive rate."
+sources = ["results/bgl_calibration.json", "results/REPORT.md"]
+
+[[nodes]]
+id = "verification-original"
+type = "Verification"
+label = "Original implementation and source checks"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "automated_checks"
+detail = "Archived receipts:CPU8passed2skipped;ROCm10passed. Compilation/shell/hash/smoke checks,profiler completion and source manifests recorded. Ripwire found27new-symbol findings and0existing regressions. Test-gate selected0because initial source was untracked; not coverage proof. Later CPU rerun8passed2skipped before initial commit."
+sources = ["results/verification.json", "results/code_manifest.json", "results/tests.log", "results/tests-rocm.log"]
+
+[[nodes]]
+id = "kaggle-dataset-20261108"
+type = "Dataset"
+label = "User-supplied six-million-row cybersecurity CSV"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "data_audit"
+detail = "archive.zip SHA2566573e4201ae23e19a920fba2527f379def261f6d868c44377113d61ac576e99f;874358689uncompressed bytes.6000000rows:5517611benign,360883suspicious,121506malicious;no missing fields.228request paths with exactly one label each. Only5useragents and7protocols; suspicious/malicious query suffixes strongly encode labels. Synthetic-pattern-like data; independent real-world attack labels not verified. Raw archive and sampled data remain ignored locally. Audit retains CSV hash,all path/label counts and exact sampled source row IDs."
+sources = ["results/kaggle-20261108/data_audit.json", "src/clstreamer/kaggle_data.py"]
+
+[[nodes]]
+id = "kaggle-protocol-20261108"
+type = "Experiment"
+label = "Chronological and unseen-path baseline comparison"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "registered_protocol"
+detail = "Registered after schema/label audit, before fitting. TrainJan-Aug2024,validationSep-Oct,testNov-Dec;800/class balanced train,3000natural validation,6000natural chronological test,3000natural unseen-path stress. SHA256(path)mod5==0 reserved from train/validation. Exact serialized inputs deduplicated and cross-split overlaps removed before fitting. Holdout class mix differs and paths share query tokens,so not unseen-family evaluation. Labels,IPs,timestamps excluded from model input;action may be postdecision. Planned last/mean depth selection,rank4,360-label subset andpath-only refinement."
+sources = ["results/kaggle-20261108/protocol.json", "results/kaggle-20261108/data_audit.json", "src/clstreamer/kaggle_benchmark.py"]
+
+[[nodes]]
+id = "kaggle-preparation-correction-20261108"
+type = "Finding"
+label = "Cross-time serialized duplicates rejected before fitting"
+recorded_utc = "2026-11-08T04:00:00Z"
+evidence = "failed_attempt"
+detail = "Initial preparation rejected train/test serialized-input overlaps even though source row IDs and dates were distinct. Deterministic oversampling followed by exact-text deduplication against earlier splits restored requested sample counts. Failed preparation traceback preserved; no model was fit to the rejected splits."
+sources = ["results/kaggle-20261108/prepare-attempt1.log", "results/kaggle-20261108/prepare.log", "src/clstreamer/kaggle_data.py"]
+
+[[edges]]
+subject = "first-study-20261107"
+predicate = "uses"
+object = "datasets-original"
+
+[[edges]]
+subject = "first-study-20261107"
+predicate = "evaluates"
+object = "design"
+
+[[edges]]
+subject = "first-study-20261107"
+predicate = "compares_with"
+object = "baseline-methods"
+
+[[edges]]
+subject = "first-study-20261107"
+predicate = "constrained_by"
+object = "evaluation-policy"
+
+[[edges]]
+subject = "first-study-20261107"
+predicate = "uses"
+object = "host-20261107"
+
+[[edges]]
+subject = "bgl-result-20261107"
+predicate = "derived_from"
+object = "first-study-20261107"
+
+[[edges]]
+subject = "http-result-20261107"
+predicate = "derived_from"
+object = "first-study-20261107"
+
+[[edges]]
+subject = "intent-result-20261107"
+predicate = "derived_from"
+object = "first-study-20261107"
+
+[[edges]]
+subject = "lowrank-negative-20261107"
+predicate = "derived_from"
+object = "first-study-20261107"
+
+[[edges]]
+subject = "quantization-20261107"
+predicate = "derived_from"
+object = "first-study-20261107"
+
+[[edges]]
+subject = "finetune-20261107"
+predicate = "derived_from"
+object = "first-study-20261107"
+
+[[edges]]
+subject = "http-long-input-20261107"
+predicate = "derived_from"
+object = "first-study-20261107"
+
+[[edges]]
+subject = "cascade-negative-20261107"
+predicate = "derived_from"
+object = "first-study-20261107"
+
+[[edges]]
+subject = "ood-negative-20261107"
+predicate = "derived_from"
+object = "first-study-20261107"
+
+[[edges]]
+subject = "calibration-shift-20261107"
+predicate = "derived_from"
+object = "first-study-20261107"
+
+[[edges]]
+subject = "first-study-20261107"
+predicate = "verified_by"
+object = "verification-original"
+
+[[edges]]
+subject = "kaggle-protocol-20261108"
+predicate = "uses"
+object = "kaggle-dataset-20261108"
+
+[[edges]]
+subject = "kaggle-protocol-20261108"
+predicate = "evaluates"
+object = "design"
+
+[[edges]]
+subject = "kaggle-protocol-20261108"
+predicate = "compares_with"
+object = "baseline-methods"
+
+[[edges]]
+subject = "kaggle-protocol-20261108"
+predicate = "constrained_by"
+object = "evaluation-policy"
+
+[[edges]]
+subject = "kaggle-preparation-correction-20261108"
+predicate = "derived_from"
+object = "kaggle-protocol-20261108"
+
+[[nodes]]
+id = "kaggle-study-20261108"
+type = "Experiment"
+label = "Supplied archive matched-baseline comparison"
+recorded_utc = "2026-11-08T04:17:21.062908+00:00"
+evidence = "measured_comparison"
+detail = "Chronological train/validation/test with an extra path-reservation stress split. Matched 2400 balanced training rows,3000 validation,6000 chronological test,3000 reserved test. Existing techniques include word/char TFIDF,MiniLM,onehot linear,decision tree,ExtraTrees,gradient boosting and train-only lookup. Frozen full30-block and selected decoder controls,rank4,360-label,path-only and arithmetic refinements. One split/seed,local research measurements."
+sources = ["results/kaggle-20261108/protocol.json", "results/kaggle-20261108/refinement_protocol.json", "src/clstreamer/kaggle_benchmark.py"]
+
+[[nodes]]
+id = "kaggle-main-result-20261108"
+type = "Result"
+label = "Specific reserved-path advantage with a substantial baseline caveat"
+recorded_utc = "2026-11-08T04:17:21.062908+00:00"
+evidence = "measured_comparison"
+detail = "Full-field validation-selected24-block last-token decoder: chronological macroF1 .98406277,reserved1.0; character TFIDF .99804059/.84303479; frozen MiniLM .95485039/.61778304. Full30-block last decoder1.0/.86557928. Same inputs/labels within each comparison. Onehot/tree familiar-path scores do not transfer to reserved paths. This is a known-query-token recombination stress test,not unseen attack-family evidence or a general replacement for established methods."
+sources = ["results/kaggle-20261108/measurements/decoder_refined.json", "results/kaggle-20261108/measurements/tfidf_char.json", "results/kaggle-20261108/measurements/minilm.json", "results/kaggle-20261108/measurements/decoder_full_last.json"]
+
+[[nodes]]
+id = "kaggle-query-rule-20261108"
+type = "Finding"
+label = "Training-derived query lookup matches perfect neural scores"
+recorded_utc = "2026-11-08T04:17:21.062908+00:00"
+evidence = "exploratory_refinement"
+detail = "All6M rows have one label per query suffix; only12 suffixes exist. Audit-inspired baseline splits path at first question mark and learns majority label per suffix using only training labels. All12 observed in training; unknown defaults benign. Chronological and reserved accuracy/macroF1 all1.0. Exact full-path lookup fails on reserved paths. This demonstrates dataset simplicity and defeats a claim of advantage over a task-specific baseline; rule was inspired by full-data audit,not a blind discovery."
+sources = ["results/kaggle-20261108/data_audit.json", "results/kaggle-20261108/measurements/query_lookup.json", "results/kaggle-20261108/measurements/path_lookup.json", "results/kaggle-20261108/refinement_protocol.json"]
+
+[[nodes]]
+id = "kaggle-compact-20261108"
+type = "Result"
+label = "Compact inputs help selected last pooling but aggressive truncation fails"
+recorded_utc = "2026-11-08T04:17:21.062908+00:00"
+evidence = "exploratory_refinement"
+detail = "Path-only18-block last-token decoder,full30-block andrank4 each score1.0 macroF1 on both sets. Path-only6-block mean selected within .01 validation tolerance scores.99810133 chronological but only.68764141 reserved. MiniLM path1.0/.64671430; char path1.0/.10018138. Input simplification and tolerance-based validation selection do not guarantee shift robustness. No test-selected model substituted into the primary full-field comparison."
+sources = ["results/kaggle-20261108/measurements/decoder_initial_path.json", "results/kaggle-20261108/measurements/decoder_refined_path.json", "results/kaggle-20261108/measurements/decoder_lowrank4_path.json", "results/kaggle-20261108/measurements/tfidf_char_path.json", "results/kaggle-20261108/layer_sweep_path.json"]
+
+[[nodes]]
+id = "kaggle-small-budget-20261108"
+type = "Result"
+label = "360 training labels with explicit validation-budget dependence"
+recorded_utc = "2026-11-08T04:17:21.062908+00:00"
+evidence = "exploratory_refinement"
+detail = "Nested120/class training subset. Independently reselected decoder depth/pooling/C gets.99031926 chronological and.96546106 reserved macroF1; char .85082076/.44988664; MiniLM .87136882/.60637414. All still use3000 validation labels. Initial subset row reused2400-label-selected depth; corrected interpretation and independent reselection retained,not overwritten. Same holdouts reused,so not confirmed sample-efficiency superiority on a fresh evaluation."
+sources = ["results/kaggle-20261108/measurements/decoder_360_reselected.json", "results/kaggle-20261108/measurements/tfidf_char_360labels.json", "results/kaggle-20261108/measurements/minilm_360_reselected.json", "results/kaggle-20261108/layer_sweep_360.json", "results/kaggle-20261108/evidence_corrections.json"]
+
+[[nodes]]
+id = "kaggle-rank4-20261108"
+type = "Result"
+label = "Rank4 helps one selected configuration but not uniformly"
+recorded_utc = "2026-11-08T04:17:21.062908+00:00"
+evidence = "exploratory_refinement"
+detail = "Full-field rank4 at24 last scores.96454186 chronological/.88647270 reserved macroF1,below ordinary24-block head .98406277/1.0. Path18-block rank4 and ordinary both1.0/1.0. Full-field rank4 timer initially inherited ordinary head time and was removed; corrected future code independently times rank4. Predictive scores unchanged."
+sources = ["results/kaggle-20261108/measurements/decoder_lowrank4.json", "results/kaggle-20261108/measurements/decoder_lowrank4_path.json", "results/kaggle-20261108/evidence_corrections.json"]
+
+[[nodes]]
+id = "kaggle-controls-20261108"
+type = "Result"
+label = "Negative controls and familiar-path memorization"
+recorded_utc = "2026-11-08T04:17:21.062908+00:00"
+evidence = "measured_comparison"
+detail = "Majority chronological macroF1 .31847725 despite91.47% accuracy; reserved .32425954 despite94.7% accuracy. Shuffled-training-label char control and no-path tree retained. No-path tree .43491263/.40824883 macroF1. Exact path lookup .99440915/.32425954; structured onehot/tree methods fail on reserved paths. Class imbalance and deterministic patterns make raw accuracy insufficient."
+sources = ["results/kaggle-20261108/measurements/majority.json", "results/kaggle-20261108/measurements/shuffled_labels_control.json", "results/kaggle-20261108/measurements/no_path_control.json", "results/kaggle-20261108/measurements/onehot_linear.json"]
+
+[[nodes]]
+id = "kaggle-metadata-corrections-20261108"
+type = "Verification"
+label = "Timing, environment and label-budget corrections"
+recorded_utc = "2026-11-08T04:17:21.062908+00:00"
+evidence = "automated_checks"
+detail = "Full-field rank4 inherited timer removed; original stage environment.json overwritten,so per-profile environment receipts authoritative and future runner uses per-stage files. First360 subset reused2400-selected depth; independent360-only reselection added. FP32 full-test neural scores are harvested predictions with fresh128-row inference agreement; int8/BF16 scores use fresh6000 chronological plus3000 reserved rows with refitted heads. Added18-block compact CPU profile after observing scores,without changing registered predictive grids."
+sources = ["results/kaggle-20261108/evidence_corrections.json", "src/clstreamer/kaggle_profile.py"]
+
+[[edges]]
+subject = "kaggle-study-20261108"
+predicate = "uses"
+object = "kaggle-dataset-20261108"
+
+[[edges]]
+subject = "kaggle-study-20261108"
+predicate = "uses"
+object = "kaggle-protocol-20261108"
+
+[[edges]]
+subject = "kaggle-study-20261108"
+predicate = "derived_from"
+object = "first-study-20261107"
+
+[[edges]]
+subject = "kaggle-study-20261108"
+predicate = "evaluates"
+object = "design"
+
+[[edges]]
+subject = "kaggle-study-20261108"
+predicate = "compares_with"
+object = "baseline-methods"
+
+[[edges]]
+subject = "kaggle-study-20261108"
+predicate = "constrained_by"
+object = "evaluation-policy"
+
+[[edges]]
+subject = "kaggle-main-result-20261108"
+predicate = "derived_from"
+object = "kaggle-study-20261108"
+
+[[edges]]
+subject = "kaggle-query-rule-20261108"
+predicate = "derived_from"
+object = "kaggle-study-20261108"
+
+[[edges]]
+subject = "kaggle-compact-20261108"
+predicate = "derived_from"
+object = "kaggle-study-20261108"
+
+[[edges]]
+subject = "kaggle-small-budget-20261108"
+predicate = "derived_from"
+object = "kaggle-study-20261108"
+
+[[edges]]
+subject = "kaggle-rank4-20261108"
+predicate = "derived_from"
+object = "kaggle-study-20261108"
+
+[[edges]]
+subject = "kaggle-controls-20261108"
+predicate = "derived_from"
+object = "kaggle-study-20261108"
+
+[[edges]]
+subject = "kaggle-metadata-corrections-20261108"
+predicate = "derived_from"
+object = "kaggle-study-20261108"
+
+[[edges]]
+subject = "kaggle-main-result-20261108"
+predicate = "constrained_by"
+object = "kaggle-query-rule-20261108"
+
+[[edges]]
+subject = "kaggle-small-budget-20261108"
+predicate = "verified_by"
+object = "kaggle-metadata-corrections-20261108"
+
+[[edges]]
+subject = "kaggle-rank4-20261108"
+predicate = "verified_by"
+object = "kaggle-metadata-corrections-20261108"

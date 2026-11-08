@@ -64,3 +64,11 @@
 # Secret keys (stored in this file but prefer env vars to avoid git exposure):
 # - linear.api_key  → use LINEAR_API_KEY env var instead
 # - github.token    → use GITHUB_TOKEN env var instead
+
+# This existing project retains its original embedded database.
+# Global shared-server defaults apply to new projects; do not silently switch stores.
+dolt:
+    mode: embedded
+    shared-server: false
+sync:
+    remote: "git+https://github.com/liamhelmer-bel/clstreamer.git"
