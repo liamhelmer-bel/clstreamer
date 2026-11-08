@@ -1,0 +1,49 @@
+{
+  "recorded_utc": "2026-11-08T04:29:43.027296+00:00",
+  "status": "passed",
+  "cpu_tests": {
+    "command": "OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 .venv/bin/python -m pytest -q",
+    "passed": 12,
+    "skipped": 2,
+    "skip_reason": "CPU environment has no GPU backend",
+    "source": "tests-cpu.log"
+  },
+  "rocm_tests": {
+    "command": "OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 .venv-rocm/bin/python -m pytest -q",
+    "passed": 14,
+    "warnings": 1,
+    "warning": "AMD experimental memory-efficient attention; suite passes",
+    "source": "tests-rocm.log"
+  },
+  "evidence_integrity": {
+    "recorded_utc": "2026-11-08T04:28:52.171934+00:00",
+    "status": "passed",
+    "split_fingerprints_and_invariants": 4,
+    "prediction_files_reconciled": 29,
+    "profiles_checked": 20,
+    "checks": "Exact sampled JSONL hashes/row IDs/class counts; no source-row/text overlap; chronology; reserved-path separation; serialized inputs; normalized finite probabilities; independent score recomputation; raw timing trials; FP32 CPU spot agreement; int8/BF16 full-test score recomputation.",
+    "limits": "Software/evidence integrity checks, not independent ground truth or unseen-family validation."
+  },
+  "syntax_checks": {
+    "python_compileall": "passed",
+    "bash_n": "passed",
+    "git_diff_check": "passed"
+  },
+  "ontology": {
+    "nodes": 33,
+    "edges": 44,
+    "validation": "passed",
+    "source": "ontology-validation.log"
+  },
+  "static_review": {
+    "original_review": "code_review.md",
+    "final_quality_deltas": "All three scoped final deltas gating=0; compare intermediate c916a45. Earlier full-change tool misattributes same-name symbols; retained and manually assessed, not a claim of zero new structural debt."
+  },
+  "limitations": [
+    "Single split and seed; synthetic-style12-suffix label grammar; query feature selected after full-data audit.",
+    "Exploratory compact,subset and arithmetic studies reuse holdouts.360 training labels still use3000 validation labels.",
+    "FP32 neural full-test harvest scores checked against fresh128-row inference; int8/BF16 full9000-row predictions independently recomputed.",
+    "RSS measured during warm inference in scientific/PyTorch harness; no lifetime peak or energy claim.",
+    "Models,archive,sampled input rows and caches ignored; archive/checkpoint hashes and exact split row IDs retained."
+  ]
+}

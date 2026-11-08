@@ -1,0 +1,10 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+[{"method": "minilm", "split": "test", "accuracy": 0.994, "macro_f1": 0.9548503878961269}, {"method": "minilm", "split": "unseen", "accuracy": 0.642, "macro_f1": 0.617783041182194}]
+[{"method": "minilm_360labels", "split": "test", "accuracy": 0.9758333333333333, "macro_f1": 0.8713688226886389}, {"method": "minilm_360labels", "split": "unseen", "accuracy": 0.6406666666666667, "macro_f1": 0.6063741391669747}]
+[{"method": "decoder_lowrank4", "split": "test", "accuracy": 0.9956666666666667, "macro_f1": 0.9645418569254186}, {"method": "decoder_lowrank4", "split": "unseen", "accuracy": 0.9796666666666667, "macro_f1": 0.8864727029110591}]
+[{"method": "decoder_full_last", "split": "test", "accuracy": 1.0, "macro_f1": 1.0}, {"method": "decoder_full_last", "split": "unseen", "accuracy": 0.9736666666666667, "macro_f1": 0.8655792829726745}]
+[{"method": "decoder_initial", "split": "test", "accuracy": 0.9981666666666666, "macro_f1": 0.984062765795746}, {"method": "decoder_initial", "split": "unseen", "accuracy": 1.0, "macro_f1": 1.0}]
+[{"method": "decoder_refined", "split": "test", "accuracy": 0.9981666666666666, "macro_f1": 0.984062765795746}, {"method": "decoder_refined", "split": "unseen", "accuracy": 1.0, "macro_f1": 1.0}]
+[{"method": "decoder_refined_360labels", "split": "test", "accuracy": 0.9991666666666666, "macro_f1": 0.9903192565491553}, {"method": "decoder_refined_360labels", "split": "unseen", "accuracy": 0.9973333333333333, "macro_f1": 0.9654610622352559}]

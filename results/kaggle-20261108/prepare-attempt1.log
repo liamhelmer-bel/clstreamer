@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/openclaw/repos/clstreamer/src/clstreamer/kaggle_data.py", line 123, in <module>
+    prepare()
+  File "/home/openclaw/repos/clstreamer/src/clstreamer/kaggle_data.py", line 87, in prepare
+    validate_parts(parts)
+  File "/home/openclaw/repos/clstreamer/src/clstreamer/kaggle_data.py", line 105, in validate_parts
+    raise ValueError(f'Overlapping rows or serialized inputs: {name}')
+ValueError: Overlapping rows or serialized inputs: test

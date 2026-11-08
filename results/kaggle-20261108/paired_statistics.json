@@ -1,0 +1,80 @@
+[
+  {
+    "comparison": "decoder_refined minus tfidf_char",
+    "split": "test",
+    "paired_row_delta_f1_ci95": [
+      -0.02423137078427122,
+      -0.0043099701965661425
+    ],
+    "paired_path_cluster_delta_f1_ci95": [
+      -0.04746167370860064,
+      0.001309791169298785
+    ],
+    "note": "1000 replicates, seed 42; conditional on this synthetic pattern inventory, not unseen attack-family uncertainty."
+  },
+  {
+    "comparison": "decoder_refined minus tfidf_char",
+    "split": "unseen",
+    "paired_row_delta_f1_ci95": [
+      0.12607669932537044,
+      0.18981613128866082
+    ],
+    "paired_path_cluster_delta_f1_ci95": [
+      0.007329582102374236,
+      0.33044446566851937
+    ],
+    "note": "1000 replicates, seed 42; conditional on this synthetic pattern inventory, not unseen attack-family uncertainty."
+  },
+  {
+    "comparison": "decoder_refined minus minilm",
+    "split": "test",
+    "paired_row_delta_f1_ci95": [
+      0.014307863420045738,
+      0.04613541716091201
+    ],
+    "paired_path_cluster_delta_f1_ci95": [
+      0.0,
+      0.07183414398741873
+    ],
+    "note": "1000 replicates, seed 42; conditional on this synthetic pattern inventory, not unseen attack-family uncertainty."
+  },
+  {
+    "comparison": "decoder_refined minus minilm",
+    "split": "unseen",
+    "paired_row_delta_f1_ci95": [
+      0.3717681448638446,
+      0.39247092800265937
+    ],
+    "paired_path_cluster_delta_f1_ci95": [
+      0.02684188026932427,
+      0.599352378992615
+    ],
+    "note": "1000 replicates, seed 42; conditional on this synthetic pattern inventory, not unseen attack-family uncertainty."
+  },
+  {
+    "comparison": "decoder_refined minus decoder_full_last",
+    "split": "test",
+    "paired_row_delta_f1_ci95": [
+      -0.025760679362280946,
+      -0.007245096878987803
+    ],
+    "paired_path_cluster_delta_f1_ci95": [
+      -0.05307203374485444,
+      0.0
+    ],
+    "note": "1000 replicates, seed 42; conditional on this synthetic pattern inventory, not unseen attack-family uncertainty."
+  },
+  {
+    "comparison": "decoder_refined minus decoder_full_last",
+    "split": "unseen",
+    "paired_row_delta_f1_ci95": [
+      0.10775003338338567,
+      0.16257265541330118
+    ],
+    "paired_path_cluster_delta_f1_ci95": [
+      0.0,
+      0.24979901297102644
+    ],
+    "note": "1000 replicates, seed 42; conditional on this synthetic pattern inventory, not unseen attack-family uncertainty."
+  }
+]

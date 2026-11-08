@@ -1,5 +1,9 @@
 # Prototype evaluation
 
+**Follow-up:** [The supplied six-million-row cyber-log study](kaggle-20261108/REPORT.md)
+adds structured classifiers, reserved-path testing and fresh CPU/GPU profiles.
+The original measurements below remain the evidence for these three tasks.
+
 The design produces useful classifiers, but these experiments do **not** show a
 general advantage over established methods. Its strongest result is a six-block,
 mean-pooled decoder on BGL logs. A much smaller frozen MiniLM matches that result

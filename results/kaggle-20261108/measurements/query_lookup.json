@@ -1,0 +1,120 @@
+[
+  {
+    "method": "query_lookup",
+    "split": "test",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "log_loss": 2.220446049250313e-16,
+    "classes": {
+      "benign": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5488.0
+      },
+      "suspicious": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 400.0
+      },
+      "malicious": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 112.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6000.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6000.0
+      }
+    },
+    "confusion": [
+      [
+        5488,
+        0,
+        0
+      ],
+      [
+        0,
+        400,
+        0
+      ],
+      [
+        0,
+        0,
+        112
+      ]
+    ],
+    "note": "Exploratory audit-inspired feature engineering; labels learned from training only.",
+    "training_suffix_count": 12
+  },
+  {
+    "method": "query_lookup",
+    "split": "unseen",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "log_loss": 2.220446049250313e-16,
+    "classes": {
+      "benign": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2841.0
+      },
+      "suspicious": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 62.0
+      },
+      "malicious": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 97.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3000.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3000.0
+      }
+    },
+    "confusion": [
+      [
+        2841,
+        0,
+        0
+      ],
+      [
+        0,
+        62,
+        0
+      ],
+      [
+        0,
+        0,
+        97
+      ]
+    ],
+    "note": "Exploratory audit-inspired feature engineering; labels learned from training only.",
+    "training_suffix_count": 12
+  }
+]

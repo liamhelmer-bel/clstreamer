@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "encoder",
+    "depth": 0,
+    "pooling": "mean",
+    "val_f1": 0.8632881734923443,
+    "C": 100.0
+  },
+  {
+    "kind": "decoder",
+    "depth": 6,
+    "pooling": "last",
+    "val_f1": 0.9162346152112167,
+    "C": 10.0
+  },
+  {
+    "kind": "decoder",
+    "depth": 6,
+    "pooling": "mean",
+    "val_f1": 0.7895466673244451,
+    "C": 100.0
+  },
+  {
+    "kind": "decoder",
+    "depth": 12,
+    "pooling": "last",
+    "val_f1": 0.9162346152112167,
+    "C": 10.0
+  },
+  {
+    "kind": "decoder",
+    "depth": 12,
+    "pooling": "mean",
+    "val_f1": 0.6337042790907009,
+    "C": 100.0
+  },
+  {
+    "kind": "decoder",
+    "depth": 18,
+    "pooling": "last",
+    "val_f1": 0.9162346152112167,
+    "C": 10.0
+  },
+  {
+    "kind": "decoder",
+    "depth": 18,
+    "pooling": "mean",
+    "val_f1": 0.6192795275824968,
+    "C": 100.0
+  },
+  {
+    "kind": "decoder",
+    "depth": 24,
+    "pooling": "last",
+    "val_f1": 0.9894045348590802,
+    "C": 1.0
+  },
+  {
+    "kind": "decoder",
+    "depth": 24,
+    "pooling": "mean",
+    "val_f1": 0.5889154558700835,
+    "C": 100.0
+  },
+  {
+    "kind": "decoder",
+    "depth": 30,
+    "pooling": "last",
+    "val_f1": 0.9387377529848951,
+    "C": 100.0
+  },
+  {
+    "kind": "decoder",
+    "depth": 30,
+    "pooling": "mean",
+    "val_f1": 0.6045864707931595,
+    "C": 100.0
+  }
+]

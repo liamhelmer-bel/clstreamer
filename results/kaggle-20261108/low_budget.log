@@ -1,0 +1,3 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[{"method": "minilm_360_reselected", "split": "test", "accuracy": 0.9758333333333333, "macro_f1": 0.8713688226886389}, {"method": "minilm_360_reselected", "split": "unseen", "accuracy": 0.6406666666666667, "macro_f1": 0.6063741391669747}]
+[{"method": "decoder_360_reselected", "split": "test", "accuracy": 0.9991666666666666, "macro_f1": 0.9903192565491553}, {"method": "decoder_360_reselected", "split": "unseen", "accuracy": 0.9973333333333333, "macro_f1": 0.9654610622352559}]

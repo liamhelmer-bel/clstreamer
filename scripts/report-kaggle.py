@@ -43,7 +43,7 @@ def paired_statistics(parts):
             rows.append({'comparison': f'decoder_refined minus {opponent}', 'split': split,
                          'paired_row_delta_f1_ci95': paired_interval(y, pa, pb, np.arange(len(y))),
                          'paired_path_cluster_delta_f1_ci95': paired_interval(y, pa, pb, parts[split].request_path),
-                         'note': '1000 replicates, seed42; conditional on this synthetic pattern inventory, not unseen attack-family uncertainty.'})
+                         'note': '1000 replicates, seed 42; conditional on this synthetic pattern inventory, not unseen attack-family uncertainty.'})
     (RUN / 'paired_statistics.json').write_text(json.dumps(rows, indent=2))
     return rows
 
@@ -128,7 +128,7 @@ def main():
         lines.append(f'| {method} | {a.accuracy:.2%} | {a.macro_f1:.2%} | {b.accuracy:.2%} | {b.macro_f1:.2%} |')
     lines += ['', 'The query lookup is an **exploratory, audit-inspired feature engineering baseline**, registered '
         'separately before fitting. It maps the substring after `?` to its training-majority label; unknown suffixes default '
-        'to benign. All 12 suffixes occur in training. It neither uses test labels nor hardcodes threat words. '
+        'to benign. All 12 suffixes occur in training. The mapping uses training labels and does not hardcode threat words. '
         'The full-data audit confirmed its sufficiency before the test, so treat it as evidence that the dataset is simple, '
         'not a blind discovery of a real detection rule. Exact full-path lookup cannot generalize to reserved paths.', '',
         'The shuffled-label control and no-path tree are retained, including their poor results. '
@@ -136,24 +136,24 @@ def main():
         'All per-class precision/recall/F1, confusion matrices and log loss are in '
         '[measurements/](measurements/); per-row predictions and split row IDs permit independent checks.', '',
         '## Speed, CPU and memory', '',
-        'Fresh process per method, four CPU threads, raw-record input, inference batch32, fixed shuffled128-row workload, '
-        'five trials of at least0.2s each and32 singleton latency samples. Includes DataFrame/field serialization, '
+        'Fresh process per method, four CPU threads, raw-record input, inference batch 32, fixed shuffled 128-row workload, '
+        'five trials of at least 0.2 s each and 32 singleton latency samples. Includes DataFrame/field serialization, '
         'tokenization, pooling and classification; excludes loading and training. Non-neural models get raw fields directly. '
         'The host also runs unrelated workloads; raw timings and load averages are retained. '
-        'CPU% is relative to one core; CPU milliseconds are summed process CPU time, not energy.', '',
+        'Conventional pipelines use their native fitted numeric types. CPU% is relative to one core; CPU milliseconds are summed process CPU time, not energy.', '',
         '| Method / arithmetic | Device | Records/s | CPU ms/record | CPU % | Single p50 / p95 ms | Model MiB | Warm peak RSS MiB |',
         '| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |']
     for _, r in profiles.iterrows():
-        lines.append(f'| {r.method} / {r.variant} | {r.device} | {r.records_per_second:,.1f} | '
+        lines.append(f'| {r.method} / {r.arithmetic} | {r.device} | {r.records_per_second:,.1f} | '
                      f'{r.cpu_ms_per_record:.3f} | {r.cpu_percent_one_core:.1f} | {r.single_p50_ms:.3f} / '
                      f'{r.single_p95_ms:.3f} | {r.model_mib:.3f} | {r.process_peak_rss_mib:,.1f} |')
     lines += ['', '![F1 against CPU throughput](comparison.png)', '',
         'RSS is sampled during warm inference, not a lifetime/loading peak. Baseline RSS is after data loading and artifact unpickling; '
         'the Python/scientific/PyTorch harness is included even for lexical methods. Profiles retain baseline and incremental RSS, '
         'which are not minimum standalone deployment requirements. Model MiB is neural parameter storage or conventional serialized artifact size, '
-        'not total working memory. No power or energy measurement was made. FP32 neural quality uses full6,000-row harvest predictions '
-        'with fresh128-row agreement and probability errors retained. Int8/BF16 use matching refitted heads and fresh full6,000-row chronological plus3,000-row reserved-path accuracy.', '',
-        'Feature harvesting plus model loading took about26.4s for MiniLM and226.9s for the full-field decoder on ROCm FP32. '
+        'not total working memory. No power or energy measurement was made. FP32 neural quality uses full 6,000-row harvest predictions '
+        'with fresh 128-row agreement and probability errors retained. Int8/BF16 use matching refitted heads and fresh full 6,000-row chronological plus 3,000-row reserved-path accuracy.', '',
+        'Feature harvesting plus model loading took about 26.4 s for MiniLM and 226.9 s for the full-field decoder on ROCm FP32. '
         'These costs are separate from the subsecond ordinary-head fits and warm throughput; cache hits are not cold-training timings. '
         'Conventional `fit_and_predict_wall_s` includes fitting and both evaluation predictions; it is not a pure training timer.', '',
         '## Refinements and smaller training budgets', '',
@@ -164,27 +164,35 @@ def main():
         rows = metrics[metrics.method == method].set_index('split')
         if len(rows):
             lines.append(f"| {method} | {rows.loc['test'].macro_f1:.2%} | {rows.loc['unseen'].macro_f1:.2%} |")
-    lines += ['', 'Mean-pooling search selected the same24-block last-token decoder as the initial search: no gain. '
-        'The full30-block decoder is perfect on familiar paths but worse on reserved paths. '
-        'Low-rank4 is reported separately and does not automatically improve generalization.', '',
-        'With path-only input, the last-token search selected18 blocks and achieved100% macro F1 on both sets. '
-        'Allowing mean pooling selected6 blocks within the validation tolerance, but reserved-path F1 fell to68.76%. '
-        'The path-only30-block and rank4 controls also scored100% on both sets. These results support a compact-input '
-        'cost reduction with18 blocks; they do not validate the more aggressive6-block selection. '
+    lines += ['', 'Mean-pooling search selected the same 24-block last-token decoder as the initial search: no gain. '
+        'The full 30-block decoder is perfect on familiar paths but worse on reserved paths. '
+        'The rank-four head is reported separately and does not automatically improve generalization.', '',
+        'With path-only input, the last-token search selected 18 blocks and achieved 100% macro F1 on both sets. '
+        'Allowing mean pooling selected 6 blocks within the validation tolerance, but reserved-path F1 fell to 68.76%. '
+        'The path-only 30-block and rank-four controls also scored 100% on both sets. These results support a compact-input '
+        'cost reduction with 18 blocks; they do not validate the more aggressive 6-block selection. '
         'The 18-block profile was added to measure that registered variant after its accuracy result was observed.', '',
-        'The first360-label decoder head reused the depth selected with2,400 labels; it is explicitly marked '
+        'The first 360-label decoder head reused the depth selected with 2,400 labels; it is explicitly marked '
         'as a dependent subset experiment. `decoder_360_reselected` independently repeats the original depth/pooling/C '
-        'selection using only the nested120/class training subset and unchanged validation labels. '
-        'Validation still has3,000 labels; these are not360-total-label studies. Compact inputs and subset studies '
+        'selection using only the nested 120/class training subset and unchanged validation labels. '
+        'Validation still has 3,000 labels; these are not 360-total-label studies. Compact inputs and subset studies '
         'reuse previously inspected holdouts and are exploratory. Path-only lexical inputs can fail sharply on held-out '
         'benign paths, despite perfect familiar-path scores: input simplification does not guarantee robustness.', '',
         '| Quantized/refitted variant | Chronological macro F1 | Reserved-path macro F1 |', '| --- | ---: | ---: |']
     for _, r in profiles[profiles.variant != 'fp32'].iterrows():
         lines.append(f'| {r.method} / {r.device} / {r.variant} | {r.macro_f1:.2%} | {r.unseen_macro_f1:.2%} |')
-    lines += ['', '## Uncertainty and the actual advantage', '',
-        'The [paired bootstrap receipt](paired_statistics.json) compares the selected decoder against characterTF–IDF, '
+    lines += ['', 'For the selected decoder, CPU int8 increases throughput from about 17 to 46 records/s but '
+        'reduces reserved-path macro F1 from 100% to 69.56%, despite head refitting. Parameter storage falls from 432 to 189 MiB, '
+        'while warm process RSS rises from about 990 to 1383 MiB in this harness. Quantization does not deliver a useful '
+        'accuracy-preserving improvement here, and model-state size is distinct from process memory.', '',
+        'ROCm GPU BF16 with a refitted decoder head is a useful operational refinement: 357 records/s, '
+        '99.55% chronological macro F1 and 100% reserved-path macro F1. MiniLM BF16 runs 1342 records/s '
+        'with 94.80%/61.98% macro F1. The CPU-FP32 to GPU-BF16 speed comparison changes both device and arithmetic. '
+        'GPU allocated memory and host RSS are separate counters on this unified-memory host; do not add them.', '',
+        '## Uncertainty and the actual advantage', '',
+        'The [paired bootstrap receipt](paired_statistics.json) compares the selected decoder against character TF–IDF, '
         'MiniLM and the full decoder. It records both row bootstrap and request-path cluster bootstrap intervals '
-        '(1,000 replicates, seed42). Neither estimates uncertainty over unseen attack families or validates real-world labels.', '',
+        '(1,000 replicates, seed 42). Neither estimates uncertainty over unseen attack families or validates real-world labels.', '',
         '| Selected decoder minus baseline | Split | Paired row 95% interval, F1 points | Paired path-cluster 95% interval, F1 points |',
         '| --- | --- | ---: | ---: |']
     for r in stats:
@@ -193,7 +201,8 @@ def main():
     lines += ['', 'There is now evidence for a decoder benefit **over generic baselines on this reserved-path construction**, '
         'and useful accuracy with a small fitted head. That benefit costs a larger model and more inference work. '
         'There is no advantage over the simple training-derived query lookup on this dataset. '
-        'The bounded12-suffix label grammar, one split/seed and reused exploratory holdouts are the dominant limitations. '
+        'The bounded 12-suffix label grammar, one split/seed and reused exploratory holdouts are the dominant limitations. '
+        'The failed 6-block selection also suggests path-disjoint validation for depth selection, tested on a fresh holdout. '
         'The next useful validation would reserve entire query/attack families on independently labeled data, '
         'with a fresh test set and predeclared selection; this experiment has not established that result.', '',
         '## Reproduction and evidence', '',

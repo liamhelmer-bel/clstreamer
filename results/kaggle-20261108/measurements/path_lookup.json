@@ -1,0 +1,126 @@
+[
+  {
+    "method": "path_lookup",
+    "split": "test",
+    "accuracy": 0.9983333333333333,
+    "macro_f1": 0.9944091477101606,
+    "log_loss": 0.060072755648528806,
+    "classes": {
+      "benign": {
+        "precision": 0.9981811567842852,
+        "recall": 1.0,
+        "f1-score": 0.9990897505916622,
+        "support": 5488.0
+      },
+      "suspicious": {
+        "precision": 1.0,
+        "recall": 0.9775,
+        "f1-score": 0.988621997471555,
+        "support": 400.0
+      },
+      "malicious": {
+        "precision": 1.0,
+        "recall": 0.9910714285714286,
+        "f1-score": 0.9955156950672646,
+        "support": 112.0
+      },
+      "accuracy": 0.9983333333333333,
+      "macro avg": {
+        "precision": 0.9993937189280951,
+        "recall": 0.9895238095238096,
+        "f1-score": 0.9944091477101606,
+        "support": 6000.0
+      },
+      "weighted avg": {
+        "precision": 0.9983363647386929,
+        "recall": 0.9983333333333333,
+        "f1-score": 0.998325184680533,
+        "support": 6000.0
+      }
+    },
+    "confusion": [
+      [
+        5488,
+        0,
+        0
+      ],
+      [
+        9,
+        391,
+        0
+      ],
+      [
+        1,
+        0,
+        111
+      ]
+    ],
+    "coverage": {
+      "test": 0.9983333333333333,
+      "unseen": 0.0
+    },
+    "fit_note": "Only training labels; unseen paths default to benign."
+  },
+  {
+    "method": "path_lookup",
+    "split": "unseen",
+    "accuracy": 0.947,
+    "macro_f1": 0.3242595445985276,
+    "log_loss": 1.910313629623209,
+    "classes": {
+      "benign": {
+        "precision": 0.947,
+        "recall": 1.0,
+        "f1-score": 0.9727786337955829,
+        "support": 2841.0
+      },
+      "suspicious": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 62.0
+      },
+      "malicious": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 97.0
+      },
+      "accuracy": 0.947,
+      "macro avg": {
+        "precision": 0.31566666666666665,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3242595445985276,
+        "support": 3000.0
+      },
+      "weighted avg": {
+        "precision": 0.8968089999999999,
+        "recall": 0.947,
+        "f1-score": 0.9212213662044171,
+        "support": 3000.0
+      }
+    },
+    "confusion": [
+      [
+        2841,
+        0,
+        0
+      ],
+      [
+        62,
+        0,
+        0
+      ],
+      [
+        97,
+        0,
+        0
+      ]
+    ],
+    "coverage": {
+      "test": 0.9983333333333333,
+      "unseen": 0.0
+    },
+    "fit_note": "Only training labels; unseen paths default to benign."
+  }
+]

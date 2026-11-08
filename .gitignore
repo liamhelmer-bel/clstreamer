@@ -6,3 +6,5 @@ models/
 data/
 results/**/cache/
 results/**/artifacts/
+archive.zip
+.beads.gate.lock

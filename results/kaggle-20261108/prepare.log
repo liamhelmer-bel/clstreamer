@@ -1,0 +1,50 @@
+{
+  "train": {
+    "rows": 2400,
+    "class_counts": {
+      "0": 800,
+      "1": 800,
+      "2": 800
+    },
+    "timestamp_min": "2024-01-01T00:00:00",
+    "timestamp_max": "2024-08-31T00:00:00",
+    "unique_paths": 171,
+    "sha256": "d761057d810baabfe8347e8ec3aafc9113481afe0ead72752394b5f076b37aee"
+  },
+  "val": {
+    "rows": 3000,
+    "class_counts": {
+      "0": 2725,
+      "1": 213,
+      "2": 62
+    },
+    "timestamp_min": "2024-09-01T00:00:00",
+    "timestamp_max": "2024-10-31T00:00:00",
+    "unique_paths": 101,
+    "sha256": "ad76e774ff1071dd93835e84e8c35c7f4dd276a7e3014896f468fae4fba27778"
+  },
+  "test": {
+    "rows": 6000,
+    "class_counts": {
+      "0": 5488,
+      "1": 400,
+      "2": 112
+    },
+    "timestamp_min": "2024-11-01T00:00:00",
+    "timestamp_max": "2024-12-30T00:00:00",
+    "unique_paths": 125,
+    "sha256": "5f6e680ef5f8182b02531b6a6f8a344de03b8099b2ca514aaa5ec07333a1509a"
+  },
+  "unseen": {
+    "rows": 3000,
+    "class_counts": {
+      "0": 2841,
+      "1": 62,
+      "2": 97
+    },
+    "timestamp_min": "2024-11-01T00:00:00",
+    "timestamp_max": "2024-12-30T00:00:00",
+    "unique_paths": 39,
+    "sha256": "7922fa16e264ab407b0180bcd21136098ecda5ba6c1bd17d9aa28a076946be5f"
+  }
+}

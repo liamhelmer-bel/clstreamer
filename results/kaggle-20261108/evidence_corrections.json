@@ -1,0 +1,12 @@
+{
+  "rank4_timing": "First-run rank4 record inherited selected ordinary-head timer; field removed rather than mislabel training cost. Fixed future code to time rank4 separately. Predictive scores unchanged.",
+  "low_label_subset": "Original360-label decoder row reused depth/pooling from2400-label selection; explicitly labeled. Additional independent360-label reselection uses only nested training360 and same validation labels, with original depth/C grid; no test selection.",
+  "environment": "Original stage runner reused environment.json path; fresh per-profile receipts are authoritative. Runner now writes per-stage files.",
+  "profiling_clarification": {
+    "recorded_utc": "2026-11-08T04:15:25.071306+00:00",
+    "detail": "FP32 neural quality comes from full test harvest predictions, checked against fresh inference on fixed shuffled128 test rows; variant heads refitted for int8/BF16 with full fresh6000 chronological plus3000 reserved-path scores and predictions retained. Same raw128 runtime workload for all methods. Added CPU18-block path-only profile after observing its scores; predictive configuration remains validation-selected. No change to accuracy grids."
+  },
+  "baseline_timer_label": "Conventional fit_wall_s timers also included test/stress probability prediction before metadata creation. Renamed fit_and_predict_wall_s without changing values; do not compare these with head-only or feature-harvest timings.",
+  "rss_scope": "process_peak_rss_mib samples warm inference RSS, not lifetime/loading peak. Baseline RSS is after loading split data and unpickling artifact; conventional artifacts are already resident. Incremental RSS is not total model memory.",
+  "conventional_arithmetic": "Default profile variant fp32 names the CLI mode, not a cast of conventional pipelines. Added explicit arithmetic=native for conventional models and display it in report; neural arithmetic remains fp32/int8/bf16. Filenames retained, scores/timings unchanged."
+}

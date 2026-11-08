@@ -1,0 +1,5 @@
+[{"method": "tfidf_word_360labels", "split": "test", "accuracy": 0.926, "macro_f1": 0.7203954865761859}, {"method": "tfidf_word_360labels", "split": "unseen", "accuracy": 0.104, "macro_f1": 0.08909516623121272}]
+[{"method": "tfidf_word_path", "split": "test", "accuracy": 0.944, "macro_f1": 0.8656474996346425}, {"method": "tfidf_word_path", "split": "unseen", "accuracy": 0.044333333333333336, "macro_f1": 0.30201848707790985}]
+[{"method": "tfidf_char_360labels", "split": "test", "accuracy": 0.9725, "macro_f1": 0.8508207624162488}, {"method": "tfidf_char_360labels", "split": "unseen", "accuracy": 0.6963333333333334, "macro_f1": 0.4498866439452271}]
+[{"method": "tfidf_char_path", "split": "test", "accuracy": 1.0, "macro_f1": 1.0}, {"method": "tfidf_char_path", "split": "unseen", "accuracy": 0.053, "macro_f1": 0.10018138240457859}]
+[{"method": "query_lookup", "split": "test", "accuracy": 1.0, "macro_f1": 1.0}, {"method": "query_lookup", "split": "unseen", "accuracy": 1.0, "macro_f1": 1.0}]

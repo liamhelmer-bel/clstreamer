@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
+from sklearn.metrics import confusion_matrix
 
 from clstreamer.evaluation import scores
 from clstreamer.kaggle_data import DATA, RUN, load_parts, reserved, serialize, validate_parts
@@ -35,6 +36,11 @@ def main():
     validate_parts(parts)
     audit = json.loads((RUN / 'data_audit.json').read_text())
     manifest(audit)
+    suffix_labels = {}
+    for entry in audit['path_labels']:
+        suffix_labels.setdefault(entry['path'].partition('?')[2], set()).add(entry['label'])
+    assert len(suffix_labels) == 12 and all(len(labels) == 1 for labels in suffix_labels.values())
+    assert sum(entry['count'] for entry in audit['path_labels']) == audit['rows'] == 6000000
     for name, frame in parts.items():
         expected = audit['splits'][name]
         assert hashlib.sha256((DATA / f'{name}.jsonl').read_bytes()).hexdigest() == expected['sha256']
@@ -52,9 +58,11 @@ def main():
             y = parts[row['split']].label.to_numpy()
             assert prob.shape == (len(y), 3) and np.isfinite(prob).all()
             assert (prob >= 0).all() and np.allclose(prob.sum(1), 1, atol=1e-5)
+            assert confusion_matrix(y, prob.argmax(1), labels=[0, 1, 2]).tolist() == row['confusion']
             for metric, value in scores(y, prob).items():
                 assert np.isclose(value, row[metric], atol=1e-7), (path, metric)
     profiles = sorted((RUN / 'profiles').glob('*.json'))
+    assert len(profiles) == 20, 'Incomplete registered profiles'
     for path in profiles:
         row = json.loads(path.read_text())
         assert row['repeats'] == 5 and row['unique_timed_records'] == 128

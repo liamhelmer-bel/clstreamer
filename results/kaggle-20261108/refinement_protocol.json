@@ -1,0 +1,10 @@
+{
+  "registered_utc": "2026-11-08T04:07:45.452188+00:00",
+  "context": "After conventional main results and MiniLM full-field results, before decoder results and before compact serialization fits. Same holdouts reused; exploratory.",
+  "additions": [
+    "Matched full-field 360-label word/char TFIDF controls for neural nested subset",
+    "Matched path-only word/char TFIDF controls for planned compact neural serialization",
+    "Train-only query-suffix lookup after audit found exactly12 suffixes with pure labels across all6million rows; not a blind rule discovery and not external attack knowledge"
+  ],
+  "candidate_budget": "No hyperparameter grid expansion: sameC .1/1/10/100. Query lookup training majority per exact suffix, unknown defaults benign."
+}

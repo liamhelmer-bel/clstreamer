@@ -1,0 +1,32 @@
+{
+  "id": "kaggle-20261108",
+  "registered_utc": "2026-11-08T04:03:00Z",
+  "status": "registered_before_fitting_after_schema_and_label_audit",
+  "source": "User supplied archive.zip, SHA256 6573e4201ae23e19a920fba2527f379def261f6d868c44377113d61ac576e99f",
+  "audit_known": "6000000 rows, 3 labels, 228 paths with no conflicting path labels. This is not a blind dataset discovery.",
+  "labels": [
+    "benign",
+    "suspicious",
+    "malicious"
+  ],
+  "split": "Train Jan-Aug 2024, validation Sep-Oct, test Nov-Dec. sha256(request_path) modulo 5 == 0 paths reserved from train and validation for separate unseen-path Nov-Dec stress test. Fixed random-priority sampling, seed 42. Train 800 per class, validation 3000 natural, test 6000 natural, stress 3000 natural. Train/validation/test source rows and exact serialized inputs disjoint. Oversample candidate pools, discard within/cross-split exact serialized duplicates, then trim to target counts before fitting; source rows identified by zero-based CSV record index.",
+  "features": "protocol, action, log_type, bytes_transferred, user_agent, request_path; omit label, timestamp and IP identifiers. action could be post-decision; nuisance-control excludes path. No external annotations.",
+  "primary_metric": "macro F1; also accuracy, per-class precision/recall/F1, confusion, log loss, CPU time, latency, throughput, process RSS, model size and feature/head fit time",
+  "baselines": [
+    "majority",
+    "train-only exact path lookup",
+    "word TFIDF logistic",
+    "character TFIDF logistic",
+    "onehot logistic",
+    "decision tree depth 3/6/unlimited",
+    "ExtraTrees 100 trees depth 10/unlimited",
+    "HistGradientBoosting depth 3/6 100 iterations",
+    "frozen MiniLM linear"
+  ],
+  "neural": "Existing local pinned FP32 checkpoints and content keyed cache. 128 tokens; SmolLM2 depths 6/12/18/24/30, last/mean pooling. C=.1/1/10/100 selected on validation macro F1. Initial last pooling; refinement last/mean. Shallowest depth within .01 best validation macro F1. Rank4 probe at initial selected depth, fixed 100 steps. Same budgets and examples for all methods.",
+  "controls": "Character model with shuffled training labels; structured tree without request_path. Path-label determinism is an audit observation, not a deployed rule.",
+  "planned_refinements": "Mean pooling/depth selection; low-label budget 120 per class using nested training subset; path-only serialization with MiniLM and decoder using same depth search. Refinements reuse holdouts and are exploratory. No test-selected winning configuration.",
+  "profiling": "Fresh process per method. CPU four threads, batch32, five repetitions >=.2 seconds each, same fixed shuffled 128 test rows and 32 singleton latencies. Include serialization for structured-record inference and tokenization/head/pooling for neural; exclude loading/training. CPU dynamic int8 heads refitted on matching representations; GPU FP32 for extraction, separate BF16 inference/head refit if run. No energy claim.",
+  "uncertainty": "Paired row bootstrap of macro F1, conditional on these synthetic patterns; not uncertainty over real attack families. Single split/seed, imbalanced natural tests and deliberately balanced training. Unseen paths can share query tokens. No deployment generalization claim.",
+  "stopping": "Report all registered methods, controls and refinements, even if worse. Do not enlarge grid based on test results. Keep original evidence unchanged. Any further experiment gets a new protocol."
+}

@@ -352,7 +352,7 @@ sources = ["results/kaggle-20261108/measurements/decoder_360_reselected.json", "
 [[nodes]]
 id = "kaggle-rank4-20261108"
 type = "Result"
-label = "Rank4 helps one selected configuration but not uniformly"
+label = "Rank4 does not improve the selected ordinary heads"
 recorded_utc = "2026-11-08T04:17:21.062908+00:00"
 evidence = "exploratory_refinement"
 detail = "Full-field rank4 at24 last scores.96454186 chronological/.88647270 reserved macroF1,below ordinary24-block head .98406277/1.0. Path18-block rank4 and ordinary both1.0/1.0. Full-field rank4 timer initially inherited ordinary head time and was removed; corrected future code independently times rank4. Predictive scores unchanged."
@@ -455,3 +455,74 @@ object = "kaggle-metadata-corrections-20261108"
 subject = "kaggle-rank4-20261108"
 predicate = "verified_by"
 object = "kaggle-metadata-corrections-20261108"
+
+[[nodes]]
+id = "kaggle-performance-20261108"
+type = "Result"
+label = "Fresh raw-record CPU cost and compact-input improvement"
+recorded_utc = "2026-11-08T04:27:50.503121+00:00"
+evidence = "measured_comparison"
+detail = "Twenty fresh-process CPU/GPU profiles,4 CPU threads,batch32,same128 shuffled raw records,5 timed trials and32 singleton latencies. CPU records/s:query lookup91075,charTFIDF7481,MiniLM137,full30 decoder12.8,selected24 decoder17.1,path-only18 decoder149.5. Selected decoder CPU170.6ms/record and warm RSS989.7MiB; MiniLM20.6ms/record and584.9MiB. Timings include preprocessing,exclude training/loading. Neural-state bytes and conventional serialized bytes are distinct from RSS. Host has unrelated workloads;CPU time is not energy."
+sources = ["results/kaggle-20261108/performance.csv", "results/kaggle-20261108/profiles/decoder_refined_cpu_fp32.json", "results/kaggle-20261108/profiles/decoder_initial_path_cpu_fp32.json", "results/kaggle-20261108/profiles/query_lookup_cpu_fp32.json", "results/kaggle-20261108/evidence_corrections.json"]
+
+[[nodes]]
+id = "kaggle-arithmetic-20261108"
+type = "Result"
+label = "CPU int8 loses robustness; GPU BF16 is operationally useful"
+recorded_utc = "2026-11-08T04:27:50.503121+00:00"
+evidence = "exploratory_refinement"
+detail = "Heads refitted on matching representations; fresh6000 chronological plus3000 reserved predictions retained. Selected decoder CPUint8:45.7records/s,.93034481 chronological macroF1,.69557659 reserved; model189MiB but warmRSS1383MiB,so no accuracy-preserving quantization gain. Decoder GPUbf16:357.4records/s,.99550358/1.0 macroF1,216MiB state. MiniLM CPUint8:389.6records/s,.90172592/.53653295; GPUbf16:1342.3records/s,.94803593/.61976249. CPUFP32-to-GPUBF16 comparisons change both device and arithmetic; no energy measurement. Host and device memory counters overlap on unified RAM."
+sources = ["results/kaggle-20261108/profiles/decoder_refined_cpu_int8.json", "results/kaggle-20261108/profiles/decoder_refined_cuda_bf16.json", "results/kaggle-20261108/profiles/minilm_cpu_int8.json", "results/kaggle-20261108/profiles/minilm_cuda_bf16.json", "results/kaggle-20261108/profile_predictions/decoder_refined_cpu_int8.npz"]
+
+[[nodes]]
+id = "kaggle-uncertainty-20261108"
+type = "Constraint"
+label = "Conditional paired intervals do not establish new-family validity"
+recorded_utc = "2026-11-08T04:27:50.503121+00:00"
+evidence = "measured_comparison"
+detail = "Paired row and path-cluster macroF1 bootstrap1000 replicates,seed42. Reserved-path selected-decoder minus charTFIDF rowCI+12.61..+18.98 points; path-clusterCI+0.73..+33.04. Familiar-path rowCI favors char; cluster interval includeszero. Patterns are deterministic,12 suffixes,39 reserved paths,one split/seed,shared query tokens,reused exploratory tests and different per-split prevalence. These intervals condition on the synthetic inventory and cannot validate unseen attack families or real-world ground truth."
+sources = ["results/kaggle-20261108/paired_statistics.json", "results/kaggle-20261108/data_audit.json", "results/kaggle-20261108/REPORT.md"]
+
+[[nodes]]
+id = "kaggle-verification-20261108"
+type = "Verification"
+label = "Evidence reconciliation and CPU/ROCm invariant suites"
+recorded_utc = "2026-11-08T04:27:50.503121+00:00"
+evidence = "automated_checks"
+detail = "Independent verification recomputes all29 methods' saved probabilities/scores/confusions,4 split fingerprints and chronology/text/row/path isolation,all20 raw timing profiles,CPUFP32 fresh128-row argmax agreement and arithmetic variants' full9000-row scores. Archive and pinned checkpoint content hashes checked. CPU/ROCm suite outcomes,syntax checks,ontology validation and scoped static-review limitations are recorded in the verification receipt. These support implementation/evidence integrity,not predictive deployment validity."
+sources = ["results/kaggle-20261108/verification.json", "results/kaggle-20261108/evidence_verification.json", "results/kaggle-20261108/manifest.json", "results/kaggle-20261108/code_review.md", "tests/test_kaggle_evidence.py"]
+
+[[edges]]
+subject = "kaggle-performance-20261108"
+predicate = "derived_from"
+object = "kaggle-study-20261108"
+
+[[edges]]
+subject = "kaggle-arithmetic-20261108"
+predicate = "derived_from"
+object = "kaggle-study-20261108"
+
+[[edges]]
+subject = "kaggle-uncertainty-20261108"
+predicate = "derived_from"
+object = "kaggle-study-20261108"
+
+[[edges]]
+subject = "kaggle-verification-20261108"
+predicate = "derived_from"
+object = "kaggle-study-20261108"
+
+[[edges]]
+subject = "kaggle-study-20261108"
+predicate = "verified_by"
+object = "kaggle-verification-20261108"
+
+[[edges]]
+subject = "kaggle-main-result-20261108"
+predicate = "constrained_by"
+object = "kaggle-uncertainty-20261108"
+
+[[edges]]
+subject = "kaggle-performance-20261108"
+predicate = "uses"
+object = "host-20261107"

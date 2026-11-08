@@ -1,0 +1,136 @@
+[
+  {
+    "method": "decoder_full_last_path",
+    "split": "test",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "log_loss": 0.01998811587691307,
+    "classes": {
+      "benign": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5488.0
+      },
+      "suspicious": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 400.0
+      },
+      "malicious": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 112.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6000.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6000.0
+      }
+    },
+    "confusion": [
+      [
+        5488,
+        0,
+        0
+      ],
+      [
+        0,
+        400,
+        0
+      ],
+      [
+        0,
+        0,
+        112
+      ]
+    ],
+    "val_f1": 1.0,
+    "head_fit_wall_s": 0.06010151898954064,
+    "depth": 30,
+    "pooling": "last",
+    "path": "models/smollm2-135m",
+    "view": "path",
+    "max_length": 128,
+    "harvest_wall_s_or_cache": 60.73246089997701,
+    "input_truncation_fraction": 0.0,
+    "C": 10.0
+  },
+  {
+    "method": "decoder_full_last_path",
+    "split": "unseen",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "log_loss": 0.22191296517848969,
+    "classes": {
+      "benign": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2841.0
+      },
+      "suspicious": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 62.0
+      },
+      "malicious": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 97.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3000.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3000.0
+      }
+    },
+    "confusion": [
+      [
+        2841,
+        0,
+        0
+      ],
+      [
+        0,
+        62,
+        0
+      ],
+      [
+        0,
+        0,
+        97
+      ]
+    ],
+    "val_f1": 1.0,
+    "head_fit_wall_s": 0.06010151898954064,
+    "depth": 30,
+    "pooling": "last",
+    "path": "models/smollm2-135m",
+    "view": "path",
+    "max_length": 128,
+    "harvest_wall_s_or_cache": 60.73246089997701,
+    "input_truncation_fraction": 0.0,
+    "C": 10.0
+  }
+]

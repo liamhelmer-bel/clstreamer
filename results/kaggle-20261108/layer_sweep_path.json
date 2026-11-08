@@ -1,0 +1,90 @@
+[
+  {
+    "val_f1": 1.0,
+    "head_fit_wall_s": 0.0718329839874059,
+    "depth": 0,
+    "pooling": "mean",
+    "kind": "encoder",
+    "C": 100.0
+  },
+  {
+    "val_f1": 0.9162346152112167,
+    "head_fit_wall_s": 0.07506422098958865,
+    "depth": 6,
+    "pooling": "last",
+    "kind": "decoder",
+    "C": 1.0
+  },
+  {
+    "val_f1": 0.9965490196078431,
+    "head_fit_wall_s": 0.09140989801380783,
+    "depth": 6,
+    "pooling": "mean",
+    "kind": "decoder",
+    "C": 100.0
+  },
+  {
+    "val_f1": 0.9162346152112167,
+    "head_fit_wall_s": 0.07276343897683546,
+    "depth": 12,
+    "pooling": "last",
+    "kind": "decoder",
+    "C": 1.0
+  },
+  {
+    "val_f1": 0.7287120249639408,
+    "head_fit_wall_s": 0.04628581798169762,
+    "depth": 12,
+    "pooling": "mean",
+    "kind": "decoder",
+    "C": 100.0
+  },
+  {
+    "val_f1": 1.0,
+    "head_fit_wall_s": 0.06063527497462928,
+    "depth": 18,
+    "pooling": "last",
+    "kind": "decoder",
+    "C": 100.0
+  },
+  {
+    "val_f1": 0.7423245216971454,
+    "head_fit_wall_s": 0.0484159630141221,
+    "depth": 18,
+    "pooling": "mean",
+    "kind": "decoder",
+    "C": 100.0
+  },
+  {
+    "val_f1": 1.0,
+    "head_fit_wall_s": 0.05714437400456518,
+    "depth": 24,
+    "pooling": "last",
+    "kind": "decoder",
+    "C": 100.0
+  },
+  {
+    "val_f1": 0.957867320361575,
+    "head_fit_wall_s": 0.05336992902448401,
+    "depth": 24,
+    "pooling": "mean",
+    "kind": "decoder",
+    "C": 100.0
+  },
+  {
+    "val_f1": 1.0,
+    "head_fit_wall_s": 0.06010151898954064,
+    "depth": 30,
+    "pooling": "last",
+    "kind": "decoder",
+    "C": 10.0
+  },
+  {
+    "val_f1": 0.986423775671406,
+    "head_fit_wall_s": 0.0789556119707413,
+    "depth": 30,
+    "pooling": "mean",
+    "kind": "decoder",
+    "C": 10.0
+  }
+]

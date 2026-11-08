@@ -1,0 +1,1 @@
+ripwire: no ontology/.ripwire_quality_baseline and no git HEAD to auto-compare against — run `ripwire <dir> --quality-baseline` BEFORE the change you want to measure

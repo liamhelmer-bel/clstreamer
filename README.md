@@ -7,7 +7,12 @@ It also compares TF–IDF logistic regression, a frozen sentence encoder, and a
 supervised fine-tuned sentence encoder. It does not edit transformer weights or
 implement an LLM annotation service.
 
-See [the experiment report](results/REPORT.md) for measured results and limitations.
+See [the supplied cyber-log comparison](results/kaggle-20261108/REPORT.md) for the
+latest experiment: conventional classifiers, frozen encoders/decoders, CPU/GPU
+costs and refinement failures. [The original three-task report](results/REPORT.md)
+compares the same approach with TF–IDF, MiniLM and supervised fine-tuning.
+Research history and evidence are indexed in [the ontology](ontology/GUIDE.md);
+[AGENTS.md](AGENTS.md) defines the recording and evaluation rules.
 Raw measurements, split audits, input hashes, and per-trial timings are retained
 under `results/`; downloaded data, models, feature caches, and trained artifacts
 are excluded from Git.
@@ -88,3 +93,20 @@ ablations; `profile.py` measures configurations in separate processes;
 `predict.py` provides the streaming command. Tests cover split isolation,
 parsing, orthogonal residuals, and equivalence between harvested and truncated
 activations, including padded batches.
+
+## Supplied cybersecurity archive
+
+Place the user's original `archive.zip` at the repository root, with the existing
+CPU/ROCm environments and pinned models installed, then run:
+
+```bash
+bash scripts/run-kaggle.sh
+```
+
+This audits all six million rows, creates chronological samples and a reserved-path
+stress split, compares matched classifiers, tests refinements, and profiles CPU
+and ROCm inference in fresh processes. The dated [protocol](results/kaggle-20261108/protocol.json),
+[report](results/kaggle-20261108/REPORT.md), predictions, audit and verification
+receipts are versioned. Raw data and trained artifacts are ignored. A changed
+protocol needs a new run directory; rerunning this command rewrites generated
+outputs for the registered run. Preserve existing evidence before reproducing it.

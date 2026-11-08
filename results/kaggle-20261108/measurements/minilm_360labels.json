@@ -1,0 +1,130 @@
+[
+  {
+    "method": "minilm_360labels",
+    "split": "test",
+    "accuracy": 0.9758333333333333,
+    "macro_f1": 0.8713688226886389,
+    "log_loss": 0.10752955824136734,
+    "classes": {
+      "benign": {
+        "precision": 0.9966573816155989,
+        "recall": 0.9779518950437318,
+        "f1-score": 0.9872160397314449,
+        "support": 5488.0
+      },
+      "suspicious": {
+        "precision": 0.8909512761020881,
+        "recall": 0.96,
+        "f1-score": 0.924187725631769,
+        "support": 400.0
+      },
+      "malicious": {
+        "precision": 0.5652173913043478,
+        "recall": 0.9285714285714286,
+        "f1-score": 0.7027027027027027,
+        "support": 112.0
+      },
+      "accuracy": 0.9758333333333333,
+      "macro avg": {
+        "precision": 0.8176086830073449,
+        "recall": 0.9555077745383868,
+        "f1-score": 0.8713688226886389,
+        "support": 6000.0
+      },
+      "weighted avg": {
+        "precision": 0.9815567614288883,
+        "recall": 0.9758333333333333,
+        "f1-score": 0.9777032365002633,
+        "support": 6000.0
+      }
+    },
+    "confusion": [
+      [
+        5367,
+        46,
+        75
+      ],
+      [
+        11,
+        384,
+        5
+      ],
+      [
+        7,
+        1,
+        104
+      ]
+    ],
+    "val_f1": 0.8632881734923443,
+    "head_fit_wall_s": 0.025678656005766243,
+    "depth": 0,
+    "pooling": "mean",
+    "path": "models/minilm-l6",
+    "view": "full",
+    "note": "Depth/pooling reused from 2400-label validation selection; exploratory subset, not independent low-shot selection."
+  },
+  {
+    "method": "minilm_360labels",
+    "split": "unseen",
+    "accuracy": 0.6406666666666667,
+    "macro_f1": 0.6063741391669747,
+    "log_loss": 0.9910424947738647,
+    "classes": {
+      "benign": {
+        "precision": 0.992196209587514,
+        "recall": 0.6265399507215769,
+        "f1-score": 0.7680690399137001,
+        "support": 2841.0
+      },
+      "suspicious": {
+        "precision": 0.04328223624887286,
+        "recall": 0.7741935483870968,
+        "f1-score": 0.08198121263877028,
+        "support": 62.0
+      },
+      "malicious": {
+        "precision": 0.9690721649484536,
+        "recall": 0.9690721649484536,
+        "f1-score": 0.9690721649484536,
+        "support": 97.0
+      },
+      "accuracy": 0.6406666666666667,
+      "macro avg": {
+        "precision": 0.6681835369282801,
+        "recall": 0.7899352213523758,
+        "f1-score": 0.6063741391669747,
+        "support": 3000.0
+      },
+      "weighted avg": {
+        "precision": 0.9718376433618525,
+        "recall": 0.6406666666666666,
+        "f1-score": 0.7603889925261421,
+        "support": 3000.0
+      }
+    },
+    "confusion": [
+      [
+        1780,
+        1061,
+        0
+      ],
+      [
+        11,
+        48,
+        3
+      ],
+      [
+        3,
+        0,
+        94
+      ]
+    ],
+    "val_f1": 0.8632881734923443,
+    "head_fit_wall_s": 0.025678656005766243,
+    "depth": 0,
+    "pooling": "mean",
+    "path": "models/minilm-l6",
+    "view": "full",
+    "note": "Depth/pooling reused from 2400-label validation selection; exploratory subset, not independent low-shot selection."
+  }
+]

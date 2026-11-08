@@ -1,0 +1,130 @@
+[
+  {
+    "method": "decoder_refined_360labels",
+    "split": "test",
+    "accuracy": 0.9991666666666666,
+    "macro_f1": 0.9903192565491553,
+    "log_loss": 0.25114673376083374,
+    "classes": {
+      "benign": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5488.0
+      },
+      "suspicious": {
+        "precision": 0.9876543209876543,
+        "recall": 1.0,
+        "f1-score": 0.9937888198757764,
+        "support": 400.0
+      },
+      "malicious": {
+        "precision": 1.0,
+        "recall": 0.9553571428571429,
+        "f1-score": 0.9771689497716894,
+        "support": 112.0
+      },
+      "accuracy": 0.9991666666666666,
+      "macro avg": {
+        "precision": 0.9958847736625515,
+        "recall": 0.9851190476190476,
+        "f1-score": 0.9903192565491553,
+        "support": 6000.0
+      },
+      "weighted avg": {
+        "precision": 0.9991769547325102,
+        "recall": 0.9991666666666666,
+        "f1-score": 0.9991597417207899,
+        "support": 6000.0
+      }
+    },
+    "confusion": [
+      [
+        5488,
+        0,
+        0
+      ],
+      [
+        0,
+        400,
+        0
+      ],
+      [
+        0,
+        5,
+        107
+      ]
+    ],
+    "val_f1": 0.9894045348590802,
+    "head_fit_wall_s": 0.026498611958231777,
+    "depth": 24,
+    "pooling": "last",
+    "path": "models/smollm2-135m",
+    "view": "full",
+    "note": "Depth/pooling reused from 2400-label validation selection; exploratory subset, not independent low-shot selection."
+  },
+  {
+    "method": "decoder_refined_360labels",
+    "split": "unseen",
+    "accuracy": 0.9973333333333333,
+    "macro_f1": 0.9654610622352559,
+    "log_loss": 0.5513829588890076,
+    "classes": {
+      "benign": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2841.0
+      },
+      "suspicious": {
+        "precision": 0.8857142857142857,
+        "recall": 1.0,
+        "f1-score": 0.9393939393939394,
+        "support": 62.0
+      },
+      "malicious": {
+        "precision": 1.0,
+        "recall": 0.9175257731958762,
+        "f1-score": 0.956989247311828,
+        "support": 97.0
+      },
+      "accuracy": 0.9973333333333333,
+      "macro avg": {
+        "precision": 0.9619047619047619,
+        "recall": 0.9725085910652921,
+        "f1-score": 0.9654610622352559,
+        "support": 3000.0
+      },
+      "weighted avg": {
+        "precision": 0.9976380952380952,
+        "recall": 0.9973333333333333,
+        "f1-score": 0.9973567937438905,
+        "support": 3000.0
+      }
+    },
+    "confusion": [
+      [
+        2841,
+        0,
+        0
+      ],
+      [
+        0,
+        62,
+        0
+      ],
+      [
+        0,
+        8,
+        89
+      ]
+    ],
+    "val_f1": 0.9894045348590802,
+    "head_fit_wall_s": 0.026498611958231777,
+    "depth": 24,
+    "pooling": "last",
+    "path": "models/smollm2-135m",
+    "view": "full",
+    "note": "Depth/pooling reused from 2400-label validation selection; exploratory subset, not independent low-shot selection."
+  }
+]

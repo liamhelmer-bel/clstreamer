@@ -1,0 +1,118 @@
+[
+  {
+    "method": "majority",
+    "split": "test",
+    "accuracy": 0.9146666666666666,
+    "macro_f1": 0.31847725162488394,
+    "log_loss": 3.075725089204664,
+    "classes": {
+      "benign": {
+        "precision": 0.9146666666666666,
+        "recall": 1.0,
+        "f1-score": 0.9554317548746518,
+        "support": 5488.0
+      },
+      "suspicious": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 400.0
+      },
+      "malicious": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 112.0
+      },
+      "accuracy": 0.9146666666666666,
+      "macro avg": {
+        "precision": 0.3048888888888889,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.31847725162488394,
+        "support": 6000.0
+      },
+      "weighted avg": {
+        "precision": 0.8366151111111111,
+        "recall": 0.9146666666666666,
+        "f1-score": 0.8739015784586815,
+        "support": 6000.0
+      }
+    },
+    "confusion": [
+      [
+        5488,
+        0,
+        0
+      ],
+      [
+        400,
+        0,
+        0
+      ],
+      [
+        112,
+        0,
+        0
+      ]
+    ],
+    "note": "Balanced training ties choose benign; natural dataset majority is also benign."
+  },
+  {
+    "method": "majority",
+    "split": "unseen",
+    "accuracy": 0.947,
+    "macro_f1": 0.3242595445985276,
+    "log_loss": 1.910313629623209,
+    "classes": {
+      "benign": {
+        "precision": 0.947,
+        "recall": 1.0,
+        "f1-score": 0.9727786337955829,
+        "support": 2841.0
+      },
+      "suspicious": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 62.0
+      },
+      "malicious": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 97.0
+      },
+      "accuracy": 0.947,
+      "macro avg": {
+        "precision": 0.31566666666666665,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3242595445985276,
+        "support": 3000.0
+      },
+      "weighted avg": {
+        "precision": 0.8968089999999999,
+        "recall": 0.947,
+        "f1-score": 0.9212213662044171,
+        "support": 3000.0
+      }
+    },
+    "confusion": [
+      [
+        2841,
+        0,
+        0
+      ],
+      [
+        62,
+        0,
+        0
+      ],
+      [
+        97,
+        0,
+        0
+      ]
+    ],
+    "note": "Balanced training ties choose benign; natural dataset majority is also benign."
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-08T04:28:52.171934+00:00",
+  "status": "passed",
+  "split_fingerprints_and_invariants": 4,
+  "prediction_files_reconciled": 29,
+  "profiles_checked": 20,
+  "checks": "Exact sampled JSONL hashes/row IDs/class counts; no source-row/text overlap; chronology; reserved-path separation; serialized inputs; normalized finite probabilities; independent score recomputation; raw timing trials; FP32 CPU spot agreement; int8/BF16 full-test score recomputation.",
+  "limits": "Software/evidence integrity checks, not independent ground truth or unseen-family validation."
+}

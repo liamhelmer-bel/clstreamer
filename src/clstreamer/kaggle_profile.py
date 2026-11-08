@@ -97,7 +97,7 @@ def main():
         perf = runtime(predict, records, sync=encoder.sync if encoder else lambda: None, repeats=5)
         model_mib = encoder.parameter_bytes() / 2**20 if encoder else len(pickle.dumps(artifact)) / 2**20
     variant = 'int8' if args.int8 else ('bf16' if args.bf16 else 'fp32')
-    row = {**vars(args), 'variant': variant, 'environment': environment(args.threads, args.device),
+    row = {**vars(args), 'variant': variant, 'arithmetic': variant if encoder else 'native', 'environment': environment(args.threads, args.device),
            'baseline_rss_mib': baseline_rss, 'load_fit_wall_s': load_fit_s,
            'model_mib': model_mib, **metrics, **spot, **perf}
     if args.int8 or args.bf16:

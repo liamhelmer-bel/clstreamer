@@ -1,0 +1,126 @@
+[
+  {
+    "method": "tfidf_char_path",
+    "split": "test",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "log_loss": 0.01423341128975153,
+    "classes": {
+      "benign": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5488.0
+      },
+      "suspicious": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 400.0
+      },
+      "malicious": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 112.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6000.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6000.0
+      }
+    },
+    "confusion": [
+      [
+        5488,
+        0,
+        0
+      ],
+      [
+        0,
+        400,
+        0
+      ],
+      [
+        0,
+        0,
+        112
+      ]
+    ],
+    "val_f1": 1.0,
+    "C": 10.0,
+    "training_rows": 2400,
+    "view": "path",
+    "fit_and_predict_wall_s": 0.2930186669691466
+  },
+  {
+    "method": "tfidf_char_path",
+    "split": "unseen",
+    "accuracy": 0.053,
+    "macro_f1": 0.10018138240457859,
+    "log_loss": 1.755571722984314,
+    "classes": {
+      "benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2841.0
+      },
+      "suspicious": {
+        "precision": 0.02677029360967185,
+        "recall": 1.0,
+        "f1-score": 0.05214465937762826,
+        "support": 62.0
+      },
+      "malicious": {
+        "precision": 0.14181286549707603,
+        "recall": 1.0,
+        "f1-score": 0.24839948783610755,
+        "support": 97.0
+      },
+      "accuracy": 0.053,
+      "macro avg": {
+        "precision": 0.05619438636891596,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.10018138240457859,
+        "support": 3000.0
+      },
+      "weighted avg": {
+        "precision": 0.00513853538567201,
+        "recall": 0.053,
+        "f1-score": 0.00910923973383846,
+        "support": 3000.0
+      }
+    },
+    "confusion": [
+      [
+        0,
+        2254,
+        587
+      ],
+      [
+        0,
+        62,
+        0
+      ],
+      [
+        0,
+        0,
+        97
+      ]
+    ],
+    "val_f1": 1.0,
+    "C": 10.0,
+    "training_rows": 2400,
+    "view": "path",
+    "fit_and_predict_wall_s": 0.2930186669691466
+  }
+]
