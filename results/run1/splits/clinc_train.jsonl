@@ -1,0 +1,360 @@
+{"text":"please tell me my bank balance","label":0,"group":"90fc2e3fbbe35913709bfdab98cff647a3ed967a17c3f0d7fc164f19739149ce"}
+{"text":"what is my bank balance","label":0,"group":"c1f2d551845a5439b615aeec5299bc0b2f06b9af98445aa8ec4fd5655b67332d"}
+{"text":"check my bank balance","label":0,"group":"48d6879b04a4f2c9ed6fbf21976e8bb1919b246816c1ea4f89340dfdfc245783"}
+{"text":"i'd like to know my bank balance please","label":0,"group":"b99622d68ef16f41af0d1ea0aa021d6ead0ede4ea939e5ba212c6bb2107525ec"}
+{"text":"do i have enough money in my charles schwab account to get a new baseball bat","label":0,"group":"a80eecccf1b8d763ef82502859d6df27ca63ebf2f427ed4d1b5a44ad849e5eb9"}
+{"text":"how much money do i have in my account","label":0,"group":"646279465e95cabc301ce89e1025f1643459c252489fe8473ac3dab46fec4d2c"}
+{"text":"what's the balance of my savings","label":0,"group":"a389fbf57e495ea7b9d007d8ebc64fc52d111ecf706714143ae3371e3fbcc7e8"}
+{"text":"i wanna know the balance of my bank of american account","label":0,"group":"80e9edad9d55805282f6fb00605f6837849c972f6fa53efae3fdf98e3c71b5c7"}
+{"text":"what is the total of my bank accounts","label":0,"group":"98ad906802e021dab4ace09eb964f8e820e611a30aaa138572f924fea490bc48"}
+{"text":"savings account balance at chase bank please","label":0,"group":"17f0f4a2b877c6fea2f1d7095d715513205ef7d34a7de942f33c40692e67c82f"}
+{"text":"what is the value of my bank accounts","label":0,"group":"55f22a99283e9845c0a366cf79e0bad4589f038c79a44c91f921ee14e73aa8bd"}
+{"text":"what's the balance of my bank accounts","label":0,"group":"c04dc89d3ac28622f232172463cc33a060bcd7e1ae5ef783fed82b3de18bc820"}
+{"text":"what's my checking balance","label":0,"group":"335ee0c71c6adb4d3169ef13a3fdc28205e14a533bbd06436a5f557031cdddc8"}
+{"text":"can you tell me my checking account balance","label":0,"group":"959a4c5ef865fd793de4f0f998674859d6e76c3cad296121d5c406c179bbf3a4"}
+{"text":"is there enough money in my discover account for a vacation","label":0,"group":"4963643d4e88b482ab38d1a69d2c2d91ed7916540f4707fc228b28d8924074df"}
+{"text":"what's my savings balance at chase","label":0,"group":"5c44079391cc21608336248a4f1afed68337d6c53114e044247029c044441787"}
+{"text":"how much money do i have in checking","label":0,"group":"fa2a1eb3d3dd68500505e85f541c1b5dcdb18eff7c9b775580440a9a2d2e08ba"}
+{"text":"i wish to know the balance of my bank of american account","label":0,"group":"d71e3d78e180a6edddc037f897b5918c9c272d3ae609a0b3024ca5aedc12b915"}
+{"text":"what is the balance on my bank accounts","label":0,"group":"2507a8141c10fc143337760d0653717cdeff510818faa8fb937d0de704d0aa00"}
+{"text":"what is my current balance on my home equity line of credit","label":0,"group":"6720ab4b604a9f674353d0fa5119f7159c139225005b5fe205055e92f80923e1"}
+{"text":"do i have any cash left","label":0,"group":"21ad09dddb6e500a86a9f07a65e4368db36e040b3dc177f026ef7265faf2bb96"}
+{"text":"what is the balance of my bank account","label":0,"group":"b8a13b27a57a2602eeae8d0ec971ce13351259f23572f5fca4f37d7625ce3379"}
+{"text":"what's my current bank savings","label":0,"group":"749859465ad2ef5e25c0f03afcc87c0c1b1717295ac03030466af5cbc7db6358"}
+{"text":"what is the balance on my visa","label":0,"group":"1c9eb8be30518a9371aef696bd3907a713af36eff321a4326cf9ae4c9eefc8a6"}
+{"text":"i want to view my balance","label":0,"group":"81f45713792284e9d6f4335ecf26499453618a2e299a426048536e7bde603f51"}
+{"text":"what amount of money is in my bank accounts","label":0,"group":"a6031cfad7508456da4fd3b80b642d67f9c4be2f70a194909d24fe6df41ad013"}
+{"text":"how much is left of mastercard","label":0,"group":"fefeed89ba431616cfb34bf77788c4e7b4fd644e8d48a3acf862f6b9743a2315"}
+{"text":"what is my savings balance","label":0,"group":"fc90b0e9174a83ae7464c18d51196315ca799aa7c74000ef3c89097ccb4036f5"}
+{"text":"is there enough money in my discover account for a new pair of jeans","label":0,"group":"560f4b86c0812282a84f3ba316a53735983a4cc455b0d0b7a82fc1de5b794c35"}
+{"text":"how much money do i have in all of my accounts combined","label":0,"group":"b622eb89899f455e1c56714831c4af4cc8391b77043fbd7f6fc69ec61460c3ea"}
+{"text":"what was the amount that i spent on fidelity visa last month","label":1,"group":"a803e5bfe936e8fe3b83463f40e718e0594d9c5d74ed604b21691ecc6f1e79d4"}
+{"text":"show me my transactions on clothes at macys","label":1,"group":"95b43accac158fe99cc9a4b82ebc541a262e48e5ecd4afd852b960c746d90853"}
+{"text":"open yesterday's last payment","label":1,"group":"ef361906d34524f8684cb7c36e4ed07ffae7bc482116976c1f79d9bc474d6c92"}
+{"text":"retrieve my recent transactions","label":1,"group":"b8ebf765343adbe41769499991f5a3914fc77d170f61e3e97f233f4e67e99449"}
+{"text":"i need some information on a recent transaction","label":1,"group":"fe554a7805e20afb6f512dd225bb62826a72f508268ace5bffa52c772e8760ba"}
+{"text":"how much did my last purchase cost","label":1,"group":"3436e8e0a0ecba5a204e9d240aee6417a979f19ae885b974b4450129aff4a973"}
+{"text":"looking at january, show all wine purchases","label":1,"group":"7b0e42bd05d770dec825d7239db4c9800bdd675070abf2fa6882b82ff2a3fc78"}
+{"text":"can you show me the transactions that were made last night at the restaurant","label":1,"group":"b0e11b0ff80613df616d205e27e5ac4430e90385330a357619d7cec0fa1b1b6d"}
+{"text":"my transaction history","label":1,"group":"f76f2afdd86030e2e8f3266da5ff52fd594dca320b8147acab8c9064ee6a9008"}
+{"text":"can you let me know my latest transactions","label":1,"group":"285c95216735bab595d020be63e582e5745a7bb84205c2e87da121807b6140be"}
+{"text":"show me recent transactions","label":1,"group":"e3e0760fac2fe0a4a328fbb702811970bfe4775061dc9d6c35764d264427713a"}
+{"text":"show me my transactions within the past week","label":1,"group":"1aa111c8f845f64f7f38d9f296fe17015ac9795ff6a508a1ccc800237eb4f2ce"}
+{"text":"show me the transaction on burger king","label":1,"group":"38bc932a524ae36695be71d4ca6be999b06c24989d75d10ebd029b4770238ecd"}
+{"text":"show me last transaction","label":1,"group":"2b79056011a23160b23b1a2130b4bb8b38045db8b2afb159054a9f7ec2744a61"}
+{"text":"view my transactions for the last week","label":1,"group":"331de32cbeacace0558e6f6858174bca83b16f6665eea45ed11fecb097cd6868"}
+{"text":"i want to see my entertainment transactions","label":1,"group":"5886c8a157333032eda5e4342321dc54c243b8905988419d6d20c211b1e36ab4"}
+{"text":"let me know the list of transaction on my first hawaiian bank","label":1,"group":"0c27b4158a76fe8481fdae75d59e63c165c3adf4d0f5f3401d0bc707139fdce9"}
+{"text":"what were my last five transactions on my visa card","label":1,"group":"8c179df5607554d8ca23a9127657b1a574b31a029f8919c556593da5eed748c7"}
+{"text":"i need a recent transaction looked into","label":1,"group":"802abb3994a320da7feb9c2c15583fdc0ee03ecc07ecdee04fd87c7ac9b7b557"}
+{"text":"pull up my recent transactions on my mastercard","label":1,"group":"8539d47f283a33a2d789e192b388d9c0553837a23742d374860bccda8a773588"}
+{"text":"what transactions happened in the last week","label":1,"group":"49d2dd0eea250437b9819d22f9b45985818d385ec9767851f549d979d16302cc"}
+{"text":"show my transaction statement","label":1,"group":"6cc67a78af37d568aa4fc8304178a4a094375f92a9faeaad57b454a98068da2e"}
+{"text":"i need to know the transactions i made on the 10th","label":1,"group":"22c1713a2241b5d54422d818d6653dde2f445cc7d4377ff42c5e6b9988974a5a"}
+{"text":"show me the transactions made on my business card for supplies last quarter","label":1,"group":"08527c0f5c6df73362840d80789ecea6f5f5a481c32423f505722ace7b6110db"}
+{"text":"show me the transaction on macys","label":1,"group":"555345bfaa578d524706346bcf4b4ebec5a6e03b649fa13f320534284cfc85b5"}
+{"text":"read off to me the last five transactions i've made","label":1,"group":"60ba0ad6fa11fb3cae346ba4a395c0fb0454ce8a46ce6f63cd482687caee72fe"}
+{"text":"what was the last thing i purchased","label":1,"group":"f59104bfa72bbf45e4c84c53ec2a7c42a52b33a7524fbdaa79192e5f8f4b6ef8"}
+{"text":"i need to know last months transactions","label":1,"group":"f3a831822395881c323580bd69f00ef1ae8a89a9065272e0a60bbeecaa1edf25"}
+{"text":"where can i find my recent transaction history","label":1,"group":"49883191c07f849941f4c916cdecf9c6968e72acd20b0e8968565762a6e7b11a"}
+{"text":"show me the transaction on mcdonald","label":1,"group":"157de5993cfc48047939430e3c0d3ab8ab3af76f6ea9b538c3b5b0cd97323b46"}
+{"text":"what is the process to move money from one account to another","label":2,"group":"1d9e2b6b5a571d72e7ff8cdd42033b4282ebd2a7873d463db04af9c1e486bf6a"}
+{"text":"i got to transfer ten dollars from my bank of america account to my capital one account","label":2,"group":"f04e09a790ca051926e30b9ae1eaaa8d2203face9b4c0d2b562baa62f6909c33"}
+{"text":"time to move some cash from one account to another","label":2,"group":"b8d83411ea6bcf6bb334dfd139ae22ae3a645bb33c38c0b24aeee7e32284a35d"}
+{"text":"move 100 dollars from checking to savings","label":2,"group":"0166c7416062e89e77ac9d6e5f7eb2641d66173dd3cc0be0f352b25ecfc32a25"}
+{"text":"take $40 from account a and transfer it to account b","label":2,"group":"0e5a04a25811da05711d3182327714e8a5e2ab290e6308a1e129ed5c88a985b2"}
+{"text":"send 400 dollars between city bank and usaa accounts","label":2,"group":"10a23ab2992fac87df96dfb3ac01b96e75288687962a8dfd8b22f52a623262d9"}
+{"text":"send $100 from paypal to my bank","label":2,"group":"201d198a3f82db32cd24c23432ac1c4abce6cf0d1ee587ca5c49c34162621fab"}
+{"text":"transfer sixty dollars to dad from my biggest accnt","label":2,"group":"c213e0986d90f41df4f5cd020ff551b44c0b217ba569b6a7c54779217cd091a5"}
+{"text":"requesting money transfer between accounts","label":2,"group":"1b8f1bd6b37a95efd62110ab477bdcb32d8d3fa691018ab675760f3ba6053698"}
+{"text":"send money to another account","label":2,"group":"b1ed9bb0b6fd67bdcc0164b42cd7d5b51436bf0e44cdb3837f2efff78bf55afc"}
+{"text":"i would like to make a transfer","label":2,"group":"4f5206ab32a85531f5128efa5567f87f83eac3fba9f6e3bc0e20fa6050162965"}
+{"text":"go ahead and send ten dollars from bank of america to capital one","label":2,"group":"51d7dfaae0ac1e9eee306276342db0baf75e4f5ca0ff510deb09acd74339b2c9"}
+{"text":"i need my money to be moved","label":2,"group":"a8d6e4e93a1a905fdeafd56523b6d83edd0d0b0164f5e8004f50370112f2cc40"}
+{"text":"move $40 from account b to account a","label":2,"group":"5047bc5d5e14292ad3cecd3a2b998ff36613af8150e3ac644066489e7b838a21"}
+{"text":"send fifty dollars from me to carrie","label":2,"group":"2632ba90bf1699a89e36dd70b8e6b0596cf59508a60b1f9ebc88eb99efe410cf"}
+{"text":"send over 50 dollars between my shared and not shared accounts","label":2,"group":"c527caec8f55edfc65dedcfe7ed1ba887f68afe70a27ddd9e80fb4ee6d27bb9b"}
+{"text":"i want to transfer funds between accounts","label":2,"group":"6a52553b96f32c0bda74ce21d70bfae8b2580d46f65b635779b99109c9b09b46"}
+{"text":"transfer 200 dollars from paypal to savings","label":2,"group":"06c37095953bd55dd34b379941bd3f5afdaf95936595e720fd1d353fa4373177"}
+{"text":"put $40 from account a to b","label":2,"group":"5f1bea984c5a7300e6e92ce8480b7e298877e8f4f68b224a19c1ed7f00fd55a6"}
+{"text":"help me move my money please","label":2,"group":"c29764bbe68a7fd553f4986726a0e54c54764e87d17fa9b4ac478b5e14113e21"}
+{"text":"i need to move money from one account to another","label":2,"group":"e75649fd723f70de6659b5c37b91fbb8ed39be1d0a0211ce44c3d7b5754fd24b"}
+{"text":"can you transfer money from a to b","label":2,"group":"7d5397864feaa23f1f70f26aec647af22f924e06374a311b60be524ee9ce4da7"}
+{"text":"could you transfer $x from saving to checking","label":2,"group":"8635042363563eff55100a9955ebaf32e28c3b95c6f334d7fb221e153cb2ab36"}
+{"text":"i need ten dollars sent from b of a to washington mutual","label":2,"group":"355126ca9e2141b86176aaffc2f88b7480145d18edb71e0987bfec24f3cdf5d1"}
+{"text":"please transfer $50 to my checking account from credit","label":2,"group":"eff1c1e6bc81ee79d0b5c7de340ad7cc3e1fa685c4d226a79054e36c69f5016c"}
+{"text":"send 100 dollars between bank of the west and bank of america acccounts","label":2,"group":"71e0303382847c4ac20cefaff35777b4351c8c8d17d1ab424ba08747669aa796"}
+{"text":"take $20000 from savings and put it in checking","label":2,"group":"b9f270f8e820db10171391e25f2fda4556e2b87730de1f292cc05d794f6681b3"}
+{"text":"send 2000 dollars between chase and rabobank accounts","label":2,"group":"09f32c066eef938062037ff8d7c34cbda8cccbcb55a1c7e02a857f8a956ef280"}
+{"text":"can we wire some money over to the other account i have","label":2,"group":"bdf5597aba44679f3fdcd29a770f4f710422e4271edefa6d9bf0593d2a087e84"}
+{"text":"can you transfer money from my account","label":2,"group":"e1251a0811acb865d6da84e5ad86106d6ead034580dd8ad52d7aab1d7b4af2df"}
+{"text":"find out what happened to make my card get declined yesterday","label":3,"group":"4b3e57d64abec083a45789fd064fcf3d4dba3b2c7338d4f50769337d5bf002ae"}
+{"text":"why did my card not get accepted then","label":3,"group":"65de3f183a690980a1d0702786d39b560b8d6790f7346d9f334d4cf87c967737"}
+{"text":"at target trying to buy a mug and my card was declined","label":3,"group":"7ed80381b25838a6abf935cd1c64207fda14d7f306ede1a672f7e820b40927db"}
+{"text":"so my card was declined at fry's and i wanna know why","label":3,"group":"4adb42b64e08f6f8f1af8f599c6b72caff67e94a048824d649586fdc997a7103"}
+{"text":"i don't understand why my card was declined yesterday","label":3,"group":"c2ba0e410183b05385366b4684763ea12b9bdae07791a5cf654a50403d635adc"}
+{"text":"i was at trader joe's trying to buy groceries and my card got declined","label":3,"group":"1ddecc032e0a38c25860b15fdc631fa96ddb450385abeeb721a1930a8fade7a9"}
+{"text":"i wish to know why my card was declined","label":3,"group":"8cb1ed83f778fa0c7724ce53d9ffb167a9409fcbc048cd9a2e39077e72cc4c06"}
+{"text":"what is the reason for whole foods declining my card","label":3,"group":"1f126fe0fb7444a617e6d2f7e25a2f2b0bd6f493ee16d353cd9b1d86beb9add6"}
+{"text":"i need to know why my card was just declined at walgreen's","label":3,"group":"3edfc9e0e712683981dcdf16d61b4c0177eb9517044a65c6b11fec9cf9f45424"}
+{"text":"my card was malfunctioning and was returned to me","label":3,"group":"605e4221599eff9405ddab1e7d1f1b3bb4509a0a6ee842266ef0e1699549a736"}
+{"text":"i need to know why my card was declined","label":3,"group":"a4c5626080f667442054cb993797f3b7991312c58013b4e39b644df58ffa88fc"}
+{"text":"so why was my card declined yesterday","label":3,"group":"fd7c51f672700f89d25467284b6dad9641712569d64e03a2d24c05aaca2fd62f"}
+{"text":"it turns out my card was declined at fry's and i would like to know why","label":3,"group":"a5a9be9e20425d1baf8e4504c33c2785f98f81596ae1757aa30c6afea4b3dafa"}
+{"text":"i was at walmart when my card was declined i was only trying to buy some candy","label":3,"group":"8d089b054df413d6290f99d169462d45a9a75aca04cee35016e6099f7ec192f7"}
+{"text":"i was at albertsons trying to buy milk when my card wasn't accepted","label":3,"group":"c83658fc6dc95644c0f2f4c1a7467f46cc3e1de7e8dd15375dbc684719559efe"}
+{"text":"i need to know why my card declined yesterday","label":3,"group":"924211c1905e3eb1eec62e9bf718d8c5642c7d0f2a687414d1b3df7dbff267d6"}
+{"text":"i was at target trying to buy candles and my card got declined","label":3,"group":"8b4b6c60fcc499fd168dabd18e85622831bf60204a28cdfa7f4cce56bc8f9faa"}
+{"text":"can you tell me what caused my card to get declined at starbucks this morning","label":3,"group":"935cce8b71d0c6507cb4e721a437574bc120cdbf037bcf2631b2d87ac2a3fad3"}
+{"text":"my card was declined at the casino and i'm wondering why","label":3,"group":"b91341a98f27e644c4bcb1c3a8a6d078f9b93caf2769eead77a31863bce4096d"}
+{"text":"where can i find out why my card was recently declined at amazoncom","label":3,"group":"d67bf3d02bb4dc7105f1e361d636fb8ec34942b0d50cc9a10479fae4eb8780b4"}
+{"text":"why did my card get rejected yesterday","label":3,"group":"43c3061f2f7467af7814add4d03b5a71334ed4f7264baa73d7fa9bfeab265419"}
+{"text":"i wonder why my card got declined yesterday","label":3,"group":"9ac6c5f9d2764fec143eefc2c4e57d6f29da43380ffde8fc808aa364a2d7ba81"}
+{"text":"why was my card declined for my monthly netflix subscription payment","label":3,"group":"2af0863eb51fbfec04cfe9212a2e6abb082a7eb10d1a7b7d52c21e01f8cf3af3"}
+{"text":"i don't understand why walgreens declined my card","label":3,"group":"0df92691ad582c6dba5cabb50c038cf1276b7ebc7210b1cecc35e4a96a33ea10"}
+{"text":"why did my card not get accepted","label":3,"group":"0f5570c4f7d6d2b1fb42df9c8565ff4344067cfef501675c6769467af75142cd"}
+{"text":"do i have enough funds in my card","label":3,"group":"47486eed7fd7e3c13c1a6dc761a52addf30f3e567d5f29c546d7752e0abdb430"}
+{"text":"what was wrong with my card yesterday","label":3,"group":"1601c876d4b3e8caba5b4fb9464c801e9af8fcd97cb63a42f8ea249731952afe"}
+{"text":"i was at costco trying to buy groceries and my card got declined","label":3,"group":"4d3f3a13bdd3f7a94417b997dc89a32deff56c09bd72a69943569d4c969edb56"}
+{"text":"trying to buy a mug from target but my card declined","label":3,"group":"ca3a208bee9ce52b75d408cb5db4f701cd3073f2f562476d54b8077bc4b9e37f"}
+{"text":"please tell me why my card was declined","label":3,"group":"ba50aaae69c91ccef6e7658921513b5b29a5948854fc7e37114e3f7450f6c474"}
+{"text":"what is the spending limit on my visa","label":4,"group":"0866d16707b98a7bcc541e3962c0bddc704662eecd09eaa03acebf41194649f1"}
+{"text":"tell me my visa's credit limit","label":4,"group":"ce0be97fe78d486ffb5313bf5e4a5ed795a0ceadf047a42b4ff41f059336df1f"}
+{"text":"what is the credit limit for my chase card","label":4,"group":"ed6dd1ba341f7f9104cf41d148a5de3fad98fc21308e59291ea8e151f34838b2"}
+{"text":"what is the current credit limit i have on my wells fargo mastercard","label":4,"group":"b3bc8179545a38f986234aeaf622ca4bf8cbb051617651448d0977fc3625762f"}
+{"text":"what is the credit limit","label":4,"group":"70fc776c88bc61860a6da25672600d949f42b856bb4e4dea0ce37bf003c15722"}
+{"text":"what can i put on my bank of america card","label":4,"group":"6e1eba25d5a53fec0c3a7f3d8707acfd97af1af66fac81f2fce9b019b04cd724"}
+{"text":"i would like to know the credit limit for my citibank card","label":4,"group":"3176303ca1bf99f1c3a7b2cc644d360b159f8ab6833add97df7b8872d63a38c5"}
+{"text":"how is my credit limit","label":4,"group":"9d506bb0dbc11bd6023c46c1d65d28c6d820b7e66770c5c0fbccd78c4d12457b"}
+{"text":"what is my spending limit on my chase sapphire card","label":4,"group":"d19c03fc7ae9d8930baaf8279e0b7e834b5b9f7434d1450c20ba59c4b231e1a5"}
+{"text":"i would love to know my spending limit","label":4,"group":"02967abec8d872c5e4913635ba17dc605f19c4c5a998ae96ce1af27c564b7add"}
+{"text":"what's my current spending limit","label":4,"group":"6c21dc34de2af35e07d34bef05ee5f5f9e7ea0692d00a3ac50224f1aa2b26d92"}
+{"text":"how high is my credit limit for my bank of america card","label":4,"group":"1fd3a173c3bdaab6d7face0057529c517ed3619918eb94fe8e5784fbfe0e3348"}
+{"text":"can i please know the credit limit for my citibank card","label":4,"group":"db8c594497cecf0b1145654074c7d9bcaf792e7a5ea1882f86fa9b5badba53f6"}
+{"text":"what's my current credit limit","label":4,"group":"3305d8769a4953a9118d2436ae51fbd72a7720132a63f6a6cb6f254ae0cd90e6"}
+{"text":"what is my credit limit looking like","label":4,"group":"b3bf0bbf56ff62d1d90b08cc853a0fef2fd06256a9c56b6c8aad193ed748abb0"}
+{"text":"how much is my credit limit","label":4,"group":"6a3b0d49c283e94f3a5c8f3a776c4b2e0cbc419c71ad137d01664393cc20a5b5"}
+{"text":"what is the credit limit for my usaa card","label":4,"group":"63834da0909e4f6d11c9a45563f8f7df57023986ceffbd0783cd3887a24f4f77"}
+{"text":"what is the limit on my credit","label":4,"group":"2a6e05cfbb4068343d90758d8729ff882517a7fe74b1bce602bfb7d55cea43a9"}
+{"text":"what's the credit limit on my visa card","label":4,"group":"87abd96cc7a7b6f5dfcaf967e45a2eaf0445171effd2ec2795ac8ce3dbf81046"}
+{"text":"whats the max i can spend on my visa","label":4,"group":"695c7f5bd544e131e203cfd2540631a2f3be55a08c2f4266a76866e13d99052f"}
+{"text":"i need to know what the visa card credit limit is","label":4,"group":"6fe28c91cad589b3bb8f8aa53acc91cc4b1bda3aabb79ab4e67ab438907d0b6e"}
+{"text":"how high is my credit limit for my target card","label":4,"group":"aa6504827a2807dcef6a42b64a69b16197dd4e4e3a62a24ff45ff03f4042fdce"}
+{"text":"what is my spending limit on my mastercard","label":4,"group":"6972863398e6a42f69530774f644ee17056a16aa8d54470f3b7ad65514ab0b52"}
+{"text":"look up the credit limit for my visa","label":4,"group":"0be7cd0cec38702ecfbf3b65e72e2a2f4d0161e36e5eecf67829101abdd80a0c"}
+{"text":"what is my credit limit","label":4,"group":"96cf814763db84575b752e956b86e2a4ab5cf5ce004dc5906316a1a07229c219"}
+{"text":"can you tell me my spending limit","label":4,"group":"81a782e322950661b6d56b0d4a454447d83ef8367dbd699a1db7911c51e2879c"}
+{"text":"how high is my credit limit for my childrens place card","label":4,"group":"1cbd194a5a55db609aa4613b92c97b875cec4bbb983f84d3d942dd3ea66a8399"}
+{"text":"how high is my credit limit for my american express card","label":4,"group":"2df96eed682ce49b6a3f2f3d35b83e97e31337b2397d7af4682af27e3b7b60d3"}
+{"text":"tell me the limit on my discover card","label":4,"group":"7f3494c988f2d2f95ca9261572e4012143b83abbb549d08933fc38aa6f673b63"}
+{"text":"can you tell me the limit i currently have on my barclay card","label":4,"group":"c17da3add80ef572d0f6159262f7fcb761f953bce0a5d4dcf78e20fd6ef9be3f"}
+{"text":"i'm having trouble finding my luggage i was on delta flight ab123 out of new york","label":5,"group":"7283c52b7ae666e876a398dcdd1a332935cf94736d277e577f176608227500e5"}
+{"text":"my luggage is nowhere in sight, it might be lost","label":5,"group":"4e99747589e41c39394664980ecd53a6eaf7327e3846c97d166af8693da32fa2"}
+{"text":"locate lost luggage from flight america airlines in o'hare","label":5,"group":"7d539c77fa275c64656e690097d9d9b66975b3452e7c1937cd6a5d19fcd9a456"}
+{"text":"lost luggage on flight america airlines in o'hare","label":5,"group":"c60634de8bf87411d2b5956b8ede375888ab26b9cbbe2d0d688305361fb4a529"}
+{"text":"i just traveled on american airlines flight ab123 out of dallas i can't find my luggage","label":5,"group":"e399ce4f8d7bcb0deafef87ada26e3c969eea38a93b3b8f62701fb3fb075bf96"}
+{"text":"i was on delta flight ab123 out of new york and haven't been able to locate my luggage","label":5,"group":"ed9b07c42bd6b19a299c65eade55c245e467fba8d05b9aa796b9db93f5ca0abc"}
+{"text":"how to find lost luggage","label":5,"group":"c3ec40e44b613c1b360a19238bf8ec574e09c0aaaf238f550123fa18cc65e65e"}
+{"text":"i got to vegas airport but my bags didn't","label":5,"group":"a777659f1caf865e879f2d5c045d1b42e6d1ed4845d14050b5edd7df754fb0c5"}
+{"text":"i flew on southwest airlines flight ab123 out of dallas and i can not find my luggage","label":5,"group":"87d579d77a61572e3730b37772a5f777cacaab8f805378fd43488b3f9492b99f"}
+{"text":"what do you do if your luggage is missing","label":5,"group":"2c0c5808dfa9f54fb9dbd2bd78f073d1a790013cdd12f6d45171c32b22749546"}
+{"text":"help me find my luggage","label":5,"group":"99bb0dbac37e41f74ebddcde5c222a8cc3521349256f489d2cf61ee7ab67711c"}
+{"text":"i miss placed my luggage i was on delta flight ab123 out of new york","label":5,"group":"7e91938ebdad0c78eb009edc6294e743d5be333efc23f585cf55aa5220337bdf"}
+{"text":"who do i complain to about my luggage not arriving at the airport","label":5,"group":"27c5daa60a69702bdf80b621317cf876e30f1dd15d5d230f7594421f96bc800d"}
+{"text":"how do i find lost luggage in an airport","label":5,"group":"7e5db1563b623371611e0feaad7561579162182bc62d76db78e5ec6262234cdc"}
+{"text":"my luggage is lost, i was on american airlines ab123 out of los angeles","label":5,"group":"04ea7fea0bf6c8fca289aa689f6cb6188610647361fc413d9cf9adc5d6f2bb48"}
+{"text":"tell me where my luggage is","label":5,"group":"0dec2a7cf07ddeeb4339edcbcf54087e213f198cbd9e9d41c5d19d149ff5b2bb"}
+{"text":"where is my luggage, i was on delta flight ab123 out of dc","label":5,"group":"1ea61098ab8200ecd4e1b7511e88a9f6f525f8dc139dacc91f89775e56116cad"}
+{"text":"who can i turn to if i lost my luggage","label":5,"group":"4c1cadab16a63bdd1a73f5ea44cfa3a736e7dac01a653b3b5da1427afe8fbe6e"}
+{"text":"i believe that my luggage was lost","label":5,"group":"af181d349ca03e76e38cbdea37c594deb9e11d4b4555dee9e01cfeebbcdb4d21"}
+{"text":"it seems my luggage was lost","label":5,"group":"9378fdc9a81eff834dae9623857d8ed562406f6266be447502db559238dad520"}
+{"text":"i need to find my luggage","label":5,"group":"2a0c40e9b7ae5c2946206189b91e41fdd5c2071355abc5d680921dce2161692d"}
+{"text":"what is the best way to deal with my lost luggage","label":5,"group":"0ed15c65673bd11832064ffeccb0d78969cf376940fe69bd58b4cbff59319720"}
+{"text":"can you check where my luggage is off jetblue flight ab123 out of buffalo","label":5,"group":"02aa985641c1e7a92696eaa1f3d5cb7acf83c700ffb2baf0eb289c98a9e7dbba"}
+{"text":"can you tell me what to do as i am in the airport and have been for some time and there is still no sign of my suitcase","label":5,"group":"e754fdd3daa8b2187418c023cd5efedcd36df19c61243627853df47dcf511970"}
+{"text":"is there someone i can talk to since i am in the airport waiting for my luggage which never came","label":5,"group":"743c0c6eeb2110156d3ef848be3f102256596f9e91cb79fb632bbd19cd7d4efd"}
+{"text":"i lost my luggage, what now","label":5,"group":"465534179a11555aa0da2b137f286f16e3d3824e8819b6114f6dd60bd6b56976"}
+{"text":"my luggage was lost on the flight","label":5,"group":"205f2e460a7c78928ec169aa846f49ff7858a456d7b7db2b4f3f4fe53743c939"}
+{"text":"do you know where my luggage is","label":5,"group":"2b307de1fdc5e8402aaeeffbd4f32600cc5dbd14e4cf199fbbec9d03925a576e"}
+{"text":"i lost my luggage coming from new york city on american flight ab123","label":5,"group":"68c2598dd0ca4e118a8daec2d06b1e3158768bae5fc363318c2897944ce02a1b"}
+{"text":"do you know whom i should contact since my luggage did not arrive","label":5,"group":"e8cab978a5522dbad7e9f278e330afc1bf144f19d2ed62224597ff29b424216c"}
+{"text":"book a flight from pensacola, fl to houston, tx on 17 february 2019 and returning on 7 march 2019","label":6,"group":"94fd1f28b0d4ae7f6eab27fc5ca868d36d32f1ee9776ec8ace0ea616497991fe"}
+{"text":"buy a flight from santa fe to jacksonville on new year's eve that returns on the fourth, please","label":6,"group":"5657b5f3953397c088122126b4e0f331cc1cb57cef4dae29cf313c862ae233bd"}
+{"text":"get me a flight from ft lauderale to houston on southwest","label":6,"group":"ff91d435ebe707909e0d30c1715a3b1a8f9a9d4b33af8f2afce97407ea1f9a15"}
+{"text":"buy a flight from phoenix to el paso on august 30 that returns on labor day","label":6,"group":"ec513fad84a01d12843c8dd5ad501e01011c77fa29292452c637ad3811f0889a"}
+{"text":"show me roundtrip flights from dallas to houston for march 7 and march 10","label":6,"group":"3f57c4a1198355b6187aefe835bc7520dcab83c68bc75a7d76ba2aa9b7c8c637"}
+{"text":"i need to get from jfk to dallas with united for under $500","label":6,"group":"33f14d91aa907db69317171c21c14879c49c6e7f99a447fa4a80ad9fea9e9c81"}
+{"text":"i need a flight booked from dallas to miami on american airlines","label":6,"group":"4ce7acb198a732456da324bd30d155cb7eb514195ca08d49480277f3c90003a1"}
+{"text":"i need a flight to be booked from san diego to boston through frontier","label":6,"group":"85a9b1ea810e787a8d39deb966d7c2a479580c82451d611a1ec694e8e78d46b7"}
+{"text":"book flights for me from nyc to la on march 1, returning on march 5","label":6,"group":"7ad59419469ef03a52cd9ecc615caa6aa6bccb0b751479fe861db38d4b77ebb9"}
+{"text":"look for a flight out of la to chicago on march 3rd for under $500","label":6,"group":"be4bd0658e3ac7d4a466233d858b259c9c024b2b087a2473f0c103be05990f21"}
+{"text":"for the dates april 1st to the 7th, find me round trip air tickets from la to sfo","label":6,"group":"55fddaa5800ba1233f8a320a55842bd439db1eab40c71c4826fbc2fa36cfd909"}
+{"text":"i need to book a flight from texas to new york on may 25th and returning on the 28th","label":6,"group":"f82b37feaf22341453de10d8ec8a2cea7f52871b1d424d5ecc2fe20732fc20dd"}
+{"text":"i want to find a roundtrip flight from philadelphia to sioux falls from august 3rd through august 25th","label":6,"group":"2b137f8c1f9fe6225675b2d8ac1abe0fb8af248c98b59735388a24d24fd03d14"}
+{"text":"buy tickets for a flight from nyc to la on march 1, returning on march 5","label":6,"group":"cf54b666a0d4075f5bc888e0d72e51e2017e1ebde8d4a4ae60022779fb2bf38d"}
+{"text":"i need to book a roundtrip flight from dallas to los angeles from march 2 to march 10","label":6,"group":"487d214c0681b168152211de9894af842dc4eec24552eecf17a4a477123d7af8"}
+{"text":"could you make a flight reservation with air emirates from orlando to london","label":6,"group":"3ebd0372cc546cd36f5def81d1477f644d150d79898ba4497ea1cccef6d6e627"}
+{"text":"book a flight from tampa, fl to baltimore, md on 11 february 2019 and returning on 19 march 2019","label":6,"group":"d386bdb9d67964341bb61e05222fc0098a054940ccd70ee27c3110a2a418a929"}
+{"text":"i want to book a flight reservation from texas to new york on may 9th and i want to come back on the 15th","label":6,"group":"5d39050a15febee25845a245e4f412c3d10c8875fe288d3ceef64bb12d145c72"}
+{"text":"i need to get a flight out of denver to houston on friday for under $250","label":6,"group":"49690e7e4a93fdda4fac5df91a69aabb1ef7ac3e617eb5b94bf069706aa0bf59"}
+{"text":"get me a flight for tuesday on spiritcom to las vegas from chicago","label":6,"group":"6014427deddf59ce868789dadf85c0692a131ef3ed87eec83dd5567767b26caa"}
+{"text":"cheapest fare for flight from tehran to new york on august 1 with return on august 20","label":6,"group":"50c925897b4c4615153296bdfeb17066f66c78c3c1d4a947faab609ae787b8e2"}
+{"text":"get me a flight booked from houston to phoenix with american airlines","label":6,"group":"7ea501253bc1965b51a1e892fcbb5d17974aedf4eec4f5d1dcf47e100a5967f9"}
+{"text":"find me round trip flights out of lax to sfox","label":6,"group":"a7ca2ce2ebb8df97ee105f1da0c2f1c0fe657aeafee788750d5c222f4bd852b9"}
+{"text":"find me a flight from ft lauderdale to houston on southwest","label":6,"group":"67ba58a3af62fecc6a1e0d38aa612a2af4416197c59f8eea0d8a53209903101c"}
+{"text":"i need a roundtrip flight for 5\/2 to 5\/8 from nyc to los angeles","label":6,"group":"7d78183d1543b1bc174fe67c1291615be540dde69028b0ef9f6b367a6b340d58"}
+{"text":"i need you to book me a flight from chicago to montpelier via united","label":6,"group":"3b8748aefdf80e9b13edb86473800674cdf5997f61d3b4d0a118ab0e6132d026"}
+{"text":"would you look up roundtrip flights from dallas to houston for march 7 and march 10","label":6,"group":"051699ecc0b1f1ee924af202f56e964803cd97a475bac3aff7bd75b06c4319e6"}
+{"text":"list roundtrip flights available from dallas to los angeles from march 2 to march 10","label":6,"group":"f6ce111a740d3ff9b65957a94c86674558d95dc848cb093536bf63941fed0b65"}
+{"text":"compare fares for al italia from bucharest to tampa returning before thanksgiving","label":6,"group":"1868bf7059d17a2b769798f75044c012c9443dc6edbb44ea5c55d319c9eed96e"}
+{"text":"are there any flights out of la to chicago on march 3rd for under $500","label":6,"group":"b8321225d81cd5de1d311adabf5b903d4bc88f4b7929ca7aef8d261bcc5057c0"}
+{"text":"please inform me when my flight scheduled to board","label":7,"group":"11bf4a4f6ca3a6af5ab379cf5afdf14213042558fa6788420c72e98e3ce397a3"}
+{"text":"can you update me with the status of flight dl123","label":7,"group":"25916511fefdd84c143fdcca17388c359548742eddc1ee8ecdd780b1db2f05b1"}
+{"text":"what is the arrival time for my flight","label":7,"group":"6dbd8870f05ec701330b6af8b03072479071a4971c36f186f953c0691d079edf"}
+{"text":"what time is my flight scheduled to leave","label":7,"group":"39f1d23e1b5221af558ba770fd30777295fb28b0d14fa41e6219b1507f792be7"}
+{"text":"is my delta flight on time","label":7,"group":"55574f1eea571c889308ddcc9b37382d42ef7c8ea90a6e63bfc58efffaef5a6a"}
+{"text":"whats the update on flight dl123","label":7,"group":"652b3c855c7eb8465e10bb25f0cbc4d54dd26f9c25be0bcee83f04b6037c63e6"}
+{"text":"when can i start boarding my flight","label":7,"group":"238c2d910f68c82d270da67880052c93886273d785a2271b7430b0ed582e8ee3"}
+{"text":"whats the most recent status for my virgin air flight","label":7,"group":"3485f02c2ac60cd75b85766af6f7a1666a7e809b792c7e6f529de690ded5862c"}
+{"text":"when will my delta flight depart","label":7,"group":"c0597fb03820ffb27e2d38cb3eb2800f712fe8374c00ec70ab75ed342c23bb10"}
+{"text":"when should the flight land","label":7,"group":"b2e8fe00fc22d393873b039496b33c891fa23e0269b8f37b96d305ca841f51e6"}
+{"text":"when does boarding for my flight begin","label":7,"group":"270e5635f4410d6465590ebd114acfdda2d86b2f9709d5819e936ae883c1b209"}
+{"text":"could you tell me the status of my frontier flight","label":7,"group":"1d58d299f3d3a23eb75c05185b3a7fc1566dc8d06e025825a32e70f9801c40b0"}
+{"text":"what time is this flight supposed to land","label":7,"group":"97f391f01993194f37b494cb521d4b76134b17d64ba5d53df000a2a9fe1f3f7d"}
+{"text":"i need to know the status of my alaska air flight","label":7,"group":"d57f147de81913861a970d47bf68f9060722d05f574b8999f0231cf187451fe1"}
+{"text":"i wish to know when my flight will land","label":7,"group":"ba2b0f78dfd0fc314922271e1092e146723fbcb9f8aa00a840ffe876bccf69a0"}
+{"text":"what's the status of my united flight","label":7,"group":"14be6d39fa509260125753a81447b70d9ce35c46129ef292fdb43308b62bd4ad"}
+{"text":"is flight dl123 coming in on time","label":7,"group":"056ffef8b1c5fcf89fc14b5fefd8464da2a422674f5719772743b5b94d4f1809"}
+{"text":"how long until my flight is here","label":7,"group":"09753e171e062cf4d7aca639cfebce81de089136f697c202503c2c1c446d1de0"}
+{"text":"what time will my flight be boarding","label":7,"group":"a6d00616c1c95f6e4f47fa60a12063341ee9ce7c97efc03f28fb3a32f46f98eb"}
+{"text":"what landing time is scheduled for my flight","label":7,"group":"e56f77a287060781cff3baca974da9ae7e338105b6094d146abaec87cf8dd4fd"}
+{"text":"when's my flight getting here","label":7,"group":"60621aaae7396b7f41e45b3db0c62faa07c3d3685e6dff1ef57937d9040891bd"}
+{"text":"is there an update on flight dl123","label":7,"group":"2bbf2c3714cbfa217ace46686d583e23f3f0554a1c3b6346923fcd4cd1c64fd6"}
+{"text":"tell me when my flight will land","label":7,"group":"9bf68adfa398256714c4eb856379947888b62e4df4e631173e99c6d48d0a12e5"}
+{"text":"tell me when my flight scheduled to board","label":7,"group":"5453178c32ff7cb0a9f565c61989fec3d921ea441521643cfbc1faaff0dc3312"}
+{"text":"what's the latest with my united flight","label":7,"group":"a301af5fe713bfbe89647192dd257900161b6f0d81146a9c69ce10bfabe212e9"}
+{"text":"what time will i be allowed to board","label":7,"group":"2dbe6a8b9d450d27793bf0078e028536714bb25c14bb65b5a03cea662dc4b7e7"}
+{"text":"i gotta know when my flight will land","label":7,"group":"d2c1c020b9de4a0ac215f34cf6c9fde0111cd21606eac1c93c4f5abe65b03ad5"}
+{"text":"update me on my delta flight please","label":7,"group":"195a1f08e36f1174dd4f07900e78fe9c4a36997819cf68bd1470e3a571676f35"}
+{"text":"give me the status of flight dl123","label":7,"group":"0a3e7f7709c91628c5ce1de572a488515f540be5b9063aefb3a6b0851f4924c5"}
+{"text":"whats my delta flight's status","label":7,"group":"c327b1f92135d41f4339dccdc8ba251cfeecc882fd4a42fc4382ecfd4f9eb48c"}
+{"text":"i need a hotel in austin near south congress from 3\/5 until 3\/10","label":8,"group":"540f074dc0d54bb6c88ad44addbed0abb277a87dbd5e80875cbc8d666116255c"}
+{"text":"will you help me book a place to stay from monday to friday in pittsburgh","label":8,"group":"22ef531d7249e61a6c521b6cb2613f111b6a6163faad329b490cf5c5c9947075"}
+{"text":"help me a great hotel in vegas for this weekend","label":8,"group":"0ff0930a4b7facfa51abcefb0f363fa10005641bc06a76c303fc425f9112929f"}
+{"text":"i'd like you to book me a room in austin near google's headquarters from january 01, 2020 to february 02, 2020","label":8,"group":"b6096c9a2b8e4db6dee56fb431073217e0c24e60d2a2904077a09345536f47d9"}
+{"text":"i'm going to need a hotel room for 8 people in tallahassee from 3\/10 until 3\/12","label":8,"group":"8da574105fbfdecef357bc7975ba23ed8634fe6df4e0eb485c375c8413c5b5a5"}
+{"text":"book me a hotel in st louis near the arch from march 2nd to 5th","label":8,"group":"724272eb90d208f0bdf08ef026b9a9e619d72bc3ec6e20a48df36fa62b59eeb5"}
+{"text":"i need a hotel in new orleans from may 2 - 5 near the french quarter","label":8,"group":"5134247636dd937737db5535d0cf2e207ead0c4968738597a21715b1749fa5f2"}
+{"text":"look up hotels with positive reviews in new york city","label":8,"group":"6c1437aa5eb324f2949bd87dcced1f6b48166814533d3e59b5a545d0f40ce600"}
+{"text":"book me a hotel in seattle near the space needle from march 3rd to 5th","label":8,"group":"e9d4d9ff0e804460bb848b1f749115544fdc2533ac9d1e1398d7586600c1640f"}
+{"text":"show me a well reviewed hotel in evans","label":8,"group":"11e065bef3de4d358428e6e564d6a0579f6ce041ef247a22c5a9dc4e26727c00"}
+{"text":"which hotels in evans have good reviews","label":8,"group":"19d5ef2d99e29b7b6a07ed3f3e90238db01822a3ef3aed45f1f3cc5911f8e049"}
+{"text":"i want a hotel room for 6 from the 1st through the 3rd in seattle","label":8,"group":"8b0e47f3bd961e43c4054a44c7721bdc1c1c5436be0dd63c057b7149857ebdf0"}
+{"text":"find me a place to stay in cali november 11 to 15","label":8,"group":"836ead27ff660c37a81892bb52d97455468e75eb66207e6612359c3afea63d6a"}
+{"text":"please find a columbus, ohio hotel with good reviews","label":8,"group":"37b30291cb13c91286cb64c17f61f446cb7c26b3973f93ddafcc407632ae9024"}
+{"text":"please help me book a place to stay in pittsburgh from monday to friday","label":8,"group":"371c5ce568d6059ce3893b2a79c4053461b0a7b45b544580da44e0e991098429"}
+{"text":"can you find me a decent hotel in denver","label":8,"group":"9144190a41866438c9202cc482e06d3fc6a2352a707b1237bd2c65148695c111"}
+{"text":"can i book a hotel in new york city near times square from 3\/1 until 3\/5","label":8,"group":"2ff8d5fe89ad1fd4b4796aa21f3fa78ba7859ac608b7986d4ab4cc5a5b0262cc"}
+{"text":"get me a hotel room for 3 people from march 12th to 14th in chicago","label":8,"group":"1f6edd1db1580f7ec6e2a9d25a11f69a1b4b268baa954f9a359a38f4482e4059"}
+{"text":"help me find a hotel in that has good reviews in columbus","label":8,"group":"3c5e8c26b4fbe5830d589cdb938d78ea321bb3429e7ec95b8b345a99c2057840"}
+{"text":"i need to find a nice hotel with solid reviews in seattle","label":8,"group":"e303f04e66d758bc1bb631c9da8a39b6cf96ceab3e874939b8b0e96351d5b0c5"}
+{"text":"find a hotel with great reviews in san francisco","label":8,"group":"1352ab69cab8ec943e941c223a5059a44b54560e6268d0c232cba2ca41c4ca45"}
+{"text":"can you book me a place to stay in denver from wednesday to friday","label":8,"group":"eaa04a1a0c859e5c4e225847cba979c3f82efa85436e041a716aaa6a73764687"}
+{"text":"find a suitable lodging in vancouver on march 16-19","label":8,"group":"24f4e8380dbfaa5e5591e95dbac501060fe1f9a594dce2600efa864e7fc136bb"}
+{"text":"i'm inquiring about the availability of a room that fits 10 people from monday to tuesday in manhattan","label":8,"group":"ddd28e69b3934ba2cb6dd5241664d87599f11d7a504f0b9f124286dba31811ec"}
+{"text":"help me find a well reviewed hotel in dallas","label":8,"group":"70fd97936cfa944db82a37ecff04532fb5657f424836ad3d6ac1167c84c661b9"}
+{"text":"find a columbus, ohio hotel with good reviews","label":8,"group":"3852dd9c2adfa1db5b634fd168d6a42eb0e6f006c2e42f988a745bab358ffd6d"}
+{"text":"find a hotel in san francisco for march 8 & 9","label":8,"group":"d3f4fe86462bc56b26ee61dde94d1b47c9b3123bae9c9b7d47896ab32c6a0269"}
+{"text":"what hotel would you recommend in lakewood for 4 people from monday to wednesday","label":8,"group":"c32827be07433b67e28446cd592b6ec5d3570187c621917485e8019f561aa36a"}
+{"text":"i'm going to need a hotel in tampa near ybor city for march 23rd through the 28th","label":8,"group":"3e50fea3aaffebadacdd88a546c0f5927ef2e693adcb299055206460174ccc4b"}
+{"text":"i need a hotel room that can host 5 people from tomorrow to saturday in denver","label":8,"group":"c2577807be7212c296ae952a93bbe9d16f101648943bbde0daa52597a327e703"}
+{"text":"do people like chipotle","label":9,"group":"1ec87cdc971262a78c2eb99ddf9cb52bfc29444d983dc10a3c3d657becfa4a2a"}
+{"text":"does applebees have alright reviews","label":9,"group":"44090c56a82882858ee1fc58ea2b65c1e0fb4f7bafc00d940d6ed43cd39806bf"}
+{"text":"tell me the ratings for the local denny's","label":9,"group":"da7f59fd8759c3bb76f28701688a0fdd603d4610c30723347ce476057d506509"}
+{"text":"does pizza hut have good reviews","label":9,"group":"efb9bc6632bf1cd682c27d7ec632d7f29a708ca849db955917b3f36613ef6857"}
+{"text":"what are people saying about chipotle","label":9,"group":"0a5bdb516ddc6031a36a62f59e8f7832f004ecd8c066a5b8bd06294760f72970"}
+{"text":"is the sushi well-received at yakamoto","label":9,"group":"c693a32f2c96d8327e55eee008dacb4dceb59564252d017dd37ebd0f7abb92fc"}
+{"text":"what do people think about the sandwiches at wendy's","label":9,"group":"cec86c7c832bdb2ec83cafb6f42ac37ebf526facc3a45beea09e80cc622270b0"}
+{"text":"can you tell me if eating at outback's any good","label":9,"group":"3449e25d29323143f7673930a0695579a8dfe9d3af0d72caa778e4baa696dc44"}
+{"text":"does longhorn steakhouse have good reviews","label":9,"group":"fc2885fb2b105b4abf3deb4354ae39e6179953ef4fedd1709ef66c6171e76c50"}
+{"text":"what reviews does miyabi have","label":9,"group":"b71bcd68434c0193dec884f4d12c6ea3b953f31a18b810568dc4f281f75d42bd"}
+{"text":"are there any negative reviews for wendy's","label":9,"group":"977f2c49e8c8e9978cdbdab30c548b1c3e975c87df09a75d380f7ee702b4e709"}
+{"text":"does bjs get good reviews","label":9,"group":"092606485f28c0a0e74c646db9297c2ab05a6d76275c5f31f0aed4498ed13416"}
+{"text":"how good are the ratings for outback steakhouse","label":9,"group":"fe7a2f7fe86e242caec001a36661e86e32c81b05642888b58fecb998c0029b38"}
+{"text":"does chillis have good reviews","label":9,"group":"b6147c8afd8ad2594eebd0bd59b065b0f09750841110d49eeceeb6782deaae35"}
+{"text":"how are the reviews for cracker barrel","label":9,"group":"52a7f140b98ffd99f89c80732d66cb5187d5588bddddd2d87e6b2c40fed41903"}
+{"text":"has ruby tuesday got good reviews","label":9,"group":"7d061383f03f0efcca19b773fd803773e9ad3d33227afa1f4587848e33e802c2"}
+{"text":"what's the reviews have to say about burger king","label":9,"group":"fc8802c5b3babca614dfce335561845ed6d7a9ca2fc310f74a2016715fdde437"}
+{"text":"tell me how good ihop's ratings are","label":9,"group":"ce6c1dd6524e4b96e0e7db2cfdf17025866b782a412e9e9b81bb1da0af4e654e"}
+{"text":"does mcdonalds have good reviews","label":9,"group":"6ce29e70108729b5df07a990b07fbc0548b870c2b9a33390807f55ddc51b9484"}
+{"text":"how's the sausage pizza at pizza hut","label":9,"group":"5412d5f2ce5f356d002ae51ee43a0386ee54ce368f7c837a81afc2169e751547"}
+{"text":"how does yelp report the enchiladas are at jose's taco shop","label":9,"group":"77e145a144afbecf1aacc99fceff0e209bb76166744c749316e88880fa974f18"}
+{"text":"does the mediterranean grille have good reviews","label":9,"group":"0176f391acc36a0209e606b05a683ae4652db1a4a7a86f1e787a67cb33c666c9"}
+{"text":"how good are the ratings for the olive garden","label":9,"group":"a2777b5a36a8ee81d3889d1333c7e5988bbf4deabe76551f9dfd2697725b1de3"}
+{"text":"at yakamoto how is their sushi","label":9,"group":"c941fe7c4ece312eeb16b3b1fe4500fe5f8243f779f9bc23083a8a2a04b5ad19"}
+{"text":"does wendy's have good reviews","label":9,"group":"b3a59622858c1868fcf982016579f0b6cc32eb4b0309c922665a51c35422e5ca"}
+{"text":"tell me the reviews for chipotle","label":9,"group":"ba84067bdd461deca5a4521da2eb614e6585d517166fcf504992e28bcb7f189e"}
+{"text":"what do the ratings say about korean bbq","label":9,"group":"9f27a783ac16d895907edd3841adf544e6713c0b768cbd64fcfe8ed9c538a43b"}
+{"text":"what are the reviews like for zazie","label":9,"group":"a1e22d6f005f8ed2ce7413a795b9bd9d45503b8d173df730bfb3c14cbc047350"}
+{"text":"does ihop have positive reviews","label":9,"group":"5694633a5ec01b0125ed7c447aecdce23d3bf02dc75d4ce951d8fc026b50db7b"}
+{"text":"look up the ratings for olive garden","label":9,"group":"ace664eaa9f060acd897ceb695025c79e61c3f91e1d4dcbed4802b6527f49c78"}
+{"text":"can you get me a table for 5 at johnnys","label":10,"group":"a92abbc55231416d80efd1d049b90a1e52e28595f5eeb1e077a5eb8e846d43c2"}
+{"text":"hey, i need to make a reservation for three at umi, six pm on february 30th","label":10,"group":"adcc00bdf4cfd873dd2e066f5ff4ce510bd33ea559294b6885a93af956df2e0b"}
+{"text":"i want to reserve a table at 8 at long john silver's under the name freddie","label":10,"group":"cb9b8c523a006c60eb246b0e5f4784ec55185c498a8cbf9bc58ef1b33551c4f0"}
+{"text":"i think we should reserve dad's regular table friday for 6 people, use his name, make that close to 4:00 pm at the club","label":10,"group":"745aa492f7c95fa8502510596e7806e646a3de184b08329ee38cadc326e269fc"}
+{"text":"please reserve me a table for 2 pm at maxwell's on the 14th","label":10,"group":"ef38126186a21e84620b95d8108775b8357cb9f5b19db611828c74113ba0140d"}
+{"text":"you need to call the melt in lakewood for a table for at 2:00, monday, the first week in march","label":10,"group":"1f73062a439cb4f69f62cb639e7f112bef04d947b33842f0b04353e62b7753fb"}
+{"text":"now, i need a reservation for backwoods crossing at seven for 6 people","label":10,"group":"0d35f1153c4e22498a928967995308d2e9ef2e8ac76c55a1201825cca2f366cf"}
+{"text":"i want you to book a reservation for 8 pm at red robin under the name kevin","label":10,"group":"eb97b7c75de3709eb1146f36293c2ebb7d2d93ca6baf0c260164180cdf5b9174"}
+{"text":"make me a reservation for 5 at coral for 10 pm immediately","label":10,"group":"f41f60fcb13ed4f34e6a76e3bb35ef90f6d69c6fb92e056a44194907f8ed7a2c"}
+{"text":"book a reservation for 6 at shakey's under the name jason","label":10,"group":"c89c4f49e159f11154ddf02ef8d9c18928a8bee6be333ee759b66615b23b6a3d"}
+{"text":"hello, i'd like a reservation for two at the olive garden at six tonight","label":10,"group":"a8ffa66966e23805c63306c2f096066566eb81949571d67c062c31e26115a023"}
+{"text":"can i make a reservation for 3 at state bird for 8:30, please","label":10,"group":"d08ebc2c863dc0c39b612186d9b8fb143aeb3d7144093627d096cdbfbc2a8a65"}
+{"text":"book a reservation for 8 pm at red robin under the name kevin","label":10,"group":"6d4f5833c3a5f0777c88eb1c96a8c901bcd2f918f91880e84cf03fbf5e4133be"}
+{"text":"make a reservation for three at prime rib at 6:30 pm","label":10,"group":"c391774b8db2c74fc2058487da4ad9efa306be202aeb7d14be8ad9ae91bf16fc"}
+{"text":"can you get a table for 5 at joe's at 5pm","label":10,"group":"9742d5706e984e1281c19ca38a98ee91335c8944c79a9657b6f7264fbc3c651c"}
+{"text":"would you please make a reservation for 2 at olive garden for 5 pm today","label":10,"group":"88c22d7565ee3a18d42a551c9edf95f8260e7fad1be828d851231cdc6c2997d8"}
+{"text":"give me a table for 3 at o'reilly's bar for 7 please","label":10,"group":"4e9b10c6b2f1a53474dac03c1e5c3a67c89043be2f6108feacd32623603d8920"}
+{"text":"i need you to book a reservation for 8 pm at red robin under the name kevin","label":10,"group":"71b1ef34d1280f3dff30ff7d98974a07247de53b5d6ea1ef89030c4c658b6e7f"}
+{"text":"can you get me a table for 8 at johnnys","label":10,"group":"dc6c0998df93b6d83a5bd1c75ab8ba998b10f8062eb5692de2129b31ca273723"}
+{"text":"reserve a table for two for 7:30 pm at dibruno's under patrick donoghue","label":10,"group":"01c691b38f7da9569af98b637fe659b25a93977f826539b2000a7e1aae190565"}
+{"text":"can you make a reservation at the restaurant for tomorrow","label":10,"group":"84155f6df71c7f2ee75e645fd9c4fca71cb23845ec039e84983853b55b626ebb"}
+{"text":"i would like you to secure a 4:30 pm reservation for five people at morton's steakhouse","label":10,"group":"6f88f5c66f6a74672b7c06fe13b3db76c370362b750f09dcee506e5ca8daaedd"}
+{"text":"can i make a reservation for 2 at state bird for 6:30, please","label":10,"group":"33ff111f2bd36c65645521a64398429bb9dabaeb3e9915492646a8745d999515"}
+{"text":"i would like a reservation for 6:30 pm at pietro's under the name david jones","label":10,"group":"547a0debe2fcbcadb9338373f0e09186dbfec095455bc2a59775791e6d1fd518"}
+{"text":"can you get me a table for 2 at diablo","label":10,"group":"df806d85c9a9a57b824345e48a4cafc3c3650a36fb263ff25f14f3f61b137600"}
+{"text":"can i reserve a table for 2 at the olive garden at 8","label":10,"group":"ac4c038a8401df8782dc004600f15598b93d12f3f005078c522bd3205103acb3"}
+{"text":"please book a reservation for 8 pm at red robin under the name kevin","label":10,"group":"ff0e26fccfdf039d6153d9f36d6b8af126f5b49a2b6982da92fb34f1a21bb3c2"}
+{"text":"can you book a table at the restaurant for me and my husband","label":10,"group":"d226fd0b5ed266619b809dc556fa518863ec11eb9eadf387d32108cdeca89b26"}
+{"text":"reserve a table for 4 at red robin under the name kevin at 7","label":10,"group":"b591df9bebd90233e054e4b55cd3f5e7a47dd64f7add773a4a06f08e0a421840"}
+{"text":"make a reservation for 2 at red lobster at 8pm","label":10,"group":"df9e4cf82900edbf53d4254a1d0feeadd76ef142bdbccba2544ae968d73bee80"}
+{"text":"is it hot outside","label":11,"group":"cbc83f3b1363a9147ab7f08c1a47b029cbf660266b220f30688ac62a8f19b213"}
+{"text":"is it raining in sparks","label":11,"group":"cf8baffaf6770c15f331cf4503ac20a1ced045ef40db165fd5b394cc2b7a3cae"}
+{"text":"what's it doing outside right now","label":11,"group":"eaa78b305bfbadb8441b705a4cfebeb6df9139a04a638a58ca9b5f1142a3ab53"}
+{"text":"what kind of weather is there","label":11,"group":"f908705b5f4b8eff807fd2b36e0b4be2d0c3501a20ef315edccca613c36578bb"}
+{"text":"what are the weather conditions in seattle","label":11,"group":"9d7d353450f4af04ee0ad5af6e0e67705c633222e7047bffef2269ea53d876b5"}
+{"text":"what are the conditions like in sarasota","label":11,"group":"03931354cc9925b77da035c33ee17cb51bf22a353d120b11cea13653102f95c3"}
+{"text":"can you give me info on miami weather","label":11,"group":"311b9ee1a8c53e6845552c923601d473ab45159151697ddd8dd9d831a54427ce"}
+{"text":"how many of inches of snow did my hometown get last year","label":11,"group":"b75750d1c9222e1c403a619c18c70dab085f8bda1798c84a81b2a0166799ec47"}
+{"text":"is it going to rain today","label":11,"group":"6f957a16332b18c267f34fa891aca501276794ddd91d468172d535d35b11c6c9"}
+{"text":"tell me what the weather is like","label":11,"group":"6560ac3f08a17870013480d6df962f419e7f88161b0ac6dbe70d6be593f5a0a5"}
+{"text":"what is the weather outlook for seattle","label":11,"group":"e945725328bd604d05723ec22a609f812c1a77c869a3e84756feffcbcc5eebbb"}
+{"text":"weather in costa mesa","label":11,"group":"6c1d55568e06f9e608f2b87567b2777ccd4ee3b76568fdff453937e9332ac811"}
+{"text":"tell me the weather report for tallahassee","label":11,"group":"a7eeabc575dc8bc0a7da91556f8ac4345a71a8c1f72ea9b807497a8d38a90e91"}
+{"text":"what's the weather like right now","label":11,"group":"4478a51d4d9fb4a2744cf93d5da8c25033f37a8ed61f5a01ee0689face190e27"}
+{"text":"what's the forecast like for pittsburgh","label":11,"group":"729fe5fb1e8c9804429d9d545c244d30add349cd1368565aeb6b5b36f60ad15e"}
+{"text":"is it going to rain tonight","label":11,"group":"c42512b39319ac941e545a31f21f8130ee76a3549054b6943e59cc225af4e9df"}
+{"text":"what are the atmospheric conditions in sparks","label":11,"group":"341615e901a68333a3ac9ec128db017edc39c51530e3af71bb03408db0468e50"}
+{"text":"what's the weather","label":11,"group":"5f2db2e3662ec538a0925b4e5846311e6365f61a3c0ac72c6f725a351094c467"}
+{"text":"is it snowing in the next two weeks","label":11,"group":"c105139e87949482d970685833fe75583a92471c65132c34a5b9ca14b32834ce"}
+{"text":"when is it going to rain again","label":11,"group":"329f53ac7340481d77c0de7403144977a223f5a17a3ba81d859a0daaa550a9af"}
+{"text":"how is it outside","label":11,"group":"cebdc736e2c2a2a58f77b9fc2204afd8cdc899c28472354251586929c744a778"}
+{"text":"read me the current weather report for tallahassee","label":11,"group":"e5e6be05e60f56336b0938d38875196c8078be42196c5ea78f53355c06093eb8"}
+{"text":"what is the record high temperature for today","label":11,"group":"0b50c4f4d9b77a4f206e07f90d5e41d6dc6c06634dfbc59f7cf10c61fc59f00e"}
+{"text":"tell me about the weather today","label":11,"group":"2a6f89ff3faf1a81f9da7600c0bd382c0332016df30414043aa70c163befa753"}
+{"text":"what is the weather going to be like tomorrow","label":11,"group":"4a4ca4a6bbf61628144d029a2ea34f46569edf8abf28e312a90d404b1ee4b220"}
+{"text":"is it snowing right now in richmond, va","label":11,"group":"6847fc229203ae1cd42d1d25cce506929dbe34ef4d5b17eaca93976b057afc7f"}
+{"text":"what's the current weather","label":11,"group":"509ae2c2194585f63ccf1e1791f76727c894a480d00c6c36ccff9a0b3cfa9bfc"}
+{"text":"when is the next rain chance","label":11,"group":"d6ba3de2a22126a4711dcc34b6b4abd66f6434cc9b54833b379167293c4d6dca"}
+{"text":"will it freeze tonight","label":11,"group":"a7e434e24b137fa96e458a8be9e72716bbd8a5649a9f2ed0de6ba1865ea00693"}
+{"text":"costa mesa current weather","label":11,"group":"87ead8116169890e003afd9919563d04df819c28d99a405db3ade1d84358fb7d"}

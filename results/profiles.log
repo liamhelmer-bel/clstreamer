@@ -1,0 +1,725 @@
+Verified 14 input files
+{"dataset": "bgl", "method": "tfidf_word", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 0.1004171371459961, "baseline_rss_mib": 401.703125, "load_and_fit_wall_s": 0.008012056001462042, "head_fit_wall_s": 0.0, "accuracy": 0.9916897506925207, "macro_f1": 0.7836163836163836, "log_loss": 0.05276009440422058, "precision": 1.0, "recall": 0.4, "auroc": 1.0, "average_precision": 1.0, "false_positive_rate": 0.0, "records_per_second": 119431.63473410218, "cpu_ms_per_record": 0.008522334057486628, "cpu_percent_one_core": 101.77024784408393, "single_p50_ms": 0.19437848823145032, "single_p95_ms": 0.21032586228102446, "batch_p50_ms": 0.26384147349745035, "batch_p95_ms": 0.28455496358219534, "process_peak_rss_mib": 404.3125, "repeats": 5, "timed_records_per_repeat": [23936, 23936, 23936, 23936, 23936], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.20063952403143048, 0.20023546001175418, 0.20041013200534508, 0.20041591202607378, 0.20077933196444064], "trial_cpu_s": [0.20416840899999977, 0.20364129799999997, 0.20399058799999992, 0.20396179000000014, 0.20446466200000035], "incremental_peak_rss_mib": 2.609375}
+{"dataset": "bgl", "method": "tfidf_char", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 0.5876436233520508, "baseline_rss_mib": 401.8828125, "load_and_fit_wall_s": 0.02430928504327312, "head_fit_wall_s": 0.0, "accuracy": 0.9861495844875346, "macro_f1": 0.496513249651325, "log_loss": 0.050485625863075256, "precision": 0.0, "recall": 0.0, "auroc": 1.0, "average_precision": 0.9999999999999999, "false_positive_rate": 0.0, "records_per_second": 62208.31114191283, "cpu_ms_per_record": 0.01622589684311227, "cpu_percent_one_core": 100.97501892433704, "single_p50_ms": 0.20712701370939612, "single_p95_ms": 0.2245492272777483, "batch_p50_ms": 0.5084670265205204, "batch_p95_ms": 0.5566130246734247, "process_peak_rss_mib": 408.73828125, "repeats": 5, "timed_records_per_repeat": [12416, 12416, 12544, 12544, 12544], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.20137153699761257, 0.20098902197787538, 0.2016450819792226, 0.20004088402492926, 0.2013539649778977], "trial_cpu_s": [0.20345353399999988, 0.203073807, 0.2031415240000003, 0.2019968200000002, 0.20353765000000035], "incremental_peak_rss_mib": 6.85546875}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "bgl", "method": "minilm_linear", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 86.68094253540039, "baseline_rss_mib": 402.01953125, "load_and_fit_wall_s": 2.755307937040925, "head_fit_wall_s": 0.018969954049680382, "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "log_loss": 0.014157845638692379, "precision": 1.0, "recall": 0.9, "auroc": 0.9997191011235955, "average_precision": 0.9833333333333333, "false_positive_rate": 0.0, "records_per_second": 1510.7429993925393, "cpu_ms_per_record": 1.7550330156249998, "cpu_percent_one_core": 263.752590174058, "single_p50_ms": 3.1657049839850515, "single_p95_ms": 4.01519121369347, "batch_p50_ms": 20.787980494787917, "batch_p95_ms": 24.97681745153386, "process_peak_rss_mib": 578.33984375, "repeats": 5, "timed_records_per_repeat": [384, 384, 384, 384, 384], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.25417956605087966, 0.24992597597884014, 0.2627811610000208, 0.2622374889906496, 0.25043943303171545], "trial_cpu_s": [0.6739326779999999, 0.6671663770000009, 0.6838927339999987, 0.6854915269999999, 0.6643988880000009], "incremental_peak_rss_mib": 176.3203125}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "bgl", "method": "minilm_int8_refit", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 55.91133117675781, "baseline_rss_mib": 401.85546875, "load_and_fit_wall_s": 1.0389992520213127, "head_fit_wall_s": 0.016139527957420796, "accuracy": 0.9958448753462604, "macro_f1": 0.9107135496104538, "log_loss": 0.01347708236426115, "precision": 1.0, "recall": 0.7, "auroc": 1.0, "average_precision": 1.0, "false_positive_rate": 0.0, "records_per_second": 4446.846977230867, "cpu_ms_per_record": 0.5410640357142855, "cpu_percent_one_core": 242.21984899134395, "single_p50_ms": 2.238901477539912, "single_p95_ms": 3.143707738490775, "batch_p50_ms": 6.839921494247392, "batch_p95_ms": 10.471178489387968, "process_peak_rss_mib": 571.9609375, "repeats": 5, "timed_records_per_repeat": [896, 896, 1024, 1024, 896], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.23098435997962952, 0.20149107999168336, 0.20317141601117328, 0.22038452402921394, 0.22186953102936968], "trial_cpu_s": [0.5473286380000006, 0.48479337599999983, 0.5124627620000002, 0.541988302, 0.524316880999999], "incremental_peak_rss_mib": 170.10546875}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "bgl", "method": "decoder_pooling_refined", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 189.04826164245605, "baseline_rss_mib": 401.859375, "load_and_fit_wall_s": 0.25677500996971503, "head_fit_wall_s": 0.0, "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "log_loss": 0.02718241699039936, "precision": 1.0, "recall": 0.9, "auroc": 0.993820224719101, "average_precision": 0.9185185185185185, "false_positive_rate": 0.0, "records_per_second": 803.1235054196485, "cpu_ms_per_record": 3.2958253632812475, "cpu_percent_one_core": 259.9971424240511, "single_p50_ms": 5.678908026311547, "single_p95_ms": 7.335605807020328, "batch_p50_ms": 39.71848348737694, "batch_p95_ms": 48.87924195209051, "process_peak_rss_mib": 895.6328125, "repeats": 5, "timed_records_per_repeat": [256, 256, 256, 256, 256], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.318122066964861, 0.3440302219823934, 0.34360592998564243, 0.3174398110131733, 0.31875545700313523], "trial_cpu_s": [0.8437312929999994, 0.8855984540000001, 0.8645261269999995, 0.8357531869999999, 0.839423085], "incremental_peak_rss_mib": 493.7734375}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "bgl", "method": "decoder_int8_refit", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 128.32851600646973, "baseline_rss_mib": 401.55859375, "load_and_fit_wall_s": 2.2513022699858993, "head_fit_wall_s": 0.019785028009209782, "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "log_loss": 0.03882206976413727, "precision": 1.0, "recall": 0.9, "auroc": 0.999438202247191, "average_precision": 0.9714285714285713, "false_positive_rate": 0.0, "records_per_second": 2720.0844329424312, "cpu_ms_per_record": 0.8330006859374989, "cpu_percent_one_core": 227.61096542034784, "single_p50_ms": 2.814207022311166, "single_p95_ms": 3.144862101180479, "batch_p50_ms": 11.40747099998407, "batch_p95_ms": 14.393694227328524, "process_peak_rss_mib": 808.81640625, "repeats": 5, "timed_records_per_repeat": [640, 640, 640, 640, 640], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.23619847500231117, 0.24502115801442415, 0.23528681398602203, 0.22884755703853443, 0.22649454994825646], "trial_cpu_s": [0.5362173529999996, 0.5530087479999999, 0.5331204389999993, 0.5196032469999992, 0.5253060199999986], "incremental_peak_rss_mib": 407.2578125}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "bgl", "method": "minilm_linear", "device": "cuda", "dtype": "float32", "threads": 4, "model_mib": 86.68272495269775, "baseline_rss_mib": 861.84765625, "load_and_fit_wall_s": 1.3850993899977766, "head_fit_wall_s": 0.036966497951652855, "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "log_loss": 0.014157844707369804, "precision": 1.0, "recall": 0.9, "auroc": 0.9997191011235955, "average_precision": 0.9833333333333333, "false_positive_rate": 0.0, "records_per_second": 1854.150655191396, "cpu_ms_per_record": 0.5507280104166655, "cpu_percent_one_core": 102.50162576246157, "single_p50_ms": 15.969215019140393, "single_p95_ms": 16.292715704184957, "batch_p50_ms": 17.205233016284183, "batch_p95_ms": 17.770375366671942, "process_peak_rss_mib": 1284.875, "repeats": 5, "timed_records_per_repeat": [384, 384, 384, 384, 384], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.21223386900965124, 0.20493982499465346, 0.20851844100980088, 0.20710291201248765, 0.20640499499859288], "trial_cpu_s": [0.21843676499999987, 0.21099717400000007, 0.2131673730000001, 0.2111160700000001, 0.21147955599999957], "incremental_peak_rss_mib": 423.02734375, "gpu_peak_allocated_mib": 186.7177734375, "gpu_load_fit_peak_allocated_mib": 256.71533203125}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "bgl", "method": "minilm_linear", "device": "cuda", "dtype": "bfloat16", "threads": 4, "model_mib": 43.360703468322754, "baseline_rss_mib": 861.890625, "load_and_fit_wall_s": 0.7586557859904133, "head_fit_wall_s": 0.01744819199666381, "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "log_loss": 0.01414664089679718, "precision": 1.0, "recall": 0.9, "auroc": 0.9997191011235955, "average_precision": 0.9833333333333333, "false_positive_rate": 0.0, "records_per_second": 5037.294005621105, "cpu_ms_per_record": 0.20651134472656277, "cpu_percent_one_core": 103.44180527073914, "single_p50_ms": 5.497948994161561, "single_p95_ms": 5.6137490581022575, "batch_p50_ms": 6.311859498964623, "batch_p95_ms": 6.633238383801654, "process_peak_rss_mib": 1280.23046875, "repeats": 5, "timed_records_per_repeat": [1024, 1024, 1024, 1152, 1152], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.20810425298986956, 0.20790199999464676, 0.20328374695964158, 0.22175157797755674, 0.21570716804126278], "trial_cpu_s": [0.2186109380000003, 0.21638493699999994, 0.21146761700000027, 0.228044594, 0.21861189400000036], "incremental_peak_rss_mib": 418.33984375, "gpu_peak_allocated_mib": 144.5927734375, "gpu_load_fit_peak_allocated_mib": 216.71630859375}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "bgl", "method": "decoder_pooling_refined", "device": "cuda", "dtype": "float32", "threads": 4, "model_mib": 189.04937267303467, "baseline_rss_mib": 861.9921875, "load_and_fit_wall_s": 0.3851897459826432, "head_fit_wall_s": 0.0, "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "log_loss": 0.02718241512775421, "precision": 1.0, "recall": 0.9, "auroc": 0.993820224719101, "average_precision": 0.9185185185185185, "false_positive_rate": 0.0, "records_per_second": 1433.1736971966786, "cpu_ms_per_record": 0.719708997395832, "cpu_percent_one_core": 103.32422680185874, "single_p50_ms": 19.09085051738657, "single_p95_ms": 20.369345726794563, "batch_p50_ms": 21.86060100211762, "batch_p95_ms": 23.528486155555584, "process_peak_rss_mib": 1603.59375, "repeats": 5, "timed_records_per_repeat": [384, 384, 384, 384, 384], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.2602630520123057, 0.2583230060408823, 0.27403481799410656, 0.26793681795243174, 0.27193246403476223], "trial_cpu_s": [0.26870668300000045, 0.26794536700000027, 0.2851878810000006, 0.2763682549999995, 0.27857696700000023], "incremental_peak_rss_mib": 741.6015625, "gpu_peak_allocated_mib": 315.06787109375, "gpu_load_fit_peak_allocated_mib": 520.8837890625}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "bgl", "method": "decoder_pooling_refined", "device": "cuda", "dtype": "bfloat16", "threads": 4, "model_mib": 94.53509044647217, "baseline_rss_mib": 861.95703125, "load_and_fit_wall_s": 1.1205589009914547, "head_fit_wall_s": 0.019068068999331445, "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "log_loss": 0.027536965906620026, "precision": 1.0, "recall": 0.9, "auroc": 0.9787921348314607, "average_precision": 0.9062111801242236, "false_positive_rate": 0.0, "records_per_second": 3489.1167955080555, "cpu_ms_per_record": 0.29679975, "cpu_percent_one_core": 102.69907643886897, "single_p50_ms": 6.68251802562736, "single_p95_ms": 7.169727483415045, "batch_p50_ms": 9.042468009283766, "batch_p95_ms": 10.077775621903129, "process_peak_rss_mib": 1582.53515625, "repeats": 5, "timed_records_per_repeat": [768, 768, 768, 768, 768], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.22178424097364768, 0.22011300997110084, 0.2291917059919797, 0.2101859520189464, 0.20492330205161124], "trial_cpu_s": [0.23090529599999954, 0.22794220799999998, 0.23356612699999957, 0.2136842640000003, 0.2094176360000004], "incremental_peak_rss_mib": 720.578125, "gpu_peak_allocated_mib": 214.34912109375, "gpu_load_fit_peak_allocated_mib": 520.8837890625}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "bgl", "epoch": 1, "train_loss": 0.02710005967412144, "val_macro_f1": 0.6544715447154471}
+{"dataset": "bgl", "epoch": 2, "train_loss": 0.0046939470060169694, "val_macro_f1": 0.6544715447154471}
+{"dataset": "bgl", "epoch": 3, "train_loss": 0.001747320490248967, "val_macro_f1": 0.6544715447154471}
+{"dataset": "bgl", "epoch": 4, "train_loss": 0.0007061812694882974, "val_macro_f1": 0.6544715447154471}
+{"dataset": "bgl", "epoch": 5, "train_loss": 0.0004072185407858342, "val_macro_f1": 0.6544715447154471}
+{"dataset": "bgl", "epoch": 6, "train_loss": 0.0003544916957616806, "val_macro_f1": 0.6544715447154471}
+{"dataset": "bgl", "epoch": 7, "train_loss": 0.00033907437900779767, "val_macro_f1": 0.6544715447154471}
+{"dataset": "bgl", "epoch": 8, "train_loss": 0.00019767727004364134, "val_macro_f1": 0.6544715447154471}
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "bgl", "method": "minilm_supervised_finetune", "device": "cuda", "threads": 4, "fit_wall_s": 34.54894444398815, "fit_cpu_s": 35.34953692, "val_f1": 0.6544715447154471, "initialization": "linear_probe", "selected_epoch": 0, "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "log_loss": 0.014157845638692379, "precision": 1.0, "recall": 0.9, "auroc": 0.9997191011235955, "average_precision": 0.9833333333333333, "false_positive_rate": 0.0, "records_per_second": 1857.223343755767, "cpu_ms_per_record": 0.5448095052083176, "cpu_percent_one_core": 101.67493524255582, "single_p50_ms": 16.63197050220333, "single_p95_ms": 17.88961283455137, "batch_p50_ms": 17.154394008684903, "batch_p95_ms": 17.777730309171602, "process_peak_rss_mib": 1458.26171875, "repeats": 5, "timed_records_per_repeat": [384, 384, 384, 384, 384], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.20436030498240143, 0.20451920799678192, 0.20676026999717578, 0.21062985400203615, 0.20677071902900934], "trial_cpu_s": [0.20841675199999798, 0.20823591799999974, 0.21201826600000118, 0.21246532700000387, 0.20920684999999395]}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "bgl", "method": "minilm_supervised_finetune", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 86.68094253540039, "baseline_rss_mib": 402.01171875, "load_and_fit_wall_s": 0.15895218797959387, "head_fit_wall_s": 0.0, "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "log_loss": 0.014157844707369804, "precision": 1.0, "recall": 0.9, "auroc": 0.9997191011235955, "average_precision": 0.9833333333333333, "false_positive_rate": 0.0, "records_per_second": 1354.4481740007468, "cpu_ms_per_record": 1.9306797890625005, "cpu_percent_one_core": 263.66776452837615, "single_p50_ms": 3.1784595048520714, "single_p95_ms": 4.210199159570038, "batch_p50_ms": 22.072185500292107, "batch_p95_ms": 31.005434051621705, "process_peak_rss_mib": 543.59765625, "repeats": 5, "timed_records_per_repeat": [384, 384, 384, 384, 256], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.2664086570148356, 0.27104208804666996, 0.2865994589519687, 0.28351029398618266, 0.22347258497029543], "trial_cpu_s": [0.7760937800000001, 0.7108626989999998, 0.7413810390000002, 0.724988580999999, 0.5561790760000012], "incremental_peak_rss_mib": 141.5859375}
+{"dataset": "csic", "method": "tfidf_word", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 0.29851627349853516, "baseline_rss_mib": 403.43359375, "load_and_fit_wall_s": 0.015728285012301058, "head_fit_wall_s": 0.0, "accuracy": 0.769, "macro_f1": 0.7682470346154656, "log_loss": 0.5303955078125, "precision": 0.9386363636363636, "recall": 0.6693679092382496, "auroc": 0.8896919737126078, "average_precision": 0.9388404896607805, "false_positive_rate": 0.07049608355091384, "records_per_second": 42681.781969826785, "cpu_ms_per_record": 0.023585383978544795, "cpu_percent_one_core": 100.56207451284673, "single_p50_ms": 0.21080850274302065, "single_p95_ms": 0.23005154798738658, "batch_p50_ms": 0.6978870078455657, "batch_p95_ms": 1.0345045011490583, "process_peak_rss_mib": 406.55078125, "repeats": 5, "timed_records_per_repeat": [8448, 8576, 8960, 8448, 8960], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.20047251600772142, 0.20092881796881557, 0.20072648499626666, 0.20198508497560397, 0.20243337197462097], "trial_cpu_s": [0.2027144449999998, 0.20226825300000018, 0.20164410900000007, 0.20253687899999973, 0.2030401300000002], "incremental_peak_rss_mib": 3.1171875}
+{"dataset": "csic", "method": "tfidf_char", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 1.3100385665893555, "baseline_rss_mib": 403.31640625, "load_and_fit_wall_s": 0.05215568095445633, "head_fit_wall_s": 0.0, "accuracy": 0.792, "macro_f1": 0.7895452558644024, "log_loss": 0.39877721667289734, "precision": 0.9164969450101833, "recall": 0.7293354943273906, "auroc": 0.9026706331910068, "average_precision": 0.944807860929528, "false_positive_rate": 0.10704960835509138, "records_per_second": 8587.555568350374, "cpu_ms_per_record": 0.117529017857143, "cpu_percent_one_core": 100.70341173599273, "single_p50_ms": 0.35242000012658536, "single_p95_ms": 0.43002649617847055, "batch_p50_ms": 3.6867765011265874, "batch_p95_ms": 4.656355970655568, "process_peak_rss_mib": 418.98828125, "repeats": 5, "timed_records_per_repeat": [1664, 1664, 1792, 1792, 1792], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.2178830659831874, 0.20897629600949585, 0.20798670197837055, 0.20677698199870065, 0.2086740499944426], "trial_cpu_s": [0.21921761099999992, 0.21020640299999993, 0.2093413289999999, 0.20830766600000006, 0.21061200000000024], "incremental_peak_rss_mib": 15.671875}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "csic", "method": "minilm_linear", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 86.68094253540039, "baseline_rss_mib": 403.63671875, "load_and_fit_wall_s": 8.792114504962228, "head_fit_wall_s": 0.021650033944752067, "accuracy": 0.668, "macro_f1": 0.6431274078150798, "log_loss": 0.8208402395248413, "precision": 0.7202472952086554, "recall": 0.7552674230145867, "auroc": 0.7022059912572838, "average_precision": 0.8009603238508698, "false_positive_rate": 0.4725848563968668, "records_per_second": 96.3979585577366, "cpu_ms_per_record": 29.70506135937501, "cpu_percent_one_core": 284.59689234075904, "single_p50_ms": 11.523805966135114, "single_p95_ms": 15.282696171198038, "batch_p50_ms": 334.9838925059885, "batch_p95_ms": 350.49923381593544, "process_peak_rss_mib": 654.93359375, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [1.3111536700162105, 1.3278289490262978, 1.3614733820431866, 1.3276975289918482, 1.3513472760096192], "trial_cpu_s": [3.7706449200000023, 3.730731193000004, 3.8133769290000004, 3.802247854000001, 3.8926508220000073], "incremental_peak_rss_mib": 251.296875}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "csic", "method": "minilm_int8_refit", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 55.91133117675781, "baseline_rss_mib": 403.85546875, "load_and_fit_wall_s": 3.1067512299632654, "head_fit_wall_s": 0.017567037953995168, "accuracy": 0.645, "macro_f1": 0.6168619591412959, "log_loss": 0.8235372304916382, "precision": 0.7003058103975535, "recall": 0.7423014586709886, "auroc": 0.6776705273982168, "average_precision": 0.7787322616779797, "false_positive_rate": 0.5117493472584856, "records_per_second": 282.08849834256927, "cpu_ms_per_record": 9.529043648437513, "cpu_percent_one_core": 266.99180076568206, "single_p50_ms": 4.590498516336083, "single_p95_ms": 6.762904598144814, "batch_p50_ms": 112.66972252633423, "batch_p95_ms": 131.7538122588303, "process_peak_rss_mib": 633.76171875, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.46516454697120935, 0.4535413180128671, 0.45375830901321024, 0.44822936604032293, 0.48101129598217085], "trial_cpu_s": [1.2407215449999995, 1.2197175870000017, 1.2154677959999987, 1.2053183189999999, 1.2641379430000015], "incremental_peak_rss_mib": 229.90625}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "csic", "method": "decoder_pooling_refined", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 513.2317066192627, "baseline_rss_mib": 403.40234375, "load_and_fit_wall_s": 0.4021278549917042, "head_fit_wall_s": 0.0, "accuracy": 0.735, "macro_f1": 0.7224058301060828, "log_loss": 0.5913203954696655, "precision": 0.7953020134228188, "recall": 0.7682333873581848, "auroc": 0.7798748259708603, "average_precision": 0.8591074317514475, "false_positive_rate": 0.3185378590078329, "records_per_second": 9.684447900232534, "cpu_ms_per_record": 293.54416021093766, "cpu_percent_one_core": 283.7569922713489, "single_p50_ms": 102.26404998684302, "single_p95_ms": 128.85561204457187, "batch_p50_ms": 3322.07448099507, "batch_p95_ms": 3346.0668126906967, "process_peak_rss_mib": 1106.39453125, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [13.190677386999596, 13.24888149695471, 13.361076736007817, 13.16309603000991, 13.21706733503379], "trial_cpu_s": [37.38335122799998, 37.65162305499996, 37.781820022999966, 37.402197848000014, 37.57365250700002], "incremental_peak_rss_mib": 702.9921875}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "csic", "method": "decoder_int8_refit", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 209.63245582580566, "baseline_rss_mib": 403.3125, "load_and_fit_wall_s": 29.048133493983187, "head_fit_wall_s": 0.019982191966846585, "accuracy": 0.679, "macro_f1": 0.6497464753693211, "log_loss": 0.6434478759765625, "precision": 0.7202380952380952, "recall": 0.7844408427876823, "auroc": 0.7148545772308526, "average_precision": 0.8111974663330922, "false_positive_rate": 0.4908616187989556, "records_per_second": 27.970129701074512, "cpu_ms_per_record": 95.66458664062493, "cpu_percent_one_core": 268.3096436068502, "single_p50_ms": 31.687299022451043, "single_p95_ms": 43.182309629628435, "batch_p50_ms": 1125.9371674677823, "batch_p95_ms": 1216.0102487890981, "process_peak_rss_mib": 1621.73046875, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [4.461155227036215, 4.505293526046444, 4.663539943983778, 4.576310563017614, 4.60102545004338], "trial_cpu_s": [12.08353166500001, 12.154210554000002, 12.39305693899999, 12.245067089999992, 12.318385398000004], "incremental_peak_rss_mib": 1218.41796875}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "csic", "method": "minilm_linear", "device": "cuda", "dtype": "float32", "threads": 4, "model_mib": 86.68272495269775, "baseline_rss_mib": 863.921875, "load_and_fit_wall_s": 2.6091738829854876, "head_fit_wall_s": 0.018947196018416435, "accuracy": 0.671, "macro_f1": 0.6473434456796356, "log_loss": 0.8238279819488525, "precision": 0.7242990654205608, "recall": 0.7536466774716369, "auroc": 0.7027053332261299, "average_precision": 0.8010715126436336, "false_positive_rate": 0.4621409921671018, "records_per_second": 325.6520139263186, "cpu_ms_per_record": 3.1157256015625077, "cpu_percent_one_core": 101.43775784056207, "single_p50_ms": 16.332769504515454, "single_p95_ms": 18.023859662935138, "batch_p50_ms": 98.17215049406514, "batch_p95_ms": 99.97352997888811, "process_peak_rss_mib": 1278.015625, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.37913907098118216, 0.3926549200550653, 0.3930576029815711, 0.3945879849488847, 0.3975118090165779], "trial_cpu_s": [0.3836505079999988, 0.3980227470000006, 0.398812877000001, 0.40070489299999856, 0.40389658500000003], "incremental_peak_rss_mib": 414.09375, "gpu_peak_allocated_mib": 261.79345703125, "gpu_load_fit_peak_allocated_mib": 261.79345703125}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "csic", "method": "minilm_linear", "device": "cuda", "dtype": "bfloat16", "threads": 4, "model_mib": 43.360703468322754, "baseline_rss_mib": 863.9609375, "load_and_fit_wall_s": 1.0980176969897002, "head_fit_wall_s": 0.019390013010706753, "accuracy": 0.671, "macro_f1": 0.6465523816890499, "log_loss": 0.819851815700531, "precision": 0.7229102167182663, "recall": 0.7568881685575365, "auroc": 0.7039536881482453, "average_precision": 0.8023956352329789, "false_positive_rate": 0.46736292428198434, "records_per_second": 1352.1359574678922, "cpu_ms_per_record": 0.7536955677083327, "cpu_percent_one_core": 101.83301789492272, "single_p50_ms": 6.782184500480071, "single_p95_ms": 8.519556475221178, "batch_p50_ms": 23.706183972535655, "batch_p95_ms": 26.387720566708595, "process_peak_rss_mib": 1281.20703125, "repeats": 5, "timed_records_per_repeat": [384, 384, 384, 384, 384], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.275083853979595, 0.2874651000020094, 0.2818896070239134, 0.28399511001771316, 0.30539581197081134], "trial_cpu_s": [0.28072844100000083, 0.29329006099999955, 0.28817322900000075, 0.28941909799999976, 0.3085010050000001], "incremental_peak_rss_mib": 417.24609375, "gpu_peak_allocated_mib": 218.75537109375, "gpu_load_fit_peak_allocated_mib": 218.75537109375}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "csic", "method": "decoder_pooling_refined", "device": "cuda", "dtype": "float32", "threads": 4, "model_mib": 513.2357473373413, "baseline_rss_mib": 863.8046875, "load_and_fit_wall_s": 0.517960958997719, "head_fit_wall_s": 0.0, "accuracy": 0.735, "macro_f1": 0.7224058301060828, "log_loss": 0.5913202166557312, "precision": 0.7953020134228188, "recall": 0.7682333873581848, "auroc": 0.7798705942592601, "average_precision": 0.8591062895769986, "false_positive_rate": 0.3185378590078329, "records_per_second": 41.33678447302736, "cpu_ms_per_record": 34.102028632812534, "cpu_percent_one_core": 137.84779120474334, "single_p50_ms": 88.51806848542765, "single_p95_ms": 91.57822668203153, "batch_p50_ms": 773.4416790190153, "batch_p95_ms": 789.5592755259713, "process_peak_rss_mib": 1532.26953125, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [3.102612141985446, 3.09329141699709, 3.064997287001461, 3.09651564899832, 3.1299434840329923], "trial_cpu_s": [4.399907059, 3.788298857000001, 4.327693568999997, 4.365059665000004, 4.468024497000002], "incremental_peak_rss_mib": 668.46484375, "gpu_peak_allocated_mib": 710.4208984375, "gpu_load_fit_peak_allocated_mib": 520.8837890625}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "csic", "method": "decoder_pooling_refined", "device": "cuda", "dtype": "bfloat16", "threads": 4, "model_mib": 256.6687307357788, "baseline_rss_mib": 863.70703125, "load_and_fit_wall_s": 4.069055302999914, "head_fit_wall_s": 0.02395443496061489, "accuracy": 0.732, "macro_f1": 0.7178424634458594, "log_loss": 0.5939266085624695, "precision": 0.7874794069192751, "recall": 0.7747163695299838, "auroc": 0.7778224458446708, "average_precision": 0.8576306228640779, "false_positive_rate": 0.3368146214099217, "records_per_second": 226.8491131295926, "cpu_ms_per_record": 5.074182109374991, "cpu_percent_one_core": 121.60554104597094, "single_p50_ms": 29.796020011417568, "single_p95_ms": 43.0677020602161, "batch_p50_ms": 141.01981298881583, "batch_p95_ms": 141.95591230527498, "process_peak_rss_mib": 1567.57421875, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.5609379259985872, 0.5629155240021646, 0.5647374659893103, 0.5642517100204714, 0.5649174279533327], "trial_cpu_s": [0.8361719369999996, 0.6586968249999998, 0.6424809440000026, 0.6397073430000013, 0.6494953099999989], "incremental_peak_rss_mib": 703.8671875, "gpu_peak_allocated_mib": 443.626953125, "gpu_load_fit_peak_allocated_mib": 574.8837890625}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "csic", "epoch": 1, "train_loss": 0.7166720759868622, "val_macro_f1": 0.6203107034947459}
+{"dataset": "csic", "epoch": 2, "train_loss": 0.5293350070714951, "val_macro_f1": 0.5239598766181721}
+{"dataset": "csic", "epoch": 3, "train_loss": 0.37280339807271956, "val_macro_f1": 0.6722621361195567}
+{"dataset": "csic", "epoch": 4, "train_loss": 0.366425067782402, "val_macro_f1": 0.6861596401297207}
+{"dataset": "csic", "epoch": 5, "train_loss": 0.20082516953349114, "val_macro_f1": 0.6856214287231557}
+{"dataset": "csic", "epoch": 6, "train_loss": 0.19728600043803454, "val_macro_f1": 0.7291666666666667}
+{"dataset": "csic", "epoch": 7, "train_loss": 0.18220485582947732, "val_macro_f1": 0.7047022949767292}
+{"dataset": "csic", "epoch": 8, "train_loss": 0.12179484277963638, "val_macro_f1": 0.7394386960963802}
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "csic", "method": "minilm_supervised_finetune", "device": "cuda", "threads": 4, "fit_wall_s": 38.34434782498283, "fit_cpu_s": 39.327443134999996, "val_f1": 0.7394386960963802, "initialization": "linear_probe", "selected_epoch": 8, "accuracy": 0.75, "macro_f1": 0.733047444943705, "log_loss": 0.9002681374549866, "precision": 0.7889763779527559, "recall": 0.8119935170178282, "auroc": 0.8277312524596824, "average_precision": 0.8958292853191212, "false_positive_rate": 0.34986945169712796, "records_per_second": 325.7808351483597, "cpu_ms_per_record": 3.1214025937500445, "cpu_percent_one_core": 101.7430343168809, "single_p50_ms": 17.10124101373367, "single_p95_ms": 17.929961238405667, "batch_p50_ms": 97.9762600036338, "batch_p95_ms": 99.19524355791509, "process_peak_rss_mib": 1434.88671875, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.389088672993239, 0.3930624239728786, 0.39290217898087576, 0.3924845880246721, 0.3933007540181279], "trial_cpu_s": [0.39479118500000254, 0.3995395320000057, 0.4022152379999966, 0.39978883300000234, 0.39868192000000136]}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "csic", "method": "minilm_supervised_finetune", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 86.68094253540039, "baseline_rss_mib": 403.59375, "load_and_fit_wall_s": 0.15820120298303664, "head_fit_wall_s": 0.0, "accuracy": 0.75, "macro_f1": 0.733047444943705, "log_loss": 0.9002679586410522, "precision": 0.7889763779527559, "recall": 0.8119935170178282, "auroc": 0.8277312524596824, "average_precision": 0.8958292853191212, "false_positive_rate": 0.34986945169712796, "records_per_second": 93.50891078543235, "cpu_ms_per_record": 30.099806515624994, "cpu_percent_one_core": 281.98686496969253, "single_p50_ms": 11.207829491468146, "single_p95_ms": 15.036563642206602, "batch_p50_ms": 341.3750750187319, "batch_p95_ms": 355.44943918066565, "process_peak_rss_mib": 644.5703125, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [1.3565315100131556, 1.368853502033744, 1.3528139279806055, 1.3725389879546128, 1.3848720700480044], "trial_cpu_s": [3.852775233999999, 3.846443127999997, 3.8154581150000055, 3.868793011000001, 3.892052847000002], "incremental_peak_rss_mib": 240.9765625}
+{"dataset": "clinc", "method": "tfidf_word", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 0.17667007446289062, "baseline_rss_mib": 401.34765625, "load_and_fit_wall_s": 0.007731963007245213, "head_fit_wall_s": 0.0, "accuracy": 0.9472222222222222, "macro_f1": 0.9471055098850609, "log_loss": 1.0879316329956055, "records_per_second": 81737.52994205712, "cpu_ms_per_record": 0.01231481146240235, "cpu_percent_one_core": 100.62914483754518, "single_p50_ms": 0.20221300655975938, "single_p95_ms": 0.22303335135802627, "batch_p50_ms": 0.3908560029231012, "batch_p95_ms": 0.4213575419271365, "process_peak_rss_mib": 404.30078125, "repeats": 5, "timed_records_per_repeat": [16256, 16384, 16384, 16512, 16384], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.20031356299296021, 0.2003934090025723, 0.20063629798823968, 0.20153152797138318, 0.20044647803297266], "trial_cpu_s": [0.20118344700000002, 0.20160516599999978, 0.2017658710000001, 0.2029977770000002, 0.20208135899999968], "incremental_peak_rss_mib": 2.953125}
+{"dataset": "clinc", "method": "tfidf_char", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 0.8949003219604492, "baseline_rss_mib": 401.69921875, "load_and_fit_wall_s": 0.019419342977926135, "head_fit_wall_s": 0.0, "accuracy": 0.9583333333333334, "macro_f1": 0.9581957395938195, "log_loss": 0.4047861397266388, "records_per_second": 28385.48505772387, "cpu_ms_per_record": 0.03561757204861116, "cpu_percent_one_core": 100.97879478901696, "single_p50_ms": 0.23179251002147794, "single_p95_ms": 0.2756129339104518, "batch_p50_ms": 1.109150965930894, "batch_p95_ms": 1.2671947479248047, "process_peak_rss_mib": 408.5546875, "repeats": 5, "timed_records_per_repeat": [5632, 5632, 5760, 5760, 5888], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.20294397498946637, 0.20034584298264235, 0.20292061200598255, 0.20199028600472957, 0.20395352802006528], "trial_cpu_s": [0.20407486799999974, 0.20214358600000004, 0.20515721500000028, 0.20425640900000008, 0.2064290790000003], "incremental_peak_rss_mib": 6.85546875}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "clinc", "method": "minilm_linear", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 86.68094253540039, "baseline_rss_mib": 401.89453125, "load_and_fit_wall_s": 1.3145436929771677, "head_fit_wall_s": 0.03040172200417146, "accuracy": 0.9805555555555555, "macro_f1": 0.9805366938111203, "log_loss": 0.10574787855148315, "records_per_second": 589.0912089914442, "cpu_ms_per_record": 4.761472992187501, "cpu_percent_one_core": 295.4514654250329, "single_p50_ms": 3.6103595048189163, "single_p95_ms": 5.089262628462166, "batch_p50_ms": 52.90963649167679, "batch_p95_ms": 65.87105197249912, "process_peak_rss_mib": 551.41015625, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.24824799899943173, 0.22123341500991955, 0.2131244270130992, 0.21562496002297848, 0.21728384000016376], "trial_cpu_s": [0.868916703, 0.617356641999999, 0.5974047860000002, 0.6026576800000001, 0.6094685430000002], "incremental_peak_rss_mib": 149.515625}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "clinc", "method": "minilm_int8_refit", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 55.91133117675781, "baseline_rss_mib": 401.7265625, "load_and_fit_wall_s": 0.5774660849710926, "head_fit_wall_s": 0.028823820990510285, "accuracy": 0.9805555555555555, "macro_f1": 0.9806183205226798, "log_loss": 0.20607663691043854, "records_per_second": 2162.006904573286, "cpu_ms_per_record": 1.211305619140627, "cpu_percent_one_core": 283.30090484857664, "single_p50_ms": 1.9187894940841943, "single_p95_ms": 2.7120239217765625, "batch_p50_ms": 14.761586004169658, "batch_p95_ms": 18.97806260967627, "process_peak_rss_mib": 548.640625, "repeats": 5, "timed_records_per_repeat": [512, 512, 512, 512, 512], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.25034810503711924, 0.2569234350230545, 0.22754911804804578, 0.23681700503220782, 0.23065563797717914], "trial_cpu_s": [0.8980317700000002, 0.6650280879999997, 0.6071270069999999, 0.620188477000001, 0.6157324590000002], "head_C": 10.0, "incremental_peak_rss_mib": 146.9140625}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "clinc", "method": "decoder_pooling_refined", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 513.2317066192627, "baseline_rss_mib": 401.625, "load_and_fit_wall_s": 0.4087112480192445, "head_fit_wall_s": 0.0, "accuracy": 0.9027777777777778, "macro_f1": 0.9020565282437251, "log_loss": 0.3995647430419922, "records_per_second": 49.35170927671916, "cpu_ms_per_record": 54.191538875, "cpu_percent_one_core": 269.0872615098029, "single_p50_ms": 27.796747512184083, "single_p95_ms": 35.92667061602697, "batch_p50_ms": 633.4717319987249, "batch_p95_ms": 795.2189051691676, "process_peak_rss_mib": 985.73046875, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [2.4719942590454593, 2.6081292270100676, 2.582091886026319, 2.6443919310113415, 2.5936285060015507], "trial_cpu_s": [6.795857167000001, 6.986950691999997, 6.936516976, 7.071499369999998, 6.922067061999996], "head_C": 100.0, "incremental_peak_rss_mib": 584.10546875}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "clinc", "method": "decoder_int8_refit", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 209.63245582580566, "baseline_rss_mib": 401.78125, "load_and_fit_wall_s": 3.243528280989267, "head_fit_wall_s": 0.059367878013290465, "accuracy": 0.7944444444444444, "macro_f1": 0.7976503437192938, "log_loss": 1.058498740196228, "records_per_second": 270.7182455037646, "cpu_ms_per_record": 10.80111287499999, "cpu_percent_one_core": 299.3310015241962, "single_p50_ms": 12.572317500598729, "single_p95_ms": 14.68743558798451, "batch_p50_ms": 116.61524453666061, "batch_p95_ms": 146.6249046701705, "process_peak_rss_mib": 1492.41015625, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.4899445990449749, 0.48068480798974633, 0.4528538070153445, 0.45421066001290455, 0.47281630302313715], "trial_cpu_s": [1.5609075950000015, 1.4072157720000007, 1.3359470259999995, 1.349192813000002, 1.3825424479999988], "head_C": 10.0, "incremental_peak_rss_mib": 1090.62890625}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "clinc", "method": "minilm_linear", "device": "cuda", "dtype": "float32", "threads": 4, "model_mib": 86.68272495269775, "baseline_rss_mib": 862.40234375, "load_and_fit_wall_s": 0.9461061750189401, "head_fit_wall_s": 0.027521919982973486, "accuracy": 0.9805555555555555, "macro_f1": 0.9805366938111203, "log_loss": 0.10574796795845032, "records_per_second": 1727.4852753020634, "cpu_ms_per_record": 0.5896531145833337, "cpu_percent_one_core": 120.2843870001953, "single_p50_ms": 16.302063508192077, "single_p95_ms": 17.116540667484514, "batch_p50_ms": 18.538444011937827, "batch_p95_ms": 19.5174240070628, "process_peak_rss_mib": 1278.9140625, "repeats": 5, "timed_records_per_repeat": [384, 384, 384, 384, 384], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.22537288500461727, 0.22855244198581204, 0.22228843596531078, 0.2169799439725466, 0.2200033599510789], "trial_cpu_s": [0.43780382799999984, 0.23330996799999948, 0.22642679600000015, 0.21876129599999938, 0.22270038000000003], "head_C": 100.0, "incremental_peak_rss_mib": 416.51171875, "gpu_peak_allocated_mib": 179.55908203125, "gpu_load_fit_peak_allocated_mib": 181.17578125}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "clinc", "method": "minilm_linear", "device": "cuda", "dtype": "bfloat16", "threads": 4, "model_mib": 43.360703468322754, "baseline_rss_mib": 862.46484375, "load_and_fit_wall_s": 0.7086850799969397, "head_fit_wall_s": 0.032844790956005454, "accuracy": 0.9805555555555555, "macro_f1": 0.9805366938111203, "log_loss": 0.10561701655387878, "records_per_second": 4726.0579080136995, "cpu_ms_per_record": 0.21624002636718742, "cpu_percent_one_core": 124.6376789395066, "single_p50_ms": 5.5683020036667585, "single_p95_ms": 5.756849463796243, "batch_p50_ms": 6.715518509736285, "batch_p95_ms": 7.027183027821591, "process_peak_rss_mib": 1282.12890625, "repeats": 5, "timed_records_per_repeat": [1024, 1024, 1024, 1024, 1024], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.21887118404265493, 0.2163123030331917, 0.21667106496170163, 0.2174430390005, 0.21281976101454347], "trial_cpu_s": [0.4677037999999998, 0.22019656700000034, 0.22142978699999993, 0.22267776499999936, 0.21671803200000017], "head_C": 100.0, "incremental_peak_rss_mib": 419.6640625, "gpu_peak_allocated_mib": 135.02099609375, "gpu_load_fit_peak_allocated_mib": 137.2626953125}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "clinc", "method": "decoder_pooling_refined", "device": "cuda", "dtype": "float32", "threads": 4, "model_mib": 513.2357473373413, "baseline_rss_mib": 862.1171875, "load_and_fit_wall_s": 0.5141764329746366, "head_fit_wall_s": 0.0, "accuracy": 0.9027777777777778, "macro_f1": 0.9020565282437251, "log_loss": 0.3995647728443146, "records_per_second": 296.3575407568392, "cpu_ms_per_record": 3.723005054687499, "cpu_percent_one_core": 109.03929426239922, "single_p50_ms": 89.87123201950453, "single_p95_ms": 92.79975841927808, "batch_p50_ms": 105.19909748109058, "batch_p95_ms": 127.82720297691414, "process_peak_rss_mib": 1575.34765625, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.4401134159998037, 0.4319107240298763, 0.43152864900184795, 0.431173334014602, 0.4354654120397754], "trial_cpu_s": [0.48481213399999934, 0.4615085800000003, 0.4769756980000004, 0.4765446469999999, 0.4665204749999994], "head_C": 100.0, "incremental_peak_rss_mib": 713.23046875, "gpu_peak_allocated_mib": 622.84814453125, "gpu_load_fit_peak_allocated_mib": 520.8837890625}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "clinc", "method": "decoder_pooling_refined", "device": "cuda", "dtype": "bfloat16", "threads": 4, "model_mib": 256.6687307357788, "baseline_rss_mib": 862.22265625, "load_and_fit_wall_s": 1.4650878090178594, "head_fit_wall_s": 0.06232715997612104, "accuracy": 0.9, "macro_f1": 0.8991873154296557, "log_loss": 0.39923688769340515, "records_per_second": 979.4680803325915, "cpu_ms_per_record": 1.0750365117187521, "cpu_percent_one_core": 117.04230586113596, "single_p50_ms": 30.309990514069796, "single_p95_ms": 30.84910521574784, "batch_p50_ms": 32.54925648798235, "batch_p95_ms": 34.04681261163205, "process_peak_rss_mib": 1586.49609375, "repeats": 5, "timed_records_per_repeat": [256, 256, 256, 256, 256], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.2643057859968394, 0.26136635296279564, 0.25115502503467724, 0.251659837027546, 0.26996597700053826], "trial_cpu_s": [0.441663503, 0.27520934700000055, 0.2607115120000003, 0.26140411700000055, 0.2807508270000003], "head_C": 100.0, "incremental_peak_rss_mib": 724.2734375, "gpu_peak_allocated_mib": 356.97412109375, "gpu_load_fit_peak_allocated_mib": 574.8837890625}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "clinc", "epoch": 1, "train_loss": 0.010756667116251976, "val_macro_f1": 0.9623491969448325}
+{"dataset": "clinc", "epoch": 2, "train_loss": 0.0030409395897194095, "val_macro_f1": 0.9624642633788975}
+{"dataset": "clinc", "epoch": 3, "train_loss": 0.0018568089479863968, "val_macro_f1": 0.9624642633788975}
+{"dataset": "clinc", "epoch": 4, "train_loss": 0.001248819831981445, "val_macro_f1": 0.9705076089222432}
+{"dataset": "clinc", "epoch": 5, "train_loss": 0.0010002585603734074, "val_macro_f1": 0.9624642633788975}
+{"dataset": "clinc", "epoch": 6, "train_loss": 0.0007888005575691552, "val_macro_f1": 0.9624642633788975}
+{"dataset": "clinc", "epoch": 7, "train_loss": 0.0006537951577110621, "val_macro_f1": 0.966439962476548}
+{"dataset": "clinc", "epoch": 8, "train_loss": 0.0006004898877227274, "val_macro_f1": 0.9705076089222432}
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"dataset": "clinc", "method": "minilm_supervised_finetune", "device": "cuda", "threads": 4, "fit_wall_s": 13.671551776991691, "fit_cpu_s": 14.426199449000002, "val_f1": 0.9705076089222432, "initialization": "linear_probe", "selected_epoch": 0, "accuracy": 0.9805555555555555, "macro_f1": 0.9805366938111203, "log_loss": 0.10574798285961151, "records_per_second": 1536.1223674738874, "cpu_ms_per_record": 0.6588901015624945, "cpu_percent_one_core": 101.20642165524316, "single_p50_ms": 16.783331986516714, "single_p95_ms": 17.128832993330434, "batch_p50_ms": 20.9406214999035, "batch_p95_ms": 21.60860366129782, "process_peak_rss_mib": 1426.2734375, "repeats": 5, "timed_records_per_repeat": [384, 384, 384, 384, 384], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.24430492398096249, 0.25010708800982684, 0.24887837196001783, 0.24998008500551805, 0.2523930160095915], "trial_cpu_s": [0.24514724600000193, 0.25455553200000125, 0.2529521430000017, 0.2530137989999979, 0.2550227189999994]}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "clinc", "method": "minilm_supervised_finetune", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 86.68094253540039, "baseline_rss_mib": 401.77734375, "load_and_fit_wall_s": 0.15895598399220034, "head_fit_wall_s": 0.0, "accuracy": 0.9805555555555555, "macro_f1": 0.9805366938111203, "log_loss": 0.10574797540903091, "records_per_second": 554.9749058451873, "cpu_ms_per_record": 4.869008171875001, "cpu_percent_one_core": 289.70972055925654, "single_p50_ms": 3.2328290108125657, "single_p95_ms": 3.899845475098118, "batch_p50_ms": 57.15489949216135, "batch_p95_ms": 67.62264760909602, "process_peak_rss_mib": 541.64453125, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.2348329719970934, 0.24335016502300277, 0.22957036399748176, 0.23064105899538845, 0.22770478297024965], "trial_cpu_s": [0.8551886980000001, 0.6539342180000007, 0.6232330460000002, 0.6227868130000003, 0.6231603730000002], "incremental_peak_rss_mib": 139.8671875}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "bgl", "method": "decoder_full_last", "device": "cpu", "dtype": "float32", "threads": 4, "model_mib": 513.2317066192627, "baseline_rss_mib": 401.51171875, "load_and_fit_wall_s": 31.446568693965673, "head_fit_wall_s": 0.019123290025163442, "accuracy": 0.9903047091412742, "macro_f1": 0.7283233887007472, "log_loss": 0.0261909831315279, "precision": 1.0, "recall": 0.3, "auroc": 0.9998595505617978, "average_precision": 0.9909090909090909, "false_positive_rate": 0.0, "records_per_second": 163.67367318556063, "cpu_ms_per_record": 16.691365929687564, "cpu_percent_one_core": 273.65907789175, "single_p50_ms": 26.33833501022309, "single_p95_ms": 29.783331201178953, "batch_p50_ms": 191.4091990038287, "batch_p95_ms": 220.4687456804095, "process_peak_rss_mib": 975.1484375, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.7548096199752763, 0.7965253299917094, 0.7820439140195958, 0.7701093070209026, 0.7844791589886881], "trial_cpu_s": [2.0903093059999946, 2.136494839000008, 2.141244885000006, 2.1222133000000127, 2.1495132139999953], "head_C": 100.0, "incremental_peak_rss_mib": 573.63671875}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "clinc", "method": "minilm_linear", "device": "cpu", "dtype": "float32", "threads": 1, "model_mib": 86.68094253540039, "baseline_rss_mib": 401.7265625, "load_and_fit_wall_s": 2.793539881997276, "head_fit_wall_s": 0.03182887099683285, "accuracy": 0.9805555555555555, "macro_f1": 0.9805366938111203, "log_loss": 0.10574787855148315, "records_per_second": 244.27922064642837, "cpu_ms_per_record": 4.1397138437499965, "cpu_percent_one_core": 100.9908380794661, "single_p50_ms": 5.785307992482558, "single_p95_ms": 7.2326259047258645, "batch_p50_ms": 126.30608450854197, "batch_p95_ms": 156.52082761225756, "process_peak_rss_mib": 543.81640625, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.5256098450045101, 0.5239905369817279, 0.5237110320013016, 0.5210596410324797, 0.5287213060073555], "trial_cpu_s": [0.5315642890000003, 0.5298833719999996, 0.5290796380000007, 0.525871626999999, 0.5326840330000007], "head_C": 100.0, "incremental_peak_rss_mib": 142.08984375}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "clinc", "method": "decoder_pooling_refined", "device": "cpu", "dtype": "float32", "threads": 1, "model_mib": 513.2317066192627, "baseline_rss_mib": 401.4375, "load_and_fit_wall_s": 0.4284354720148258, "head_fit_wall_s": 0.0, "accuracy": 0.9027777777777778, "macro_f1": 0.9020565282437251, "log_loss": 0.3995647430419922, "records_per_second": 21.72108647225643, "cpu_ms_per_record": 46.346869453124995, "cpu_percent_one_core": 100.77510904850853, "single_p50_ms": 48.03495600936003, "single_p95_ms": 65.22547560452949, "batch_p50_ms": 1438.4239935025107, "batch_p95_ms": 1808.1517539714696, "process_peak_rss_mib": 982.8125, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [5.9301831419579685, 5.96562279999489, 5.8664762289845385, 5.874938715016469, 5.892891230992973], "trial_cpu_s": [5.983792304000001, 6.015430719000001, 5.906576220000005, 5.920804154999999, 5.932399289999999], "head_C": 100.0, "incremental_peak_rss_mib": 581.375}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "clinc", "method": "minilm_linear", "device": "cpu", "dtype": "float32", "threads": 8, "model_mib": 86.68094253540039, "baseline_rss_mib": 401.5390625, "load_and_fit_wall_s": 0.9387415260425769, "head_fit_wall_s": 0.03046355297556147, "accuracy": 0.9805555555555555, "macro_f1": 0.9805366938111203, "log_loss": 0.10574787855148315, "records_per_second": 978.2242019980636, "cpu_ms_per_record": 5.513298296874996, "cpu_percent_one_core": 578.9679021279271, "single_p50_ms": 3.772400494199246, "single_p95_ms": 4.452807601774111, "batch_p50_ms": 31.04015250573866, "batch_p95_ms": 40.058110767859034, "process_peak_rss_mib": 557.234375, "repeats": 5, "timed_records_per_repeat": [256, 256, 256, 256, 256], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.28996866301167756, 0.23165765398880467, 0.2693980420008302, 0.23108993604546413, 0.26169869798468426], "trial_cpu_s": [1.882602219999999, 1.3377628389999998, 1.438252781000001, 1.362842949000001, 1.4114043639999991], "head_C": 100.0, "incremental_peak_rss_mib": 155.6953125}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "clinc", "method": "decoder_pooling_refined", "device": "cpu", "dtype": "float32", "threads": 8, "model_mib": 513.2317066192627, "baseline_rss_mib": 401.73828125, "load_and_fit_wall_s": 0.37279383203713223, "head_fit_wall_s": 0.0, "accuracy": 0.9027777777777778, "macro_f1": 0.9020565282437251, "log_loss": 0.3995647430419922, "records_per_second": 87.05884059843704, "cpu_ms_per_record": 63.02884396874997, "cpu_percent_one_core": 553.7644067023434, "single_p50_ms": 24.126972479280084, "single_p95_ms": 26.972841765382327, "batch_p50_ms": 349.9580089992378, "batch_p95_ms": 442.0441860856954, "process_peak_rss_mib": 994.15625, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [1.411434557987377, 1.4320701019605622, 1.4756541340029798, 1.4702699820045382, 1.5076161559554748], "trial_cpu_s": [7.964229199999998, 7.980306188999997, 8.155006492000005, 8.067692027999996, 8.241203664999993], "head_C": 100.0, "incremental_peak_rss_mib": 592.41796875}
+{"method": "tfidf_word", "max_length": 0, "url_decode": true, "device": "cpu", "val_f1": 0.7066915686360531, "load_extract_fit_wall_s": 0.049635545001365244, "test_truncation_fraction": 0.0, "accuracy": 0.709, "macro_f1": 0.7084609442859848, "log_loss": 0.5494786500930786, "precision": 0.8826291079812206, "recall": 0.6094003241491086, "auroc": 0.8005255785807686, "average_precision": 0.8860197808789078, "false_positive_rate": 0.13054830287206268, "records_per_second": 46062.32773434236, "cpu_ms_per_record": 0.02185667057291662, "cpu_percent_one_core": 118.93417969869496, "single_p50_ms": 0.21597801242023706, "single_p95_ms": 0.23932839976623654, "batch_p50_ms": 0.6755710055585951, "batch_p95_ms": 0.7794525066856295, "process_peak_rss_mib": 869.7578125, "repeats": 5, "timed_records_per_repeat": [9216, 9344, 8960, 9344, 9216], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.20173336804145947, 0.2008465729886666, 0.20027493900852278, 0.20112058898666874, 0.2000767319696024], "trial_cpu_s": [0.38458957500000013, 0.20325450799999967, 0.2014763300000002, 0.20340976000000044, 0.20143107599999954]}
+{"method": "tfidf_char", "max_length": 0, "url_decode": true, "device": "cpu", "val_f1": 0.7561904761904762, "load_extract_fit_wall_s": 0.18085687304846942, "test_truncation_fraction": 0.0, "accuracy": 0.745, "macro_f1": 0.7433158955909723, "log_loss": 0.47576531767845154, "precision": 0.8900862068965517, "recall": 0.6693679092382496, "auroc": 0.8532273148520382, "average_precision": 0.917776937160173, "false_positive_rate": 0.13315926892950392, "records_per_second": 8831.582301678107, "cpu_ms_per_record": 0.11493923939732183, "cpu_percent_one_core": 102.27178811835432, "single_p50_ms": 0.3498754813335836, "single_p95_ms": 0.4547781805740669, "batch_p50_ms": 3.53647000156343, "batch_p95_ms": 4.063651754404418, "process_peak_rss_mib": 891.1796875, "repeats": 5, "timed_records_per_repeat": [1792, 1792, 1920, 1920, 1792], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.21105188102228567, 0.2029081470100209, 0.2128109370241873, 0.21362331602722406, 0.20660727203357965], "trial_cpu_s": [0.21525358900000047, 0.2059711170000007, 0.21868720000000064, 0.21911826200000029, 0.21175704199999945]}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+{"method": "decoder", "max_length": 128, "url_decode": true, "device": "cuda", "val_f1": 0.7347198641765704, "load_extract_fit_wall_s": 19.783500122022815, "test_truncation_fraction": 0.379, "accuracy": 0.741, "macro_f1": 0.727952321280956, "log_loss": 0.5249303579330444, "precision": 0.7973421926910299, "recall": 0.7779578606158833, "auroc": 0.806331486896505, "average_precision": 0.8772725430579531, "false_positive_rate": 0.3185378590078329, "records_per_second": 40.81637441457884, "cpu_ms_per_record": 34.76052558593745, "cpu_percent_one_core": 135.77908564544958, "single_p50_ms": 89.87745948252268, "single_p95_ms": 94.90746015799232, "batch_p50_ms": 784.1290729993489, "batch_p95_ms": 795.5557032604702, "process_peak_rss_mib": 1572.88671875, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [3.164587675011717, 3.1190105229616165, 3.135996320983395, 3.1310478689847514, 3.1570560919935815], "trial_cpu_s": [4.485903128999993, 3.476986685, 4.449347274999994, 4.43074428300001, 4.484788000000009]}
+{"method": "decoder", "max_length": 256, "url_decode": false, "device": "cuda", "val_f1": 0.7769478161635024, "load_extract_fit_wall_s": 34.80992656800663, "test_truncation_fraction": 0.007, "accuracy": 0.787, "macro_f1": 0.7772709733885869, "log_loss": 0.44199809432029724, "precision": 0.8412162162162162, "recall": 0.807131280388979, "auroc": 0.8716521871601407, "average_precision": 0.922208163620112, "false_positive_rate": 0.2454308093994778, "records_per_second": 24.98560041278504, "cpu_ms_per_record": 60.532863867187594, "cpu_percent_one_core": 151.08473360320505, "single_p50_ms": 90.67234848043881, "single_p95_ms": 104.96557141013908, "batch_p50_ms": 1277.6977579924278, "batch_p95_ms": 1382.4356428231113, "process_peak_rss_mib": 1551.90234375, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [5.144110831024591, 5.124719129991718, 5.122950735036284, 5.109751238953322, 5.080434794013854], "trial_cpu_s": [7.787169638000023, 7.7707474119999915, 7.748206575000012, 7.7139298689999976, 7.630392789000041]}
+{"method": "decoder", "max_length": 256, "url_decode": true, "device": "cuda", "val_f1": 0.777724855124236, "load_extract_fit_wall_s": 30.3589893670287, "test_truncation_fraction": 0.005, "accuracy": 0.788, "macro_f1": 0.7780234876279506, "log_loss": 0.4534125030040741, "precision": 0.8403361344537815, "recall": 0.8103727714748784, "auroc": 0.862401665601686, "average_precision": 0.918384326552707, "false_positive_rate": 0.24804177545691905, "records_per_second": 28.501158602213756, "cpu_ms_per_record": 52.29445604687477, "cpu_percent_one_core": 148.95165128706975, "single_p50_ms": 90.98262153565884, "single_p95_ms": 92.54292651312426, "batch_p50_ms": 1095.2019424876198, "batch_p95_ms": 1235.4781787405955, "process_peak_rss_mib": 1551.91015625, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [4.485425183956977, 4.491045497008599, 4.507631211017724, 4.49598554399563, 4.478510080021806], "trial_cpu_s": [6.695366487999991, 6.6931451819999666, 6.701078700999972, 6.693690373999971, 6.669171111000026]}
+{"method": "minilm", "max_length": 128, "url_decode": true, "device": "cuda", "val_f1": 0.5981163412183637, "load_extract_fit_wall_s": 2.413873556011822, "test_truncation_fraction": 0.365, "accuracy": 0.629, "macro_f1": 0.600978731413514, "log_loss": 0.8208078145980835, "precision": 0.6898148148148148, "recall": 0.7244732576985413, "auroc": 0.6752499883627932, "average_precision": 0.7901001641873701, "false_positive_rate": 0.5248041775456919, "records_per_second": 329.64060741745163, "cpu_ms_per_record": 3.1327699140621945, "cpu_percent_one_core": 102.57200198672595, "single_p50_ms": 17.39864848786965, "single_p95_ms": 18.36356876301579, "batch_p50_ms": 97.2668070171494, "batch_p95_ms": 99.67515542521141, "process_peak_rss_mib": 1599.89453125, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.3883016749750823, 0.3915902929729782, 0.3866473530069925, 0.38787477801088244, 0.3904059390188195], "trial_cpu_s": [0.4009945489999609, 0.40525759299998754, 0.4039925280000034, 0.39179277400000956, 0.3928034040000057]}
+{"method": "minilm", "max_length": 256, "url_decode": false, "device": "cuda", "val_f1": 0.6526916397916149, "load_extract_fit_wall_s": 3.826514856016729, "test_truncation_fraction": 0.005, "accuracy": 0.688, "macro_f1": 0.6672, "log_loss": 0.8036580681800842, "precision": 0.740916271721959, "recall": 0.7601296596434359, "auroc": 0.7205758513145811, "average_precision": 0.8205859611947925, "false_positive_rate": 0.4281984334203655, "records_per_second": 234.18714816290367, "cpu_ms_per_record": 4.3536559296875055, "cpu_percent_one_core": 101.80914205031522, "single_p50_ms": 17.460352508351207, "single_p95_ms": 18.302049196790904, "batch_p50_ms": 136.4643929991871, "batch_p95_ms": 143.5034561174689, "process_peak_rss_mib": 1600.1640625, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.5379977700067684, 0.5541255479911342, 0.5531082320376299, 0.5459334140177816, 0.5465714109595865], "trial_cpu_s": [0.5462359370000058, 0.5563242640000112, 0.5606756290000021, 0.5572679590000007, 0.5667621260000146]}
+{"method": "minilm", "max_length": 256, "url_decode": true, "device": "cuda", "val_f1": 0.600987898926107, "load_extract_fit_wall_s": 3.357554775022436, "test_truncation_fraction": 0.005, "accuracy": 0.641, "macro_f1": 0.6106962031493484, "log_loss": 0.7994781732559204, "precision": 0.6948640483383686, "recall": 0.7455429497568882, "auroc": 0.6824185078138554, "average_precision": 0.7979867297029888, "false_positive_rate": 0.5274151436031331, "records_per_second": 265.1374438949933, "cpu_ms_per_record": 3.826044828124875, "cpu_percent_one_core": 101.86464796985985, "single_p50_ms": 16.552788001718, "single_p95_ms": 17.401284517836757, "batch_p50_ms": 116.47818150231615, "batch_p95_ms": 134.89533136307728, "process_peak_rss_mib": 1600.1640625, "repeats": 5, "timed_records_per_repeat": [128, 128, 128, 128, 128], "batch_size": 32, "unique_timed_records": 128, "single_latency_samples": 32, "trial_wall_s": [0.47619483701419085, 0.4840676230378449, 0.4830167750478722, 0.48206478799693286, 0.4827684770571068], "trial_cpu_s": [0.4915824660000112, 0.49412662099996396, 0.489733737999984, 0.4886198140000033, 0.48895268200004693]}
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+[
+  {
+    "method": "tfidf_word_confidence",
+    "ood_auroc": 0.9439814814814815,
+    "id_acceptance": 0.9805555555555555,
+    "ood_recall": 0.5033333333333333
+  },
+  {
+    "method": "tfidf_char_confidence",
+    "ood_auroc": 0.9690277777777778,
+    "id_acceptance": 0.9555555555555556,
+    "ood_recall": 0.79
+  },
+  {
+    "method": "minilm_confidence",
+    "ood_auroc": 0.9796388888888888,
+    "id_acceptance": 0.9611111111111111,
+    "ood_recall": 0.8433333333333334
+  },
+  {
+    "method": "minilm_residual_4",
+    "ood_auroc": 0.9445648148148147,
+    "id_acceptance": 0.9666666666666667,
+    "ood_recall": 0.63
+  },
+  {
+    "method": "minilm_residual_0.95",
+    "ood_auroc": 0.9766018518518518,
+    "id_acceptance": 0.9638888888888889,
+    "ood_recall": 0.8633333333333333
+  }
+]
+`torch_dtype` is deprecated! Use `dtype` instead!
+[
+  {
+    "method": "tfidf_word",
+    "policy": "default",
+    "validation": {
+      "threshold": 0.5,
+      "accuracy": 0.9529411764705882,
+      "macro_f1": 0.6544715447154471,
+      "precision": 1.0,
+      "recall": 0.2,
+      "false_positive_rate": 0.0,
+      "tp": 2,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.5,
+      "accuracy": 0.9916897506925207,
+      "macro_f1": 0.7836163836163836,
+      "precision": 1.0,
+      "recall": 0.4,
+      "false_positive_rate": 0.0,
+      "tp": 4,
+      "fp": 0
+    }
+  },
+  {
+    "method": "tfidf_word",
+    "policy": "validation_max_macro_f1",
+    "validation": {
+      "threshold": 0.03797082602977753,
+      "accuracy": 0.9882352941176471,
+      "macro_f1": 0.9413388543823327,
+      "precision": 1.0,
+      "recall": 0.8,
+      "false_positive_rate": 0.0,
+      "tp": 8,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.03797082602977753,
+      "accuracy": 0.015235457063711912,
+      "macro_f1": 0.015082415105055036,
+      "precision": 0.013869625520110958,
+      "recall": 1.0,
+      "false_positive_rate": 0.9985955056179775,
+      "tp": 10,
+      "fp": 711
+    }
+  },
+  {
+    "method": "tfidf_word",
+    "policy": "validation_fpr_1pct",
+    "validation": {
+      "threshold": 0.03797082602977753,
+      "accuracy": 0.9882352941176471,
+      "macro_f1": 0.9413388543823327,
+      "precision": 1.0,
+      "recall": 0.8,
+      "false_positive_rate": 0.0,
+      "tp": 8,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.03797082602977753,
+      "accuracy": 0.015235457063711912,
+      "macro_f1": 0.015082415105055036,
+      "precision": 0.013869625520110958,
+      "recall": 1.0,
+      "false_positive_rate": 0.9985955056179775,
+      "tp": 10,
+      "fp": 711
+    }
+  },
+  {
+    "method": "tfidf_char",
+    "policy": "default",
+    "validation": {
+      "threshold": 0.5,
+      "accuracy": 0.9529411764705882,
+      "macro_f1": 0.6544715447154471,
+      "precision": 1.0,
+      "recall": 0.2,
+      "false_positive_rate": 0.0,
+      "tp": 2,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.5,
+      "accuracy": 0.9861495844875346,
+      "macro_f1": 0.496513249651325,
+      "precision": 0.0,
+      "recall": 0.0,
+      "false_positive_rate": 0.0,
+      "tp": 0,
+      "fp": 0
+    }
+  },
+  {
+    "method": "tfidf_char",
+    "policy": "validation_max_macro_f1",
+    "validation": {
+      "threshold": 0.03874533995985985,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "tp": 10,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.03874533995985985,
+      "accuracy": 0.997229916897507,
+      "macro_f1": 0.9538422196650045,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "false_positive_rate": 0.0028089887640449437,
+      "tp": 10,
+      "fp": 2
+    }
+  },
+  {
+    "method": "tfidf_char",
+    "policy": "validation_fpr_1pct",
+    "validation": {
+      "threshold": 0.03874035179615021,
+      "accuracy": 0.9941176470588236,
+      "macro_f1": 0.9746230780713538,
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "false_positive_rate": 0.00625,
+      "tp": 10,
+      "fp": 1
+    },
+    "test": {
+      "threshold": 0.03874035179615021,
+      "accuracy": 0.997229916897507,
+      "macro_f1": 0.9538422196650045,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "false_positive_rate": 0.0028089887640449437,
+      "tp": 10,
+      "fp": 2
+    }
+  },
+  {
+    "method": "minilm_linear",
+    "policy": "default",
+    "validation": {
+      "threshold": 0.5,
+      "accuracy": 0.9529411764705882,
+      "macro_f1": 0.6544715447154471,
+      "precision": 1.0,
+      "recall": 0.2,
+      "false_positive_rate": 0.0,
+      "tp": 2,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.5,
+      "accuracy": 0.9986149584487535,
+      "macro_f1": 0.9733333333333334,
+      "precision": 1.0,
+      "recall": 0.9,
+      "false_positive_rate": 0.0,
+      "tp": 9,
+      "fp": 0
+    }
+  },
+  {
+    "method": "minilm_linear",
+    "policy": "validation_max_macro_f1",
+    "validation": {
+      "threshold": 0.016528688371181488,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "tp": 10,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.016528688371181488,
+      "accuracy": 0.997229916897507,
+      "macro_f1": 0.9492977528089888,
+      "precision": 0.9,
+      "recall": 0.9,
+      "false_positive_rate": 0.0014044943820224719,
+      "tp": 9,
+      "fp": 1
+    }
+  },
+  {
+    "method": "minilm_linear",
+    "policy": "validation_fpr_1pct",
+    "validation": {
+      "threshold": 0.016354918479919434,
+      "accuracy": 0.9941176470588236,
+      "macro_f1": 0.9746230780713538,
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "false_positive_rate": 0.00625,
+      "tp": 10,
+      "fp": 1
+    },
+    "test": {
+      "threshold": 0.016354918479919434,
+      "accuracy": 0.997229916897507,
+      "macro_f1": 0.9492977528089888,
+      "precision": 0.9,
+      "recall": 0.9,
+      "false_positive_rate": 0.0014044943820224719,
+      "tp": 9,
+      "fp": 1
+    }
+  },
+  {
+    "method": "minilm_int8_refit",
+    "policy": "default",
+    "validation": {
+      "threshold": 0.5,
+      "accuracy": 0.9529411764705882,
+      "macro_f1": 0.6544715447154471,
+      "precision": 1.0,
+      "recall": 0.2,
+      "false_positive_rate": 0.0,
+      "tp": 2,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.5,
+      "accuracy": 0.9958448753462604,
+      "macro_f1": 0.9107135496104538,
+      "precision": 1.0,
+      "recall": 0.7,
+      "false_positive_rate": 0.0,
+      "tp": 7,
+      "fp": 0
+    }
+  },
+  {
+    "method": "minilm_int8_refit",
+    "policy": "validation_max_macro_f1",
+    "validation": {
+      "threshold": 0.013956989161670208,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "tp": 10,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.013956989161670208,
+      "accuracy": 0.9958448753462604,
+      "macro_f1": 0.9275173175383997,
+      "precision": 0.8181818181818182,
+      "recall": 0.9,
+      "false_positive_rate": 0.0028089887640449437,
+      "tp": 9,
+      "fp": 2
+    }
+  },
+  {
+    "method": "minilm_int8_refit",
+    "policy": "validation_fpr_1pct",
+    "validation": {
+      "threshold": 0.012512663379311562,
+      "accuracy": 0.9941176470588236,
+      "macro_f1": 0.9746230780713538,
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "false_positive_rate": 0.00625,
+      "tp": 10,
+      "fp": 1
+    },
+    "test": {
+      "threshold": 0.012512663379311562,
+      "accuracy": 0.997229916897507,
+      "macro_f1": 0.9538422196650045,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "false_positive_rate": 0.0028089887640449437,
+      "tp": 10,
+      "fp": 2
+    }
+  },
+  {
+    "method": "decoder_pooling_refined",
+    "policy": "default",
+    "validation": {
+      "threshold": 0.5,
+      "accuracy": 0.9529411764705882,
+      "macro_f1": 0.6544715447154471,
+      "precision": 1.0,
+      "recall": 0.2,
+      "false_positive_rate": 0.0,
+      "tp": 2,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.5,
+      "accuracy": 0.9986149584487535,
+      "macro_f1": 0.9733333333333334,
+      "precision": 1.0,
+      "recall": 0.9,
+      "false_positive_rate": 0.0,
+      "tp": 9,
+      "fp": 0
+    }
+  },
+  {
+    "method": "decoder_pooling_refined",
+    "policy": "validation_max_macro_f1",
+    "validation": {
+      "threshold": 0.011338257230818272,
+      "accuracy": 0.9705882352941176,
+      "macro_f1": 0.8256410256410256,
+      "precision": 1.0,
+      "recall": 0.5,
+      "false_positive_rate": 0.0,
+      "tp": 5,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.011338257230818272,
+      "accuracy": 0.04016620498614958,
+      "macro_f1": 0.040017037507458705,
+      "precision": 0.01422475106685633,
+      "recall": 1.0,
+      "false_positive_rate": 0.973314606741573,
+      "tp": 10,
+      "fp": 693
+    }
+  },
+  {
+    "method": "decoder_pooling_refined",
+    "policy": "validation_fpr_1pct",
+    "validation": {
+      "threshold": 0.010206028819084167,
+      "accuracy": 0.9647058823529412,
+      "macro_f1": 0.8032407407407407,
+      "precision": 0.8333333333333334,
+      "recall": 0.5,
+      "false_positive_rate": 0.00625,
+      "tp": 5,
+      "fp": 1
+    },
+    "test": {
+      "threshold": 0.010206028819084167,
+      "accuracy": 0.019390581717451522,
+      "macro_f1": 0.019322855915034687,
+      "precision": 0.013927576601671309,
+      "recall": 1.0,
+      "false_positive_rate": 0.9943820224719101,
+      "tp": 10,
+      "fp": 708
+    }
+  },
+  {
+    "method": "decoder_int8_refit",
+    "policy": "default",
+    "validation": {
+      "threshold": 0.5,
+      "accuracy": 0.9529411764705882,
+      "macro_f1": 0.6544715447154471,
+      "precision": 1.0,
+      "recall": 0.2,
+      "false_positive_rate": 0.0,
+      "tp": 2,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.5,
+      "accuracy": 0.9986149584487535,
+      "macro_f1": 0.9733333333333334,
+      "precision": 1.0,
+      "recall": 0.9,
+      "false_positive_rate": 0.0,
+      "tp": 9,
+      "fp": 0
+    }
+  },
+  {
+    "method": "decoder_int8_refit",
+    "policy": "validation_max_macro_f1",
+    "validation": {
+      "threshold": 0.02391183376312256,
+      "accuracy": 0.9705882352941176,
+      "macro_f1": 0.8256410256410256,
+      "precision": 1.0,
+      "recall": 0.5,
+      "false_positive_rate": 0.0,
+      "tp": 5,
+      "fp": 0
+    },
+    "test": {
+      "threshold": 0.02391183376312256,
+      "accuracy": 0.24653739612188366,
+      "macro_f1": 0.20863958736299162,
+      "precision": 0.018050541516245487,
+      "recall": 1.0,
+      "false_positive_rate": 0.7640449438202247,
+      "tp": 10,
+      "fp": 544
+    }
+  },
+  {
+    "method": "decoder_int8_refit",
+    "policy": "validation_fpr_1pct",
+    "validation": {
+      "threshold": 0.02333393134176731,
+      "accuracy": 0.9647058823529412,
+      "macro_f1": 0.8032407407407407,
+      "precision": 0.8333333333333334,
+      "recall": 0.5,
+      "false_positive_rate": 0.00625,
+      "tp": 5,
+      "fp": 1
+    },
+    "test": {
+      "threshold": 0.02333393134176731,
+      "accuracy": 0.22022160664819945,
+      "macro_f1": 0.19020724635082664,
+      "precision": 0.017452006980802792,
+      "recall": 1.0,
+      "false_positive_rate": 0.7907303370786517,
+      "tp": 10,
+      "fp": 563
+    }
+  }
+]
+[
+  {
+    "dataset": "bgl",
+    "left": "decoder_pooling_refined",
+    "right": "tfidf_word",
+    "difference_macro_f1": 0.18971694971694975,
+    "paired_bootstrap_95ci": [
+      0.0,
+      0.5027932960893855
+    ],
+    "resampling_units": "templates",
+    "n_units": 5,
+    "resamples": 1000
+  },
+  {
+    "dataset": "bgl",
+    "left": "decoder_pooling_refined",
+    "right": "minilm_linear",
+    "difference_macro_f1": 0.0,
+    "paired_bootstrap_95ci": [
+      0.0,
+      0.0
+    ],
+    "resampling_units": "templates",
+    "n_units": 5,
+    "resamples": 1000
+  },
+  {
+    "dataset": "csic",
+    "left": "decoder_pooling_refined",
+    "right": "tfidf_word",
+    "difference_macro_f1": -0.04584120450938278,
+    "paired_bootstrap_95ci": [
+      -0.07941335349727333,
+      -0.011289041498437935
+    ],
+    "resampling_units": "records",
+    "n_units": 1000,
+    "resamples": 1000
+  },
+  {
+    "dataset": "csic",
+    "left": "decoder_pooling_refined",
+    "right": "minilm_linear",
+    "difference_macro_f1": 0.07927842229100301,
+    "paired_bootstrap_95ci": [
+      0.04146142434122278,
+      0.11689793025999472
+    ],
+    "resampling_units": "records",
+    "n_units": 1000,
+    "resamples": 1000
+  },
+  {
+    "dataset": "clinc",
+    "left": "decoder_pooling_refined",
+    "right": "tfidf_char",
+    "difference_macro_f1": -0.056139211350094476,
+    "paired_bootstrap_95ci": [
+      -0.08748575269342762,
+      -0.027214142223876147
+    ],
+    "resampling_units": "records",
+    "n_units": 360,
+    "resamples": 1000
+  },
+  {
+    "dataset": "clinc",
+    "left": "decoder_pooling_refined",
+    "right": "minilm_linear",
+    "difference_macro_f1": -0.07848016556739523,
+    "paired_bootstrap_95ci": [
+      -0.11152284899183208,
+      -0.04931060679295325
+    ],
+    "resampling_units": "records",
+    "n_units": 360,
+    "resamples": 1000
+  }
+]
+Wrote results/TABLES.md, comparison.csv, accuracy_throughput.*, layer_sweep.*, bgl_precision_recall.*

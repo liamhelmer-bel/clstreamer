@@ -1,0 +1,76 @@
+{"dataset": "bgl", "method": "majority", "accuracy": 0.9861495844875346, "macro_f1": 0.496513249651325, "records_per_second": 6365935.384708021, "cpu_ms_per_record": 0.00015818750000173853}
+{"dataset": "bgl", "method": "tfidf_word", "accuracy": 0.9916897506925207, "macro_f1": 0.7836163836163836, "records_per_second": 109654.09885838276, "cpu_ms_per_record": 0.033483656249999605}
+{"dataset": "bgl", "method": "tfidf_char", "accuracy": 0.9861495844875346, "macro_f1": 0.496513249651325, "records_per_second": 53662.980852426095, "cpu_ms_per_record": 0.08892820312499106}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"dataset": "bgl", "method": "minilm_linear", "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "records_per_second": 719.4412858927883, "cpu_ms_per_record": 5.578280125000001}
+{"dataset": "bgl", "method": "decoder_full_last", "accuracy": 0.9903047091412742, "macro_f1": 0.7283233887007472, "records_per_second": 68.87654014424575, "cpu_ms_per_record": 56.320438445312426}
+{"dataset": "bgl", "method": "decoder_truncated_last", "accuracy": 0.9903047091412742, "macro_f1": 0.7283233887007472, "records_per_second": 68.35963850961758, "cpu_ms_per_record": 56.85987089843736}
+{"dataset": "bgl", "method": "decoder_lowrank4", "accuracy": 0.9861495844875346, "macro_f1": 0.496513249651325, "records_per_second": 67.88951906173351, "cpu_ms_per_record": 56.94941323437463}
+FIRST RUN COMPLETE bgl: validation-selected refinement 6/mean
+{"dataset": "bgl", "method": "decoder_pooling_refined", "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "records_per_second": 338.2802020668635, "cpu_ms_per_record": 11.502976398437337}
+{"dataset": "bgl", "method": "hybrid_lexical_decoder", "accuracy": 0.9958448753462604, "macro_f1": 0.9107135496104538, "records_per_second": 330.6113019876221, "cpu_ms_per_record": 11.795467570312468}
+{"dataset": "bgl", "method": "cascade_10pct", "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "records_per_second": 310.38372930311743, "cpu_ms_per_record": 12.46899854687511}
+{"dataset": "bgl", "method": "cascade_25pct", "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "records_per_second": 327.0938177289887, "cpu_ms_per_record": 11.883645031250278}
+{"dataset": "bgl", "method": "cascade_50pct", "accuracy": 0.9986149584487535, "macro_f1": 0.9733333333333334, "records_per_second": 336.26229793457765, "cpu_ms_per_record": 11.63029474999977}
+{"dataset": "bgl", "method": "decoder_int8", "accuracy": 0.9889196675900277, "macro_f1": 0.6638733705772811, "records_per_second": 1411.0429676372248, "cpu_ms_per_record": 2.865080765625194}
+{"dataset": "csic", "method": "majority", "accuracy": 0.617, "macro_f1": 0.3815708101422387, "records_per_second": 6514987.439900692, "cpu_ms_per_record": 0.00015380468765258115}
+{"dataset": "csic", "method": "tfidf_word", "accuracy": 0.769, "macro_f1": 0.7682470346154656, "records_per_second": 47436.83531945027, "cpu_ms_per_record": 0.09187718749981144}
+{"dataset": "csic", "method": "tfidf_char", "accuracy": 0.792, "macro_f1": 0.7895452558644024, "records_per_second": 9099.966379526244, "cpu_ms_per_record": 0.11086912499980173}
+{"dataset": "csic", "method": "minilm_linear", "accuracy": 0.668, "macro_f1": 0.6431274078150798, "records_per_second": 105.46744295155011, "cpu_ms_per_record": 34.341158070312794}
+{"dataset": "csic", "method": "decoder_full_last", "accuracy": 0.735, "macro_f1": 0.7224058301060828, "records_per_second": 9.71037179616925, "cpu_ms_per_record": 349.39784876562464}
+{"dataset": "csic", "method": "decoder_truncated_last", "accuracy": 0.735, "macro_f1": 0.7224058301060828, "records_per_second": 9.741147516016868, "cpu_ms_per_record": 351.07997986718686}
+{"dataset": "csic", "method": "decoder_lowrank4", "accuracy": 0.754, "macro_f1": 0.7455723381281572, "records_per_second": 9.822357110486713, "cpu_ms_per_record": 349.24733421093634}
+FIRST RUN COMPLETE csic: validation-selected refinement 30/last
+{"dataset": "csic", "method": "decoder_pooling_refined", "accuracy": 0.735, "macro_f1": 0.7224058301060828, "records_per_second": 9.719949667510683, "cpu_ms_per_record": 352.0186872343736}
+{"dataset": "csic", "method": "hybrid_lexical_decoder", "accuracy": 0.786, "macro_f1": 0.783474445937414, "records_per_second": 9.885172949092249, "cpu_ms_per_record": 344.9586934296889}
+{"dataset": "csic", "method": "cascade_10pct", "accuracy": 0.786, "macro_f1": 0.7849462365591398, "records_per_second": 136.98503355493924, "cpu_ms_per_record": 29.251742210938403}
+{"dataset": "csic", "method": "cascade_25pct", "accuracy": 0.798, "macro_f1": 0.7952448142201463, "records_per_second": 38.4747971677485, "cpu_ms_per_record": 99.41262275781071}
+{"dataset": "csic", "method": "cascade_50pct", "accuracy": 0.765, "macro_f1": 0.7592151438305285, "records_per_second": 20.714726959812975, "cpu_ms_per_record": 177.43446378124972}
+{"dataset": "csic", "method": "decoder_int8", "accuracy": 0.637, "macro_f1": 0.522920201503787, "records_per_second": 30.35589579967952, "cpu_ms_per_record": 129.90050631250227}
+{"dataset": "clinc", "method": "majority", "accuracy": 0.08333333333333333, "macro_f1": 0.012820512820512822, "records_per_second": 6365622.112275765, "cpu_ms_per_record": 0.00015677343867537274}
+{"dataset": "clinc", "method": "tfidf_word", "accuracy": 0.9472222222222222, "macro_f1": 0.9471055098850609, "records_per_second": 78040.64393078226, "cpu_ms_per_record": 0.058953257813243454}
+{"dataset": "clinc", "method": "tfidf_char", "accuracy": 0.9583333333333334, "macro_f1": 0.9581957395938195, "records_per_second": 23637.41377086329, "cpu_ms_per_record": 0.15960953125215838}
+{"dataset": "clinc", "method": "minilm_linear", "accuracy": 0.9805555555555555, "macro_f1": 0.9805366938111203, "records_per_second": 675.2922841848351, "cpu_ms_per_record": 5.936316093752225}
+{"dataset": "clinc", "method": "decoder_full_last", "accuracy": 0.9027777777777778, "macro_f1": 0.9020565282437251, "records_per_second": 76.28599401906051, "cpu_ms_per_record": 52.47476607812729}
+{"dataset": "clinc", "method": "decoder_truncated_last", "accuracy": 0.9027777777777778, "macro_f1": 0.9020565282437251, "records_per_second": 75.46467696242085, "cpu_ms_per_record": 52.93266216406778}
+{"dataset": "clinc", "method": "decoder_lowrank4", "accuracy": 0.8472222222222222, "macro_f1": 0.8446969917021264, "records_per_second": 75.64989062733433, "cpu_ms_per_record": 52.826845195312444}
+FIRST RUN COMPLETE clinc: validation-selected refinement 30/last
+{"dataset": "clinc", "method": "decoder_pooling_refined", "accuracy": 0.9027777777777778, "macro_f1": 0.9020565282437251, "records_per_second": 79.04765489753477, "cpu_ms_per_record": 50.60647303906052}
+{"dataset": "clinc", "method": "hybrid_lexical_decoder", "accuracy": 0.9638888888888889, "macro_f1": 0.9639437237741809, "records_per_second": 78.82050275675908, "cpu_ms_per_record": 50.72031840624902}
+{"dataset": "clinc", "method": "cascade_10pct", "accuracy": 0.95, "macro_f1": 0.9497381242598583, "records_per_second": 1074.0399235710138, "cpu_ms_per_record": 3.569128781251152}
+{"dataset": "clinc", "method": "cascade_25pct", "accuracy": 0.9472222222222222, "macro_f1": 0.9469750873831787, "records_per_second": 518.0906907428054, "cpu_ms_per_record": 7.680931085936038}
+{"dataset": "clinc", "method": "cascade_50pct", "accuracy": 0.9416666666666667, "macro_f1": 0.9413194037964194, "records_per_second": 175.50067624487943, "cpu_ms_per_record": 22.8374480234379}
+{"dataset": "clinc", "method": "decoder_int8", "accuracy": 0.6611111111111111, "macro_f1": 0.65007013392576, "records_per_second": 412.1822300297629, "cpu_ms_per_record": 9.736452085931546}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/openclaw/repos/clstreamer/src/clstreamer/benchmark.py", line 255, in <module>
+  File "/home/openclaw/repos/clstreamer/src/clstreamer/benchmark.py", line 250, in main
+    
+  File "/home/openclaw/repos/clstreamer/src/clstreamer/benchmark.py", line 227, in run_dataset
+    gc.collect()
+                 
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

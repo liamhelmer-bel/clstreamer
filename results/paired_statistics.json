@@ -1,0 +1,80 @@
+[
+  {
+    "dataset": "bgl",
+    "left": "decoder_pooling_refined",
+    "right": "tfidf_word",
+    "difference_macro_f1": 0.18971694971694975,
+    "paired_bootstrap_95ci": [
+      0.0,
+      0.5027932960893855
+    ],
+    "resampling_units": "templates",
+    "n_units": 5,
+    "resamples": 1000
+  },
+  {
+    "dataset": "bgl",
+    "left": "decoder_pooling_refined",
+    "right": "minilm_linear",
+    "difference_macro_f1": 0.0,
+    "paired_bootstrap_95ci": [
+      0.0,
+      0.0
+    ],
+    "resampling_units": "templates",
+    "n_units": 5,
+    "resamples": 1000
+  },
+  {
+    "dataset": "csic",
+    "left": "decoder_pooling_refined",
+    "right": "tfidf_word",
+    "difference_macro_f1": -0.04584120450938278,
+    "paired_bootstrap_95ci": [
+      -0.07941335349727333,
+      -0.011289041498437935
+    ],
+    "resampling_units": "records",
+    "n_units": 1000,
+    "resamples": 1000
+  },
+  {
+    "dataset": "csic",
+    "left": "decoder_pooling_refined",
+    "right": "minilm_linear",
+    "difference_macro_f1": 0.07927842229100301,
+    "paired_bootstrap_95ci": [
+      0.04146142434122278,
+      0.11689793025999472
+    ],
+    "resampling_units": "records",
+    "n_units": 1000,
+    "resamples": 1000
+  },
+  {
+    "dataset": "clinc",
+    "left": "decoder_pooling_refined",
+    "right": "tfidf_char",
+    "difference_macro_f1": -0.056139211350094476,
+    "paired_bootstrap_95ci": [
+      -0.08748575269342762,
+      -0.027214142223876147
+    ],
+    "resampling_units": "records",
+    "n_units": 360,
+    "resamples": 1000
+  },
+  {
+    "dataset": "clinc",
+    "left": "decoder_pooling_refined",
+    "right": "minilm_linear",
+    "difference_macro_f1": -0.07848016556739523,
+    "paired_bootstrap_95ci": [
+      -0.11152284899183208,
+      -0.04931060679295325
+    ],
+    "resampling_units": "records",
+    "n_units": 360,
+    "resamples": 1000
+  }
+]

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clstreamer"
+version = "0.1.0"
+description = "Reproducible frozen-layer text classification experiments"
+requires-python = ">=3.12"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "psutil", "torch>=2.6", "transformers>=4.57,<5", "matplotlib"]
+
+[project.scripts]
+clstreamer-benchmark = "clstreamer.benchmark:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

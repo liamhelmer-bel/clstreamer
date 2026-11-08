@@ -1,0 +1,144 @@
+{
+  "dataset": "clinc",
+  "method": "minilm_supervised_finetune",
+  "device": "cuda",
+  "threads": 4,
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": null,
+      "val_macro_f1": 0.9705076089222432
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.010756667116251976,
+      "val_macro_f1": 0.9623491969448325
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0030409395897194095,
+      "val_macro_f1": 0.9624642633788975
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0018568089479863968,
+      "val_macro_f1": 0.9624642633788975
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.001248819831981445,
+      "val_macro_f1": 0.9705076089222432
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0010002585603734074,
+      "val_macro_f1": 0.9624642633788975
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0007888005575691552,
+      "val_macro_f1": 0.9624642633788975
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0006537951577110621,
+      "val_macro_f1": 0.966439962476548
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0006004898877227274,
+      "val_macro_f1": 0.9705076089222432
+    }
+  ],
+  "fit_wall_s": 13.671551776991691,
+  "fit_cpu_s": 14.426199449000002,
+  "val_f1": 0.9705076089222432,
+  "initialization": "linear_probe",
+  "selected_epoch": 0,
+  "accuracy": 0.9805555555555555,
+  "macro_f1": 0.9805366938111203,
+  "log_loss": 0.10574798285961151,
+  "records_per_second": 1536.1223674738874,
+  "cpu_ms_per_record": 0.6588901015624945,
+  "cpu_percent_one_core": 101.20642165524316,
+  "single_p50_ms": 16.783331986516714,
+  "single_p95_ms": 17.128832993330434,
+  "batch_p50_ms": 20.9406214999035,
+  "batch_p95_ms": 21.60860366129782,
+  "process_peak_rss_mib": 1426.2734375,
+  "repeats": 5,
+  "timed_records_per_repeat": [
+    384,
+    384,
+    384,
+    384,
+    384
+  ],
+  "batch_size": 32,
+  "unique_timed_records": 128,
+  "single_latency_samples": 32,
+  "trial_wall_s": [
+    0.24430492398096249,
+    0.25010708800982684,
+    0.24887837196001783,
+    0.24998008500551805,
+    0.2523930160095915
+  ],
+  "trial_cpu_s": [
+    0.24514724600000193,
+    0.25455553200000125,
+    0.2529521430000017,
+    0.2530137989999979,
+    0.2550227189999994
+  ],
+  "environment": {
+    "platform": "Linux-6.17.0-1033-oem-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "logical_cpus": 32,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "threads": 4,
+    "device": "cuda",
+    "torch": "2.10.0+rocm7.2.4.git3d3aa833",
+    "transformers": "4.57.6",
+    "sklearn": "1.9.1",
+    "host_load_average": [
+      4.85888671875,
+      5.26806640625,
+      5.42041015625
+    ],
+    "memory_available_gib": 75.38086700439453
+  }
+}

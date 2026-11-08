@@ -1,0 +1,34 @@
+{
+  "cause": "NumPy int64 PCA rank failed JSON serialization after all classifier measurements completed.",
+  "fix": "Cast PCA rank to builtin int. Rebuilt missing CLINC layer sweep and OOD summaries from the original CPU activation cache and saved head; selected depth, pooling and C asserted equal to original record. All predictions and timings preserved.",
+  "source_cache": "results/run1/cache/clinc_decoder_04cd704286260c9d.npz",
+  "selected": {
+    "depth": 30,
+    "pooling": "last",
+    "val_f1": 0.9542030302460341,
+    "C": 100
+  },
+  "ood": [
+    {
+      "method": "pca_residual_4",
+      "actual_rank": 4,
+      "ood_auroc": 0.7676574074074074,
+      "id_acceptance": 0.9722222222222222,
+      "ood_recall": 0.23333333333333334
+    },
+    {
+      "method": "pca_residual_0.95",
+      "actual_rank": 108,
+      "ood_auroc": 0.8799722222222223,
+      "id_acceptance": 0.9694444444444444,
+      "ood_recall": 0.36666666666666664
+    },
+    {
+      "method": "one_minus_max_probability",
+      "ood_auroc": 0.8548148148148148,
+      "id_acceptance": 0.9194444444444444,
+      "ood_recall": 0.43,
+      "accepted_id_accuracy": 0.9395770392749244
+    }
+  ]
+}

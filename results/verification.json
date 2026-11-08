@@ -1,0 +1,25 @@
+{
+  "cpu_pytest": {
+    "passed": 8,
+    "skipped": 2,
+    "reason": "GPU unavailable in CPU-only torch environment"
+  },
+  "rocm_pytest": {
+    "passed": 10,
+    "warnings": 1,
+    "warning": "AMD experimental SDPA availability warning; experimental backend flag not enabled"
+  },
+  "input_files_sha256_verified": 14,
+  "compileall": "passed",
+  "shell_syntax": "passed",
+  "predict_smoke_tags": [
+    "balance",
+    "weather"
+  ],
+  "quality_delta": {
+    "exit_code": 0,
+    "new_symbol_findings": 27,
+    "preexisting_regressions": 0
+  },
+  "profile_suite_exit_code": 0
+}

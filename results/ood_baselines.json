@@ -1,0 +1,32 @@
+[
+  {
+    "method": "tfidf_word_confidence",
+    "ood_auroc": 0.9439814814814815,
+    "id_acceptance": 0.9805555555555555,
+    "ood_recall": 0.5033333333333333
+  },
+  {
+    "method": "tfidf_char_confidence",
+    "ood_auroc": 0.9690277777777778,
+    "id_acceptance": 0.9555555555555556,
+    "ood_recall": 0.79
+  },
+  {
+    "method": "minilm_confidence",
+    "ood_auroc": 0.9796388888888888,
+    "id_acceptance": 0.9611111111111111,
+    "ood_recall": 0.8433333333333334
+  },
+  {
+    "method": "minilm_residual_4",
+    "ood_auroc": 0.9445648148148147,
+    "id_acceptance": 0.9666666666666667,
+    "ood_recall": 0.63
+  },
+  {
+    "method": "minilm_residual_0.95",
+    "ood_auroc": 0.9766018518518518,
+    "id_acceptance": 0.9638888888888889,
+    "ood_recall": 0.8633333333333333
+  }
+]
