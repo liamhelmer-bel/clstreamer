@@ -1,0 +1,77 @@
+[
+  {
+    "C": 0.1,
+    "threshold": 0.1,
+    "validation_macro_f1": 0.05660377358490566
+  },
+  {
+    "C": 0.1,
+    "threshold": 0.25,
+    "validation_macro_f1": 0.04412770274269828
+  },
+  {
+    "C": 0.1,
+    "threshold": 0.5,
+    "validation_macro_f1": 0.47049924357034795
+  },
+  {
+    "C": 0.1,
+    "threshold": 0.75,
+    "validation_macro_f1": 0.4845360824742268
+  },
+  {
+    "C": 0.1,
+    "threshold": 0.9,
+    "validation_macro_f1": 0.4845360824742268
+  },
+  {
+    "C": 1,
+    "threshold": 0.1,
+    "validation_macro_f1": 0.06040268456375839
+  },
+  {
+    "C": 1,
+    "threshold": 0.25,
+    "validation_macro_f1": 0.46319018404907975
+  },
+  {
+    "C": 1,
+    "threshold": 0.5,
+    "validation_macro_f1": 0.4772218073188947
+  },
+  {
+    "C": 1,
+    "threshold": 0.75,
+    "validation_macro_f1": 0.4833948339483395
+  },
+  {
+    "C": 1,
+    "threshold": 0.9,
+    "validation_macro_f1": 0.4845360824742268
+  },
+  {
+    "C": 10,
+    "threshold": 0.1,
+    "validation_macro_f1": 0.46929492039423804
+  },
+  {
+    "C": 10,
+    "threshold": 0.25,
+    "validation_macro_f1": 0.4772218073188947
+  },
+  {
+    "C": 10,
+    "threshold": 0.5,
+    "validation_macro_f1": 0.4822485207100592
+  },
+  {
+    "C": 10,
+    "threshold": 0.75,
+    "validation_macro_f1": 0.4837758112094395
+  },
+  {
+    "C": 10,
+    "threshold": 0.9,
+    "validation_macro_f1": 0.48415622697126015
+  }
+]

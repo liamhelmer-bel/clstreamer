@@ -1,0 +1,10 @@
+{
+  "label_rows": 575061,
+  "parsed_block_rows": 575061,
+  "unmatched_labels": 0,
+  "parsed_events_sum": 11175629,
+  "unique_normalized_current_messages": 110,
+  "distinct_train_messages": 80,
+  "test_current_message_seen_in_training_fraction": 0.9967707212055974,
+  "note": "No entity or raw row crosses splits. Common normalized messages intentionally repeat across time. Duplicate occurrences retained; shared vocabulary is not an unseen-template test."
+}

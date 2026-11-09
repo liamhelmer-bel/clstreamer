@@ -11,6 +11,10 @@ The [semantic tagging pilot](../results/logtag-20261108/REPORT.md) adds operatio
 proxy tags, a separate published human-concept task and streaming cache audits.
 Keep their label provenance distinct: entity-role evidence does not independently
 validate assistant-authored operational outcomes.
+The [temporal history pilot](../results/temporal-20261109/REPORT.md) adds causal
+entity replay and chronological HDFS trace comparisons. Completed-trace labels
+do not supply incident onset or validate early detection; keep those conclusions
+separate from software routing invariants and model-service timings.
 
 Each node has a stable `id`, declared `type`, `label`, ISO `recorded_utc`, an
 `evidence` class, a factual `detail` and repository-relative `sources`. Edges have

@@ -1,0 +1,19 @@
+# Recorded first-run commands; run from repository root with separate CPU/ROCm envs.
+# Raw archive, dataset intermediates, checkpoints, artifacts and activation caches ignored.
+# Do not overwrite this run to change its protocol: use a new run directory.
+mkdir -p data/temporal results/temporal-20261109
+curl -L --fail --retry 2 --max-time 300 'https://zenodo.org/records/8196385/files/HDFS_v1.zip?download=1' -o data/temporal/HDFS_v1.zip
+.venv/bin/python -m clstreamer.temporal_data audit
+.venv/bin/python -m clstreamer.temporal_data select
+.venv/bin/python -m clstreamer.temporal_snapshots
+# Register protocol.json before all fitting; checkpoint/archive/snapshot hashes saved there.
+OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 .venv-rocm/bin/python -m clstreamer.temporal_benchmark classical
+OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 .venv/bin/python -m clstreamer.temporal_benchmark gru
+OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 .venv-rocm/bin/python -m clstreamer.temporal_benchmark neural
+# Inspect first results, then freeze refinement_protocol.json before any reserve scoring.
+OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 .venv-rocm/bin/python -m clstreamer.temporal_refine
+bash scripts/profile-temporal.sh
+.venv/bin/python -m clstreamer.temporal_verify
+.venv/bin/python -m pytest -q
+.venv-rocm/bin/python -m pytest -q
+.venv/bin/python -m ontology.validate

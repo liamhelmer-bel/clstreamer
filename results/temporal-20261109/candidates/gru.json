@@ -1,0 +1,17 @@
+[
+  {
+    "epoch": 5,
+    "threshold": 0.75,
+    "validation_macro_f1": 0.9757483370288249
+  },
+  {
+    "epoch": 10,
+    "threshold": 0.5,
+    "validation_macro_f1": 0.9757483370288249
+  },
+  {
+    "epoch": 20,
+    "threshold": 0.9,
+    "validation_macro_f1": 0.96936033125859
+  }
+]

@@ -1,0 +1,189 @@
+{
+  "repeats": 1000,
+  "seed": 42,
+  "results": {
+    "char_line": {
+      "macro_f1_difference_vs_event_sequence": -0.08396004721899031,
+      "paired_entity_bootstrap_95": [
+        -0.14737248503178588,
+        -0.028962718645923594
+      ]
+    },
+    "counters": {
+      "macro_f1_difference_vs_event_sequence": -0.17427029004640238,
+      "paired_entity_bootstrap_95": [
+        -0.2635114502794367,
+        -0.10128377342262335
+      ]
+    },
+    "decoder_history_d18_last": {
+      "macro_f1_difference_vs_event_sequence": -0.17020955246176228,
+      "paired_entity_bootstrap_95": [
+        -0.24289610965474348,
+        -0.10517413559462359
+      ]
+    },
+    "decoder_history_d18_mean": {
+      "macro_f1_difference_vs_event_sequence": -0.27159802658730203,
+      "paired_entity_bootstrap_95": [
+        -0.35678629912220705,
+        -0.1962650571432922
+      ]
+    },
+    "decoder_history_d30_last": {
+      "macro_f1_difference_vs_event_sequence": -0.11741946435027639,
+      "paired_entity_bootstrap_95": [
+        -0.18788820892236613,
+        -0.05903567252599281
+      ]
+    },
+    "decoder_history_d30_mean": {
+      "macro_f1_difference_vs_event_sequence": -0.2226872239131179,
+      "paired_entity_bootstrap_95": [
+        -0.31373337209429875,
+        -0.14320811804847605
+      ]
+    },
+    "decoder_history_d6_last": {
+      "macro_f1_difference_vs_event_sequence": -0.08396004721899031,
+      "paired_entity_bootstrap_95": [
+        -0.14737248503178588,
+        -0.028962718645923594
+      ]
+    },
+    "decoder_history_d6_mean": {
+      "macro_f1_difference_vs_event_sequence": -0.2114873472394041,
+      "paired_entity_bootstrap_95": [
+        -0.3090972046828743,
+        -0.12749461889674624
+      ]
+    },
+    "decoder_line": {
+      "macro_f1_difference_vs_event_sequence": -0.08396004721899031,
+      "paired_entity_bootstrap_95": [
+        -0.14737248503178588,
+        -0.028962718645923594
+      ]
+    },
+    "decoder_shuffle": {
+      "macro_f1_difference_vs_event_sequence": -0.08396004721899031,
+      "paired_entity_bootstrap_95": [
+        -0.14737248503178588,
+        -0.028962718645923594
+      ]
+    },
+    "decoder_wrong": {
+      "macro_f1_difference_vs_event_sequence": -0.12409618230166819,
+      "paired_entity_bootstrap_95": [
+        -0.20169481169632847,
+        -0.06236714269072187
+      ]
+    },
+    "event_counts": {
+      "macro_f1_difference_vs_event_sequence": -0.053683160368360294,
+      "paired_entity_bootstrap_95": [
+        -0.1079690730120578,
+        -0.007617064181609262
+      ]
+    },
+    "event_sequence": {
+      "macro_f1_difference_vs_event_sequence": 0.0,
+      "paired_entity_bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "gru": {
+      "macro_f1_difference_vs_event_sequence": -0.05177199004672728,
+      "paired_entity_bootstrap_95": [
+        -0.09811879873520388,
+        -0.011436285019238391
+      ]
+    },
+    "majority": {
+      "macro_f1_difference_vs_event_sequence": -0.4846527014735322,
+      "paired_entity_bootstrap_95": [
+        -0.5056022551493935,
+        -0.4544987327082097
+      ]
+    },
+    "markov": {
+      "macro_f1_difference_vs_event_sequence": -0.14211949265185397,
+      "paired_entity_bootstrap_95": [
+        -0.2064333559447182,
+        -0.09226923588276953
+      ]
+    },
+    "minilm_history_d0_mean": {
+      "macro_f1_difference_vs_event_sequence": -0.1058746079576448,
+      "paired_entity_bootstrap_95": [
+        -0.1760707152704584,
+        -0.044491473342633855
+      ]
+    },
+    "minilm_line_d0_mean": {
+      "macro_f1_difference_vs_event_sequence": -0.2114873472394041,
+      "paired_entity_bootstrap_95": [
+        -0.3090972046828743,
+        -0.12749461889674624
+      ]
+    },
+    "refine_cheap_hybrid": {
+      "macro_f1_difference_vs_event_sequence": -0.108178459271419,
+      "paired_entity_bootstrap_95": [
+        -0.18072659129154026,
+        -0.046873061777162654
+      ]
+    },
+    "refine_decoder_counters": {
+      "macro_f1_difference_vs_event_sequence": -0.23268405266576064,
+      "paired_entity_bootstrap_95": [
+        -0.33285483294643303,
+        -0.15008426594415517
+      ]
+    },
+    "refine_recent_bag": {
+      "macro_f1_difference_vs_event_sequence": -0.0012604946713912213,
+      "paired_entity_bootstrap_95": [
+        -0.0344309045134942,
+        0.029991894067971137
+      ]
+    },
+    "reserve_decoder_history_d6_last": {
+      "macro_f1_difference_vs_event_sequence": -0.08396004721899031,
+      "paired_entity_bootstrap_95": [
+        -0.14737248503178588,
+        -0.028962718645923594
+      ]
+    },
+    "reserve_event_counts": {
+      "macro_f1_difference_vs_event_sequence": -0.053683160368360294,
+      "paired_entity_bootstrap_95": [
+        -0.1079690730120578,
+        -0.007617064181609262
+      ]
+    },
+    "reserve_event_sequence": {
+      "macro_f1_difference_vs_event_sequence": 0.0,
+      "paired_entity_bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "shuffled_label_counts": {
+      "macro_f1_difference_vs_event_sequence": -0.4852026606848907,
+      "paired_entity_bootstrap_95": [
+        -0.5061460592913956,
+        -0.45493768188821415
+      ]
+    },
+    "word_line": {
+      "macro_f1_difference_vs_event_sequence": -0.08396004721899031,
+      "paired_entity_bootstrap_95": [
+        -0.14737248503178588,
+        -0.028962718645923594
+      ]
+    }
+  },
+  "scope": "Completed test traces, one row/entity. Conditional uncertainty on this sampled time window; neither a new dataset nor a guarantee on future installations."
+}

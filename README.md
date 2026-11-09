@@ -7,8 +7,14 @@ It also compares TF–IDF logistic regression, a frozen sentence encoder, and a
 supervised fine-tuned sentence encoder. It does not edit transformer weights or
 implement an LLM annotation service.
 
-See [the semantic log-tagging pilot](results/logtag-20261108/REPORT.md) for the
-latest experiment: multiple tags, unseen templates/applications, published human
+See [the temporal entity-history pilot](results/temporal-20261109/REPORT.md) for
+the latest experiment: causal per-entity replay, full-HDFS auditing, chronological
+trace sampling, sequence/counter baselines, decoder controls and a later holdout.
+Recent-event features outperform the decoder; early detection remains weak.
+[The streaming harness](docs/TEMPORAL.md) shares model weights across entity contexts.
+
+[The semantic log-tagging pilot](results/logtag-20261108/REPORT.md) tests
+multiple tags, unseen templates/applications, published human
 concept labels, CPU/GPU costs and cache tradeoffs. Operational tags in this pilot
 are assistant-authored and await independent human review.
 [The supplied cyber-log comparison](results/kaggle-20261108/REPORT.md) benchmarks

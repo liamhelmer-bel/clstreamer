@@ -1,0 +1,45 @@
+{
+  "splits": {
+    "train": {
+      "eligible": 272902,
+      "selected": 1500,
+      "positives": 59,
+      "start": "",
+      "end_exclusive": "081111041726",
+      "prevalence": 0.03933333333333333
+    },
+    "val": {
+      "eligible": 15019,
+      "selected": 700,
+      "positives": 42,
+      "start": "081111041726",
+      "end_exclusive": "081111065311",
+      "prevalence": 0.06
+    },
+    "test": {
+      "eligible": 84542,
+      "selected": 1400,
+      "positives": 35,
+      "start": "081111065311",
+      "end_exclusive": "081111092412",
+      "prevalence": 0.025
+    },
+    "reserve": {
+      "eligible": 57516,
+      "selected": 600,
+      "positives": 7,
+      "start": "081111092412",
+      "end_exclusive": "999999999999",
+      "prevalence": 0.011666666666666667
+    }
+  },
+  "cuts": [
+    "081111041726",
+    "081111065311",
+    "081111092412"
+  ],
+  "sampled_events": 73774,
+  "entities_sha256": "05969e637b93edd80553e7b7271949ee234e8381ad635c82b594f1da36a33379",
+  "events_sha256": "8c1dcff40d6a679e880060dbdf776fee67da3aacf5634cb4a89ab51d7b902687",
+  "scope": "Complete sampled block traces from full raw archive; host/global histories see sampled traces only. Crossing-boundary entities purged. Natural prevalence, deterministic label-independent hash budgets."
+}

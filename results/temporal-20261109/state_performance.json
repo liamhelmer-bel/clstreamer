@@ -1,0 +1,35 @@
+{
+  "trials": [
+    {
+      "wall_s": 0.522423490001529,
+      "cpu_s": 0.522388168,
+      "events": 73774,
+      "decisions": 8321,
+      "peak_rss_mib": 223.3671875,
+      "state_serialized_bytes": 11871246,
+      "contexts_end": 4402,
+      "evictions": 0
+    },
+    {
+      "wall_s": 0.5520244020008249,
+      "cpu_s": 0.5519517410000001,
+      "events": 73774,
+      "decisions": 8321,
+      "peak_rss_mib": 257.171875,
+      "state_serialized_bytes": 11871246,
+      "contexts_end": 4402,
+      "evictions": 0
+    },
+    {
+      "wall_s": 0.5723375300003681,
+      "cpu_s": 0.5717695190000001,
+      "events": 73774,
+      "decisions": 8321,
+      "peak_rss_mib": 232.23046875,
+      "state_serialized_bytes": 11871246,
+      "contexts_end": 4402,
+      "evictions": 0
+    }
+  ],
+  "scope": "In-memory raw JSON parsing, IP/block routing, bounded histories, counts and history serialization. Dataset collector retains all sampled per-block counts. Model inference and disk read excluded; sampled-block host histories. Decisions use oracle completed-trace boundaries."
+}

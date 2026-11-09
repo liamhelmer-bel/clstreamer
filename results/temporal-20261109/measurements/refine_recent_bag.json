@@ -1,0 +1,117 @@
+{
+  "method": "refine_recent_bag",
+  "threshold": 0.75,
+  "config": {
+    "C": 1,
+    "field": "sequence"
+  },
+  "fit_wall_s": 0.11791239900048822,
+  "metrics": {
+    "reserve/complete": {
+      "n": 600,
+      "positives": 7,
+      "prevalence": 0.011666666666666667,
+      "accuracy": 0.9966666666666667,
+      "macro_f1": 0.9158249158249159,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "negative_recall": 1.0,
+      "false_positives": 0,
+      "false_negatives": 2
+    },
+    "reserve/prefix10": {
+      "n": 595,
+      "positives": 2,
+      "prevalence": 0.0033613445378151263,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "negative_recall": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "test/complete": {
+      "n": 1400,
+      "positives": 35,
+      "prevalence": 0.025,
+      "accuracy": 0.9978571428571429,
+      "macro_f1": 0.9770630928780903,
+      "average_precision": 0.9746262776955442,
+      "precision": 1.0,
+      "recall": 0.9142857142857143,
+      "negative_recall": 1.0,
+      "false_positives": 0,
+      "false_negatives": 3
+    },
+    "test/prefix10": {
+      "n": 1387,
+      "positives": 22,
+      "prevalence": 0.015861571737563085,
+      "accuracy": 0.9855803893294881,
+      "macro_f1": 0.5796969696969697,
+      "average_precision": 0.18121514296627844,
+      "precision": 1.0,
+      "recall": 0.09090909090909091,
+      "negative_recall": 1.0,
+      "false_positives": 0,
+      "false_negatives": 20
+    },
+    "train/complete": {
+      "n": 1500,
+      "positives": 59,
+      "prevalence": 0.03933333333333333,
+      "accuracy": 0.9953333333333333,
+      "macro_f1": 0.9693733793413235,
+      "average_precision": 0.9818740603122715,
+      "precision": 0.9333333333333333,
+      "recall": 0.9491525423728814,
+      "negative_recall": 0.9972241498959056,
+      "false_positives": 4,
+      "false_negatives": 3
+    },
+    "train/prefix10": {
+      "n": 1479,
+      "positives": 38,
+      "prevalence": 0.025693035835023664,
+      "accuracy": 0.9770114942528736,
+      "macro_f1": 0.5894081912600431,
+      "average_precision": 0.8843244432358219,
+      "precision": 1.0,
+      "recall": 0.10526315789473684,
+      "negative_recall": 1.0,
+      "false_positives": 0,
+      "false_negatives": 34
+    },
+    "val/complete": {
+      "n": 700,
+      "positives": 42,
+      "prevalence": 0.06,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "average_precision": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "negative_recall": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "val/prefix10": {
+      "n": 660,
+      "positives": 2,
+      "prevalence": 0.0030303030303030303,
+      "accuracy": 0.996969696969697,
+      "macro_f1": 0.4992412746585736,
+      "average_precision": 0.0030349013657056147,
+      "precision": 0.0,
+      "recall": 0.0,
+      "negative_recall": 1.0,
+      "false_positives": 0,
+      "false_negatives": 2
+    }
+  },
+  "refinement": true,
+  "scope": "Exploratory technique chosen after original test; reserve not used for fitting or selection. Initial test scores are reused diagnostics; reserve has only7 anomalous traces."
+}

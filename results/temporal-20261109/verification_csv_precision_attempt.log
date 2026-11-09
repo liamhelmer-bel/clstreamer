@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/openclaw/repos/clstreamer/src/clstreamer/temporal_verify.py", line 94, in <module>
+    verify()
+  File "/home/openclaw/repos/clstreamer/src/clstreamer/temporal_verify.py", line 54, in verify
+    np.testing.assert_allclose(saved, pred.probability, rtol=0, atol=1e-15)
+  File "/home/openclaw/repos/clstreamer/.venv/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/home/openclaw/repos/clstreamer/.venv/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError:
+Not equal to tolerance rtol=0, atol=1e-15
+
+Mismatched elements: 7126 / 7126 (100%)
+First 5 mismatches are at indices:
+ [0]: 0.30222663283348083 (ACTUAL), 0.30222663 (DESIRED)
+ [1]: 0.30222663283348083 (ACTUAL), 0.30222663 (DESIRED)
+ [2]: 0.30222663283348083 (ACTUAL), 0.30222663 (DESIRED)
+ [3]: 0.30222663283348083 (ACTUAL), 0.30222663 (DESIRED)
+ [4]: 0.30222663283348083 (ACTUAL), 0.30222663 (DESIRED)
+Max absolute difference among violations: 2.90611267e-08
+Max relative difference among violations: 4.03912853e-08
+ ACTUAL: array([0.302227, 0.302227, 0.302227, ..., 0.462274, 0.302227, 0.462274],
+      shape=(7126,), dtype=float32)
+ DESIRED: array([0.302227, 0.302227, 0.302227, ..., 0.462274, 0.302227, 0.462274],
+      shape=(7126,))

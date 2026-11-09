@@ -1,0 +1,10 @@
+{
+  "minilm-l6": {
+    "maximum_current_line_tokens": 56,
+    "current_lines_exceeding384": 0
+  },
+  "smollm2-135m": {
+    "maximum_current_line_tokens": 65,
+    "current_lines_exceeding384": 0
+  }
+}

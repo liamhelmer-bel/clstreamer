@@ -1,0 +1,8 @@
+{
+  "wall_s": 65.38340179800434,
+  "tokens_max": 411,
+  "tokens_median": 285.0,
+  "truncated_fraction": 0.0021049677238282345,
+  "max_tokens": 384,
+  "scope": "Frozen feature harvesting incl checkpoint cache fingerprint; not warm inference."
+}

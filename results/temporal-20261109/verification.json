@@ -1,0 +1,43 @@
+{
+  "recorded_utc": "2026-11-09T06:29:16.646953+00:00",
+  "cpu_pytest": {
+    "passed": 25,
+    "skipped": 2,
+    "log": "tests_cpu.log"
+  },
+  "rocm_pytest": {
+    "passed": 27,
+    "warnings": 1,
+    "log": "tests_rocm.log",
+    "warning": "AMD experimental memory-efficient attention"
+  },
+  "evidence": "evidence_verification.json",
+  "static_quality": {
+    "exit_code": 2,
+    "disposition": "Reviewed attribution collision and small duplicated weight formula, accepted; see code_review.md"
+  },
+  "final_source_checks": {
+    "ontology": "52 typed nodes,67 edges; ontology_validation.log",
+    "compileall": "src/clstreamer tests ontology: passed",
+    "diff_whitespace": "passed after normalizing trailing display whitespace in failed-check logs",
+    "change_context": "change_context.xml; source-name resolution may overstate blast radius"
+  },
+  "sha256": {
+    "src/clstreamer/temporal_stream.py": "ee8a2269209abee62bcceada594ff3896457b93d75b015a2baa477801592ec55",
+    "src/clstreamer/temporal_profile.py": "26fad1b4cf93f39430554b5ad45760e767a7693c2fa6594f0709cd56ea2eb403",
+    "src/clstreamer/temporal_data.py": "d54d89c9b4169e5083586ad436b5d1a7c65f3dbf40c5832b5adf8e8528422af5",
+    "src/clstreamer/temporal_gru.py": "1d881d1641569ecf84cea0ad60f36454369258a613a1a61ecea30280100b8d62",
+    "src/clstreamer/temporal_refine.py": "7510f797372df8cfdfeea6b71dd79b1a1aff516df4fed01f5c40d27a6ea79a69",
+    "src/clstreamer/temporal.py": "c1ec24d51027202e69537cc04e0dd258863f74b3c22b2a59fff82cbe4ccbe3dd",
+    "src/clstreamer/temporal_benchmark.py": "112268c93b0694ea284715882341fbd4e29508f143b3f1a9d5c19b1429fde607",
+    "src/clstreamer/temporal_snapshots.py": "5ddbf9d94c02b2d1a888252e11e826556bb99d98ccad8d52ec2e2cfee3289c3e",
+    "src/clstreamer/temporal_verify.py": "75204996e4824d558bf4fc803a9d88f358207bacdb989d046cd1400fe3d9a95c",
+    "src/clstreamer/features.py": "9accb32731fa9129caf3d6ead11aefe33bfdbbdd2e0de301683d7583d00d2d6a",
+    "tests/test_temporal.py": "e50a767983774cdd4944e0208a74bfbb392e20d669957396833cad18a262b2c2",
+    "tests/test_invariants.py": "c6edc6cee576ac04e4062b4bfb8745c5b4a53072896403f7314365e290eec060",
+    "ontology/knowledge.toml": "01db73ce5cae546400c7ab6aa2b6c283f2772cdf7a6b7160b9ae37e1d9611936",
+    "results/temporal-20261109/protocol.json": "b2429d610aa704b7a4508f05e9130279eac277ac9a1b31e5fdcdde639942f4d7",
+    "results/temporal-20261109/refinement_protocol.json": "eef0475f4b8210ff4bcb9a5142222f23a574889586f11a8f3b57f4227cbadd5e"
+  },
+  "scope": "Tests verify implementation and evidence invariants. They do not demonstrate early detection, cross-namespace predictive quality or production readiness."
+}

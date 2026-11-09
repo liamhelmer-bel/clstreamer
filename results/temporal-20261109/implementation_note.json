@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-09T06:02:34.528564+00:00",
+  "detail": "Registration omitted explicit class_weight=balanced for logistic/tree and exact Markov smoothing/threshold grid. These were already implemented when the first classical run executed; no code or selection was changed in response to its results. Harvest uses batch32; profiling uses batch16. GRU uses per-entity weights times balanced binary weights. The original protocol is retained, so these details are implementation disclosures rather than falsely backdated preregistration.",
+  "linear_tree_class_weight": "balanced",
+  "markov_smoothing": 1,
+  "markov_threshold_quantiles": [
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "harvest_batch": 32,
+  "profile_batch": 16,
+  "failed_attempt": "An attempted pre-fit metadata augmentation invoked python, which is not installed under that name (exit127); the available interpreter is .venv/bin/python. The classical command continued in that shell, so omitted metadata was disclosed after first execution rather than added to the frozen protocol."
+}

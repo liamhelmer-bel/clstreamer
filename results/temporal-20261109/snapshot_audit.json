@@ -1,0 +1,69 @@
+{
+  "snapshots": 8321,
+  "events": 73774,
+  "wall_s": 1.120562066003913,
+  "state_contexts_end": 4402,
+  "state_evictions": 0,
+  "snapshots_sha256": "664469a9d91921622e0fd5598d040401160d64453fb954c097c95d57e0a2f4d9",
+  "manifest_sha256": "2964659ad66a53c15972a786cfc8cadc9de04e4ee0359a54e52ec007223b2e32",
+  "invocations_per_event": 0.11279041396698024,
+  "stages": [
+    {
+      "split": "reserve",
+      "stage": "complete",
+      "count": 600,
+      "sum": 7,
+      "mean": 0.011666666666666667
+    },
+    {
+      "split": "reserve",
+      "stage": "prefix10",
+      "count": 595,
+      "sum": 2,
+      "mean": 0.0033613445378151263
+    },
+    {
+      "split": "test",
+      "stage": "complete",
+      "count": 1400,
+      "sum": 35,
+      "mean": 0.025
+    },
+    {
+      "split": "test",
+      "stage": "prefix10",
+      "count": 1387,
+      "sum": 22,
+      "mean": 0.015861571737563085
+    },
+    {
+      "split": "train",
+      "stage": "complete",
+      "count": 1500,
+      "sum": 59,
+      "mean": 0.03933333333333333
+    },
+    {
+      "split": "train",
+      "stage": "prefix10",
+      "count": 1479,
+      "sum": 38,
+      "mean": 0.025693035835023664
+    },
+    {
+      "split": "val",
+      "stage": "complete",
+      "count": 700,
+      "sum": 42,
+      "mean": 0.06
+    },
+    {
+      "split": "val",
+      "stage": "prefix10",
+      "count": 660,
+      "sum": 2,
+      "mean": 0.0030303030303030303
+    }
+  ],
+  "scope": "Snapshot construction including Python JSON parsing and bounded routing; not model inference. Prefix10 exists only for traces with >=10 events; complete closes at known trace end (retrospective). Reserve text saved but not fitted or scored."
+}

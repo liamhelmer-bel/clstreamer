@@ -1,0 +1,14 @@
+{
+  "raw_rows": 11175629,
+  "entities": 575061,
+  "positive_entities": 16838,
+  "prevalence": 0.029280371995318757,
+  "timestamp_inversions_in_file": 0,
+  "multi_entity_rows": 0,
+  "rows_without_block": 0,
+  "archive_sha256": "04f919f2185821f23f045dca611a7586429bdabc601bd7b43f30005f8e289b01",
+  "bounds_sha256": "931d46ed7f5537ef8803c28945462c47e789f96c1cde3da123eab4295eaf1745",
+  "audit_wall_s": 21.19980231900263,
+  "source": "https://zenodo.org/records/8196385/files/HDFS_v1.zip?download=1",
+  "target": "Published block-trace normal/anomaly labels derived using handcrafted rules; not event-time incident onset."
+}

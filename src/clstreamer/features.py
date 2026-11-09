@@ -111,6 +111,8 @@ class FeatureCache:
                     weights.update(chunk)
         signature = {'texts': list(texts), 'model': weights.hexdigest(),
                      'config': encoder.model.config.to_dict(), 'max_length': encoder.max_length,
+                     'truncation_side': encoder.tokenizer.truncation_side,
+                     'padding_side': encoder.tokenizer.padding_side,
                      'depths': list(depths), 'poolings': list(poolings), 'device': encoder.device,
                      'torch': torch.__version__, 'quantized': encoder.quantized,
                      'dtype': str(next(encoder.model.parameters()).dtype)}

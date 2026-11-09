@@ -1,0 +1,45 @@
+.............F.............                                              [100%]
+=================================== FAILURES ===================================
+______________________ test_ontology_references_and_paths ______________________
+
+    def test_ontology_references_and_paths():
+        root = Path(__file__).resolve().parents[1]
+        graph = tomllib.loads((root / 'ontology/knowledge.toml').read_text())
+>       validate(graph, root)
+
+tests/test_kaggle_evidence.py:50:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+graph = {'ontology': {'id': 'clstreamer', 'version': 1, 'recorded_utc': '2026-11-08T04:00:00Z', 'guide': 'ontology/GUIDE.md', ...st-20261107'}, {'subject': 'bgl-result-20261107', 'predicate': 'derived_from', 'object': 'first-study-20261107'}, ...]}
+root = PosixPath('/home/openclaw/repos/clstreamer')
+
+    def validate(graph, root):
+        schema, nodes = graph['ontology'], graph['nodes']
+        ids = [node['id'] for node in nodes]
+        if len(set(ids)) != len(ids):
+            raise ValueError('Duplicate ontology node ID')
+        for node in nodes:
+            if node['type'] not in schema['classes'] or node['evidence'] not in schema['evidence_classes']:
+                raise ValueError(f"Undeclared type/evidence: {node['id']}")
+            if not node.get('detail') or not node.get('label') or not node.get('sources'):
+                raise ValueError(f"Missing description/evidence: {node['id']}")
+            if datetime.fromisoformat(node['recorded_utc'].replace('Z', '+00:00')).tzinfo is None:
+                raise ValueError(f"Timestamp needs timezone: {node['id']}")
+            for source in node['sources']:
+                if source.startswith('https://'):
+                    continue
+                path = (root / source).resolve()
+                if not path.is_relative_to(root.resolve()) or not path.is_file():
+>                   raise ValueError(f'Missing or external repository source: {source}')
+E                   ValueError: Missing or external repository source: results/temporal-20261109/reserve_statistics.json
+
+ontology/validate.py:24: ValueError
+=============================== warnings summary ===============================
+tests/test_invariants.py::test_gpu_features_match_cpu[decoder-models/smollm2-135m-6]
+  /home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+    attn_output = torch.nn.functional.scaled_dot_product_attention(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_kaggle_evidence.py::test_ontology_references_and_paths - Va...
+1 failed, 26 passed, 1 warning in 4.78s

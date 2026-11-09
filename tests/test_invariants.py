@@ -67,6 +67,7 @@ def test_cache_does_not_reuse_features_after_weight_replacement(tmp_path):
         return {(1, 'mean'): np.ones((1, 1))}
 
     encoder = SimpleNamespace(path=str(weights), model=model, max_length=128,
+                              tokenizer=SimpleNamespace(truncation_side='right', padding_side='right'),
                               device='cpu', quantized=False, encode=encode)
     cache = FeatureCache(tmp_path / 'cache')
     cache.extract(encoder, 'sample', ['same text'], [1], ['mean'])
@@ -75,6 +76,9 @@ def test_cache_does_not_reuse_features_after_weight_replacement(tmp_path):
     checkpoint.write_bytes(b'other checkpoint')
     cache.extract(encoder, 'sample', ['same text'], [1], ['mean'])
     assert len(calls) == 2
+    encoder.tokenizer.truncation_side = 'left'
+    cache.extract(encoder, 'sample', ['same text'], [1], ['mean'])
+    assert len(calls) == 3
 
 
 @pytest.mark.parametrize('pooling', ['last', 'mean'])

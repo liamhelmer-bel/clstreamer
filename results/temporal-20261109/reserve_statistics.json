@@ -1,0 +1,44 @@
+{
+  "refine_cheap_hybrid": {
+    "difference_vs_locked_event_sequence": -0.04529231572197023,
+    "paired_entity_bootstrap_95": [
+      -0.20178372509838116,
+      0.0
+    ]
+  },
+  "refine_decoder_counters": {
+    "difference_vs_locked_event_sequence": -0.04529231572197023,
+    "paired_entity_bootstrap_95": [
+      -0.20178372509838116,
+      0.0
+    ]
+  },
+  "refine_recent_bag": {
+    "difference_vs_locked_event_sequence": -0.04529231572197023,
+    "paired_entity_bootstrap_95": [
+      -0.20178372509838116,
+      0.0
+    ]
+  },
+  "reserve_decoder_history_d6_last": {
+    "difference_vs_locked_event_sequence": -0.04529231572197023,
+    "paired_entity_bootstrap_95": [
+      -0.20178372509838116,
+      0.0
+    ]
+  },
+  "reserve_event_counts": {
+    "difference_vs_locked_event_sequence": -0.04529231572197023,
+    "paired_entity_bootstrap_95": [
+      -0.20178372509838116,
+      0.0
+    ]
+  },
+  "reserve_event_sequence": {
+    "difference_vs_locked_event_sequence": 0.0,
+    "paired_entity_bootstrap_95": [
+      0.0,
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "candidates": [
+    {
+      "name": "decoder_history_d6_last",
+      "depth": 6,
+      "pooling": "last",
+      "val_f1": 0.9870461527073541
+    },
+    {
+      "name": "decoder_history_d6_mean",
+      "depth": 6,
+      "pooling": "mean",
+      "val_f1": 0.9870461527073541
+    },
+    {
+      "name": "decoder_history_d18_last",
+      "depth": 18,
+      "pooling": "last",
+      "val_f1": 0.9353587588881707
+    },
+    {
+      "name": "decoder_history_d18_mean",
+      "depth": 18,
+      "pooling": "mean",
+      "val_f1": 0.9870461527073541
+    },
+    {
+      "name": "decoder_history_d30_last",
+      "depth": 30,
+      "pooling": "last",
+      "val_f1": 0.9870461527073541
+    },
+    {
+      "name": "decoder_history_d30_mean",
+      "depth": 30,
+      "pooling": "mean",
+      "val_f1": 0.9807887586793644
+    }
+  ],
+  "selected": {
+    "name": "decoder_history_d6_last",
+    "depth": 6,
+    "pooling": "last",
+    "val_f1": 0.9870461527073541
+  }
+}

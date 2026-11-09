@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-09T06:12:13.862855+00:00",
+  "hdfs": "Official Zenodo archive downloaded and audited, no raw data committed.",
+  "lanl": {
+    "source": "https://csr.lanl.gov/data/cyber1/",
+    "status": "pending authorized email for mandatory email/usage download form",
+    "data_downloaded": false,
+    "model_quality_claims": false,
+    "detail": "Official form inspected; no invented email or bypass. HDFS work proceeds independently."
+  }
+}

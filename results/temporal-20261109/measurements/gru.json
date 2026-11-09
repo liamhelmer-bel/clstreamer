@@ -1,0 +1,89 @@
+{
+  "method": "gru",
+  "threshold": 0.75,
+  "config": {
+    "epoch": 5,
+    "vocabulary": 1451
+  },
+  "fit_wall_s": 3.0334117249949486,
+  "metrics": {
+    "test/complete": {
+      "n": 1400,
+      "positives": 35,
+      "prevalence": 0.025,
+      "accuracy": 0.9921428571428571,
+      "macro_f1": 0.9265515975027543,
+      "average_precision": 0.7482510838913057,
+      "precision": 0.7857142857142857,
+      "recall": 0.9428571428571428,
+      "negative_recall": 0.9934065934065934,
+      "false_positives": 9,
+      "false_negatives": 2
+    },
+    "test/prefix10": {
+      "n": 1387,
+      "positives": 22,
+      "prevalence": 0.015861571737563085,
+      "accuracy": 0.8810382119682768,
+      "macro_f1": 0.4858496606479703,
+      "average_precision": 0.06660732514438472,
+      "precision": 0.020134228187919462,
+      "recall": 0.13636363636363635,
+      "negative_recall": 0.8930402930402931,
+      "false_positives": 146,
+      "false_negatives": 19
+    },
+    "train/complete": {
+      "n": 1500,
+      "positives": 59,
+      "prevalence": 0.03933333333333333,
+      "accuracy": 0.9386666666666666,
+      "macro_f1": 0.7644649257552483,
+      "average_precision": 0.955754319044696,
+      "precision": 0.39072847682119205,
+      "recall": 1.0,
+      "negative_recall": 0.9361554476058292,
+      "false_positives": 92,
+      "false_negatives": 0
+    },
+    "train/prefix10": {
+      "n": 1479,
+      "positives": 38,
+      "prevalence": 0.025693035835023664,
+      "accuracy": 0.6524678837052063,
+      "macro_f1": 0.44150136648153043,
+      "average_precision": 0.18247253623157655,
+      "precision": 0.05263157894736842,
+      "recall": 0.7368421052631579,
+      "negative_recall": 0.6502428868841083,
+      "false_positives": 504,
+      "false_negatives": 10
+    },
+    "val/complete": {
+      "n": 700,
+      "positives": 42,
+      "prevalence": 0.06,
+      "accuracy": 0.9942857142857143,
+      "macro_f1": 0.9757483370288249,
+      "average_precision": 0.968808463218401,
+      "precision": 0.9130434782608695,
+      "recall": 1.0,
+      "negative_recall": 0.993920972644377,
+      "false_positives": 4,
+      "false_negatives": 0
+    },
+    "val/prefix10": {
+      "n": 660,
+      "positives": 2,
+      "prevalence": 0.0030303030303030303,
+      "accuracy": 0.9,
+      "macro_f1": 0.47368421052631576,
+      "average_precision": 0.004344615595967922,
+      "precision": 0.0,
+      "recall": 0.0,
+      "negative_recall": 0.9027355623100304,
+      "false_positives": 64,
+      "false_negatives": 2
+    }
+  }
+}

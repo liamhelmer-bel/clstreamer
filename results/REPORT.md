@@ -1,6 +1,11 @@
 # Prototype evaluation
 
-**Latest:** [Semantic multi-label log tagging](logtag-20261108/REPORT.md) tests
+**Latest:** [Entity-aware temporal replay](temporal-20261109/REPORT.md) tests
+causal block histories on chronological HDFS trace samples against line, count,
+sequence, GRU and transformer controls. Recent-event features lead; no decoder
+advantage or effective early detector is established.
+
+**Previous:** [Semantic multi-label log tagging](logtag-20261108/REPORT.md) tests
 unseen templates and applications, published human concept annotations, and
 exact versus approximate streaming caches. It finds no decoder advantage.
 

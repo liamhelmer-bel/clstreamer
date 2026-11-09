@@ -1,0 +1,21 @@
+{
+  "registered_utc": "2026-11-09T06:13:28.257691+00:00",
+  "phase": "After original test and error-case inspection, before all reserve harvesting and scoring; primary history/no-history results known, shuffled/wrong controls may still run.",
+  "original_protocol_sha256": "b2429d610aa704b7a4508f05e9130279eac277ac9a1b31e5fdcdde639942f4d7",
+  "motivation": "Event1-3grams outperform all frozen neural histories so far; original selected decoder and independent line yield equal completed-test F1. Single sequence false negative has22events, so combine recent transitions with full counts and elapsed-time/repetition evidence. Separately add cheap counters to frozen decoder features.",
+  "original_test_seen": true,
+  "fresh_reserve": "600 later complete traces,7positives; prefix10 has595traces/2positives. Reserve never used to tune.",
+  "candidates": [
+    "cheap hybrid: all-prefix event counts + last13-event1-3grams + standardized log1p(seen,age,gap,repeat_current,unique_events)",
+    "same-window unigram control: last13-event bag (isolates n-gram order from window differences)",
+    "selected6-block last-pooled decoder history + same standardized counters"
+  ],
+  "fit": "Transforms fitted on train only. Pooled train snapshots per-entity weight1, balanced logistic; C[.1,1,10], thresholds[.1,.25,.5,.75,.9]; selection validation completed macroF1 only. Decoder depth/pooling locked from original validation.",
+  "controls": [
+    "Locked original event-count and event-sequence heads applied to reserve",
+    "Locked original selected decoder head applied to reserve"
+  ],
+  "metrics": "Same completed/prefix10 metrics. Report original test reused as exploratory and reserve separately. Only7reserve anomalies; no confirmed cross-source improvement claim.",
+  "budget": "One refinement family, fixed3methods and3locked controls, no further reserve-driven iterations. Record all candidates and probabilities. Fresh CPU/GPU profiles afterward.",
+  "stopping_rule": "Finish these3variants and3controls, retain failures, no reserve-driven changes."
+}

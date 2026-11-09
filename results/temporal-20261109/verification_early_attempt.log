@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/openclaw/repos/clstreamer/src/clstreamer/temporal_verify.py", line 75, in <module>
+    verify()
+  File "/home/openclaw/repos/clstreamer/src/clstreamer/temporal_verify.py", line 29, in verify
+    assert pred[['entity','row_id','split','stage','label']].equals(manifest[['entity','row_id','split','stage','label']])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

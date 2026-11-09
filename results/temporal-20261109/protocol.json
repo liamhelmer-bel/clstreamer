@@ -1,0 +1,122 @@
+{
+  "registered_utc": "2026-11-09T06:00:15.431328+00:00",
+  "phase": "before any fitting or feature harvesting",
+  "hypothesis": "Entity-associated raw event history improves over independent messages, and possibly over established event count/sequence models.",
+  "fingerprints": {
+    "audit.json": "96e3d3aef71b452c95848e39433b5ec361a7c15856b8ab1a4da70e98ac6dbf36",
+    "split_audit.json": "4c984dc34132df82d56f47a2a3eb167e7f4ecb10722b2bc9a8d7a14060ae8cd1",
+    "entities.csv": "05969e637b93edd80553e7b7271949ee234e8381ad635c82b594f1da36a33379",
+    "snapshots.jsonl": "2964659ad66a53c15972a786cfc8cadc9de04e4ee0359a54e52ec007223b2e32",
+    "snapshot_audit.json": "0a5a2af82a5f082887718450404475e244996ce0312963b79f123849b919cb7d"
+  },
+  "models": {
+    "minilm-l6": {
+      "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b"
+    },
+    "smollm2-135m": {
+      "config.json": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+      "model.safetensors": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+      "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+      "tokenizer_config.json": "4bb9af56a342753d39374f4016a16574cab299fe088e896f425ce3c433f61424"
+    }
+  },
+  "target": "Published HDFS block-level anomaly labels, handcrafted-rule-derived; no event anomaly onset. Completed-trace retrospective classification primary; prefix10 eventual-trace prediction diagnostic, excludes shorter traces.",
+  "features": "Normalized message Content only (blocks/IPs/numbers masked), causal same-block last12 prior events plus current, relative seconds. IDs route external state only. No label/EventId/template IDs/component/level input. Counts use all same-block prior observed events. Word/char fitting and event vocabulary use train only. Same-message duplicates retained because repetition is the phenomenon being tested.",
+  "split": "Chronological cuts on 60/75/90 percentiles of entity start time; purge all traces crossing a boundary. Hash-select 1500/700/1400/600 train/validation/test/reserve from eligible complete traces, without using labels. Host/global views contain sampled blocks only. Reserve not harvested, fitted or scored until a separately registered refinement.",
+  "snapshots": "Complete and event10 if length>=10; both can coincide. Train on both snapshots with per-entity total weight1. Primary model selection uses validation completed-trace macroF1 only. Prefix10 selection is not separately tuned; report excluded short anomalies. Trace-end closure is oracle/retrospective, no online boundary claim.",
+  "state": {
+    "max_contexts": 20000,
+    "max_events": 32,
+    "ttl_seconds": 172800,
+    "max_prompt_prior_events": 12,
+    "wrong_history": "last12 globally prior messages from other blocks, causal; current event unchanged",
+    "shuffle": "fixed seed=row_id, shuffle prior events only; preserve original relative time annotations and current event"
+  },
+  "methods": [
+    "majority",
+    "current-line word TFIDF logistic",
+    "current-line char TFIDF logistic",
+    "event-unigram counts logistic",
+    "event1-3gram counts logistic",
+    "counter ExtraTrees",
+    "normal-trained Markov transition score threshold",
+    "small GRU supervised event sequence",
+    "frozen MiniLM history and line logistic",
+    "full30 SmolLM2 history logistic",
+    "validation-selected SmolLM2 truncation history logistic",
+    "selected decoder independent-line, shuffled-order, wrong-entity history controls",
+    "shuffled-training-label unigram control"
+  ],
+  "grid": {
+    "C": [
+      0.1,
+      1,
+      10
+    ],
+    "threshold": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "decoder_depth": [
+      6,
+      18,
+      30
+    ],
+    "decoder_pooling": [
+      "last",
+      "mean"
+    ],
+    "ExtraTrees_depth": [
+      6,
+      null
+    ],
+    "ExtraTrees_estimators": 100,
+    "GRU_embedding": 32,
+    "GRU_hidden": 32,
+    "GRU_epochs": [
+      5,
+      10,
+      20
+    ],
+    "GRU_lr": 0.003,
+    "GRU_batch": 64
+  },
+  "selection": "Head best validation complete macroF1; ties enumeration order. Decoder shallowest within .01 of highest validation complete macroF1, then highest F1/pooling. Full decoder fixed30 last. Fit ablation heads using same selected depth/pooling and training-only transformed contexts.",
+  "metrics": [
+    "accuracy",
+    "macroF1",
+    "average precision",
+    "positive precision and recall",
+    "negative recall",
+    "false-positive rate",
+    "per-stage support/prevalence",
+    "paired entity bootstrap conditional intervals"
+  ],
+  "performance": {
+    "threads": 4,
+    "precision": "FP32",
+    "batch": 16,
+    "max_tokens": 384,
+    "truncation": "left, preserve current and recent history",
+    "repeats": 3,
+    "scope": "Fresh process model service incl tokenization/pooling/head and saved field selection. Separate full causal state/context construction workload. Do not call prebuilt-context serving end-to-end stream cost; no label onset means detection delay unavailable. CPU time is not energy."
+  },
+  "budget": "Single seed42, fixed candidates, <=4200 entities; MiniLM and135M decoder frozen, no backbone updates. Save all candidates and validation probabilities, selected all-example probabilities; reserve fresh for refinement. GRU20epochs maximum.",
+  "stopping_rule": "Finish grids, negative controls, independent CPU/ROCm tests and fresh process profiles. After first test inspect failure modes, register one bounded exploratory refinement before touching reserve. No cross-dataset superiority claims.",
+  "limitations": [
+    "Rule-derived trace labels may favor pattern/count models.",
+    "Tiny prefix10 validation positive support; primary selection complete only.",
+    "Small anomaly support in test35 and reserve7.",
+    "Single HDFS installation, unknown pretraining exposure, patterns repeated across time.",
+    "No calibrated incident onset, false security alerts/day or production arrival latency claim.",
+    "LANL acquisition pending authorized form email; no LANL measurements without data."
+  ]
+}

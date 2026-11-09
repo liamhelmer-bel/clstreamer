@@ -662,3 +662,153 @@ object = "logtag-support-limit-20261108"
 subject = "logtag-human-result-20261108"
 predicate = "constrained_by"
 object = "logtag-support-limit-20261108"
+
+[[nodes]]
+id = "temporal-data-20261109"
+type = "Dataset"
+label = "Full HDFS audit and purged chronological trace sample"
+recorded_utc = "2026-11-09T06:22:10.388894+00:00"
+evidence = "data_audit"
+detail = "Full archive11,175,629events/575,061blocks;16,838anomalies2.93percent. No backward timestamps, missing or multiple block IDs, unmatched labels. Sample4200complete traces/73774events:1500train59positive,700val42,1400test35,600reserve7. Crossing-window traces purged.99.68percent test current-message patterns seen in train; this is not unseen-template evaluation. Raw archive/intermediates ignored; exact IDs and hashes retained."
+sources = ["results/temporal-20261109/audit.json", "results/temporal-20261109/additional_data_audit.json", "results/temporal-20261109/split_audit.json", "results/temporal-20261109/entities.csv", "results/temporal-20261109/snapshots.jsonl"]
+
+[[nodes]]
+id = "temporal-harness-20261109"
+type = "Pipeline"
+label = "Shared detector weights with bounded entity-specific histories"
+recorded_utc = "2026-11-09T06:22:10.388894+00:00"
+evidence = "operational_observation"
+detail = "Event replay buffers bounded lateness and rejects backward timestamps; state keyed by(namespace,entity), max20000keys,32events/key,48h idleTTL, LRU. Prior evidence excludes current/future events; IDs route state but are masked from model text. JSONL demo emits per-key probability and input row IDs. Predictive study uses block history; host/app/path routing software does not validate those detectors. Dataset collector retains finite full-prefix count maps separately."
+sources = ["results/temporal-20261109/snapshot_audit.json", "results/temporal-20261109/REPORT.md"]
+
+[[nodes]]
+id = "temporal-study-20261109"
+type = "Experiment"
+label = "Registered causal history and established sequence comparison"
+recorded_utc = "2026-11-09T06:22:10.388894+00:00"
+evidence = "registered_protocol"
+detail = "Protocol frozen before fitting: chronological trace-disjoint windows, pooled complete/prefix10 train snapshots per-entity weight1, completed validation macroF1 selection, locked later reserve. Majority, word/charTFIDF, event counts/ngrams, counters/trees, normal Markov, small supervisedGRU, frozen MiniLM, full30 decoder and depth6/18/30 last/mean. Selected6last within1point best validation. All C/threshold candidates, losing depths and predictions retained. Class weight/Markov metadata omitted from original registration disclosed after first run; original protocol unchanged."
+sources = ["results/temporal-20261109/protocol.json", "results/temporal-20261109/implementation_note.json", "results/temporal-20261109/decoder_selection.json", "results/temporal-20261109/comparison.csv"]
+
+[[nodes]]
+id = "temporal-complete-results-20261109"
+type = "Result"
+label = "Recent event features lead completed-trace classification"
+recorded_utc = "2026-11-09T06:22:10.388894+00:00"
+evidence = "measured_comparison"
+detail = "1400test traces35positive. MacroF1: event1-3grams.978324(count2FP1FN), full-prefix counts.924640, counters.804053, Markov.836204, GRU.926552; word/char current-line.894364. MiniLM line.766836 to history.872449. Selected6lastdecoder.894364 vs full30last.860904. No decoder advantage over established techniques. Rule-derived operational trace labels and repeated patterns constrain interpretation."
+sources = ["results/temporal-20261109/comparison.csv", "results/temporal-20261109/measurements/event_sequence.json", "results/temporal-20261109/measurements/gru.json", "results/temporal-20261109/measurements/decoder_history_d6_last.json", "results/temporal-20261109/measurements/decoder_history_d30_last.json", "results/temporal-20261109/REPORT.md"]
+
+[[nodes]]
+id = "temporal-controls-20261109"
+type = "Result"
+label = "Decoder history controls do not establish order reasoning"
+recorded_utc = "2026-11-09T06:22:10.388894+00:00"
+evidence = "measured_comparison"
+detail = "Selected decoder matched history, line-only and shuffled prior presentation each macroF1.894364 with identical completed-test decisions. Wrong-entity causal prior messages yield.854227, with possible context-length confounding. Shuffle retains relative timestamps, so does not erase recoverable order. Shuffled-label event-count control macroF1.493121 and no true positives. Controls are refitted heads at locked depth/pooling; do not prove transformer sequence reasoning."
+sources = ["results/temporal-20261109/measurements/decoder_line.json", "results/temporal-20261109/measurements/decoder_shuffle.json", "results/temporal-20261109/measurements/decoder_wrong.json", "results/temporal-20261109/measurements/shuffled_label_counts.json", "results/temporal-20261109/REPORT.md"]
+
+[[nodes]]
+id = "temporal-early-limit-20261109"
+type = "Constraint"
+label = "Completed-trace recognition does not establish early detection"
+recorded_utc = "2026-11-09T06:22:10.388894+00:00"
+evidence = "data_audit"
+detail = "Prefix10 test1387traces22positives excludes13/35anomalies ending earlier. Selected decoder detects0/22, ngrams2/22, Markov4/22. Only2prefix positives in validation and primary tuning complete-only. Trace end is known retrospectively, no online closure policy. Published HDFS labels do not identify security attack onset: no supported incident delay or security false-alerts/day. No LANL access yet, mandatory source email/usage form awaits authorization."
+sources = ["results/temporal-20261109/snapshot_audit.json", "results/temporal-20261109/source_access.json", "results/temporal-20261109/measurements/decoder_history_d6_last.json", "results/temporal-20261109/measurements/event_sequence.json", "results/temporal-20261109/REPORT.md"]
+
+[[nodes]]
+id = "temporal-refinement-20261109"
+type = "Finding"
+label = "Recent orderless counts nearly match ngrams; combined features do not improve reserve"
+recorded_utc = "2026-11-09T06:22:10.388894+00:00"
+evidence = "exploratory_refinement"
+detail = "After initial test, register cheap count+ngram+timing hybrid, same-window recent unigram control, decoder+counter head before reserve inference. Reused test F1: recent bag.977063, cheap hybrid.870145, decoder+counters.745640. Fresh reserve600traces7positive: original ngrams.961117(6/7caught0FP), original counts/selecteddecoder and all3refinements.915825(5/7caught0FP). No improvement; only7anomalies and conditional bootstrap do not establish broad superiority. Reserve not used for fitting/selection or further iterations."
+sources = ["results/temporal-20261109/refinement_protocol.json", "results/temporal-20261109/comparison.csv", "results/temporal-20261109/reserve_statistics.json", "results/temporal-20261109/REPORT.md"]
+
+[[nodes]]
+id = "temporal-attempts-20261109"
+type = "Finding"
+label = "Protocol metadata omission and premature reconciliation attempt retained"
+recorded_utc = "2026-11-09T06:22:10.388894+00:00"
+evidence = "failed_attempt"
+detail = "A python alias was unavailable while an intended metadata augmentation ran; classical fitting continued, so class-weight/Markov details were disclosed rather than backdated into registration. An evidence reconciliation run during ongoing refinement failed because partial refinement records were not yet marked as including reserve; rerun after completion succeeds. A later audit comparison rejected float32 CSV serialization roundoff; native-precision probability checks plus exact decision checks now pass. Intermediate tests failed on ontology source links before receipts existed; final tests pass after receipt creation. No model predictions changed. Static quality tool findings retained and reviewed separately."
+sources = ["results/temporal-20261109/implementation_note.json", "results/temporal-20261109/verification_early_attempt.log", "results/temporal-20261109/verification_csv_precision_attempt.log", "results/temporal-20261109/tests_cpu_before_receipts.log", "results/temporal-20261109/tests_rocm_before_receipts.log", "results/temporal-20261109/evidence_verification.json", "results/temporal-20261109/code_review.md"]
+
+[[edges]]
+subject = "temporal-study-20261109"
+predicate = "uses"
+object = "temporal-data-20261109"
+
+[[edges]]
+subject = "temporal-study-20261109"
+predicate = "uses"
+object = "temporal-harness-20261109"
+
+[[edges]]
+subject = "temporal-study-20261109"
+predicate = "evaluates"
+object = "design"
+
+[[edges]]
+subject = "temporal-study-20261109"
+predicate = "compares_with"
+object = "baseline-methods"
+
+[[edges]]
+subject = "temporal-complete-results-20261109"
+predicate = "derived_from"
+object = "temporal-study-20261109"
+
+[[edges]]
+subject = "temporal-controls-20261109"
+predicate = "derived_from"
+object = "temporal-study-20261109"
+
+[[edges]]
+subject = "temporal-refinement-20261109"
+predicate = "derived_from"
+object = "temporal-study-20261109"
+
+[[edges]]
+subject = "temporal-attempts-20261109"
+predicate = "derived_from"
+object = "temporal-study-20261109"
+
+[[edges]]
+subject = "temporal-complete-results-20261109"
+predicate = "constrained_by"
+object = "temporal-early-limit-20261109"
+
+[[nodes]]
+id = "temporal-performance-20261109"
+type = "Result"
+label = "Cheap event features outperform decoder history service cost"
+recorded_utc = "2026-11-09T06:28:25.052916+00:00"
+evidence = "measured_comparison"
+detail = "17 fresh-process CPU/ROCm service profiles, FP32,4CPUthreads,batch16,128 completed test snapshots,3raw trials. All profiles reproduce saved hard decisions. CPU snapshots/s: event ngrams76419, selected6decoder16.68, full30decoder2.86; selected6decoder ROCm76.94. CPU ms/snapshot respectively.0132,204.05,1204.43. Separate state replay133643events/s includes parsing/routing/history/counts/serialization but no model. Shared host, no energy or integrated pipeline measurement. Oracle trace-end decision rate does not imply online end-to-end throughput."
+sources = ["results/temporal-20261109/performance.csv", "results/temporal-20261109/state_performance.json", "results/temporal-20261109/hardware_cpu.json", "results/temporal-20261109/hardware_gpu.log", "results/temporal-20261109/evidence_verification.json", "results/temporal-20261109/REPORT.md"]
+
+[[nodes]]
+id = "temporal-verification-20261109"
+type = "Verification"
+label = "Temporal invariants and independent evidence reconciliation"
+recorded_utc = "2026-11-09T06:28:25.052916+00:00"
+evidence = "automated_checks"
+detail = "CPU pytest25passed2skipped; ROCm27passed1AMD experimental attention warning. NumPy reconciliation checks26method records,63candidate probability archives,5original fingerprints, metrics, decisions, provenance and decoder selection;17live profiles exactly match archived decisions. Ontology and compile/diff checks pass. Static quality delta exits2 with reviewed attribution collision and duplicated small weighting formula; retained as accepted limitations, not clean gate. Tests support implementation invariants, not predictive validity or production readiness."
+sources = ["results/temporal-20261109/verification.json", "results/temporal-20261109/tests_cpu.log", "results/temporal-20261109/tests_rocm.log", "results/temporal-20261109/evidence_verification.json", "results/temporal-20261109/quality_delta.xml", "results/temporal-20261109/code_review.md", "tests/test_temporal.py"]
+
+[[edges]]
+subject = "temporal-performance-20261109"
+predicate = "derived_from"
+object = "temporal-study-20261109"
+
+[[edges]]
+subject = "temporal-study-20261109"
+predicate = "verified_by"
+object = "temporal-verification-20261109"
+
+[[edges]]
+subject = "temporal-harness-20261109"
+predicate = "verified_by"
+object = "temporal-verification-20261109"
