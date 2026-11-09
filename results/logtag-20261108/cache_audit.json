@@ -1,0 +1,16 @@
+{
+  "exact": {
+    "keys": 6297,
+    "potential_full_replay_hit_fraction": 0.47524999999999995,
+    "keys_with_conflicting_annotation_sets": 0,
+    "rows_in_conflicting_keys": 0,
+    "limitation": "Consistency against LLM-authored template annotations only; does not prove arbitrary parameter masking safe."
+  },
+  "numeric": {
+    "keys": 516,
+    "potential_full_replay_hit_fraction": 0.957,
+    "keys_with_conflicting_annotation_sets": 0,
+    "rows_in_conflicting_keys": 0,
+    "limitation": "Consistency against LLM-authored template annotations only; does not prove arbitrary parameter masking safe."
+  }
+}

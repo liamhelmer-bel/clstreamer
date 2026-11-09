@@ -1,0 +1,337 @@
+{
+  "method": "decoder_selected",
+  "C_or_depth": 100,
+  "threshold": 0.2,
+  "val_f1": 0.6552173618173095,
+  "depth": 24,
+  "pooling": "last",
+  "harvest_load_or_cache_wall_s": 10.280987507998361,
+  "head_search_wall_s": 1.3366359869978623,
+  "token_audit": {
+    "max_tokens": 2266,
+    "truncated_rows": 3,
+    "rows": 561
+  },
+  "scores": {
+    "train": {
+      "exact_match": 0.9646464646464646,
+      "macro_f1": 0.9886786505069439,
+      "micro_f1": 0.9891891891891892,
+      "template_macro_f1": 0.9838648300965327,
+      "per_tag": {
+        "authentication": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "positive_rows": 53,
+          "prevalence": 0.2676767676767677
+        },
+        "network": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "positive_rows": 46,
+          "prevalence": 0.23232323232323232
+        },
+        "storage": {
+          "precision": 0.9791666666666666,
+          "recall": 1.0,
+          "f1": 0.9894736842105263,
+          "positive_rows": 47,
+          "prevalence": 0.23737373737373738
+        },
+        "process": {
+          "precision": 0.9629629629629629,
+          "recall": 1.0,
+          "f1": 0.9811320754716981,
+          "positive_rows": 26,
+          "prevalence": 0.13131313131313133
+        },
+        "configuration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "positive_rows": 13,
+          "prevalence": 0.06565656565656566
+        },
+        "resource": {
+          "precision": 0.9795918367346939,
+          "recall": 1.0,
+          "f1": 0.9896907216494846,
+          "positive_rows": 48,
+          "prevalence": 0.24242424242424243
+        },
+        "failure": {
+          "precision": 0.9818181818181818,
+          "recall": 1.0,
+          "f1": 0.9908256880733946,
+          "positive_rows": 54,
+          "prevalence": 0.2727272727272727
+        },
+        "success": {
+          "precision": 0.9117647058823529,
+          "recall": 1.0,
+          "f1": 0.9538461538461539,
+          "positive_rows": 31,
+          "prevalence": 0.15656565656565657
+        },
+        "start": {
+          "precision": 0.9642857142857143,
+          "recall": 1.0,
+          "f1": 0.9818181818181818,
+          "positive_rows": 27,
+          "prevalence": 0.13636363636363635
+        },
+        "stop": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "positive_rows": 21,
+          "prevalence": 0.10606060606060606
+        }
+      },
+      "rows": 198,
+      "templates": 115
+    },
+    "val": {
+      "exact_match": 0.125,
+      "macro_f1": 0.5197858061453915,
+      "micro_f1": 0.48157248157248156,
+      "template_macro_f1": 0.6552173618173095,
+      "per_tag": {
+        "authentication": {
+          "precision": 0.625,
+          "recall": 0.35714285714285715,
+          "f1": 0.45454545454545453,
+          "positive_rows": 14,
+          "prevalence": 0.1346153846153846
+        },
+        "network": {
+          "precision": 0.0851063829787234,
+          "recall": 0.6666666666666666,
+          "f1": 0.1509433962264151,
+          "positive_rows": 6,
+          "prevalence": 0.057692307692307696
+        },
+        "storage": {
+          "precision": 0.6666666666666666,
+          "recall": 0.48484848484848486,
+          "f1": 0.5614035087719298,
+          "positive_rows": 33,
+          "prevalence": 0.3173076923076923
+        },
+        "process": {
+          "precision": 0.6944444444444444,
+          "recall": 0.5434782608695652,
+          "f1": 0.6097560975609756,
+          "positive_rows": 46,
+          "prevalence": 0.4423076923076923
+        },
+        "configuration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "positive_rows": 1,
+          "prevalence": 0.009615384615384616
+        },
+        "resource": {
+          "precision": 0.38235294117647056,
+          "recall": 0.5909090909090909,
+          "f1": 0.4642857142857143,
+          "positive_rows": 22,
+          "prevalence": 0.21153846153846154
+        },
+        "failure": {
+          "precision": 0.8235294117647058,
+          "recall": 0.9333333333333333,
+          "f1": 0.875,
+          "positive_rows": 15,
+          "prevalence": 0.14423076923076922
+        },
+        "success": {
+          "precision": 0.16129032258064516,
+          "recall": 0.38461538461538464,
+          "f1": 0.22727272727272727,
+          "positive_rows": 13,
+          "prevalence": 0.125
+        },
+        "start": {
+          "precision": 0.5652173913043478,
+          "recall": 0.65,
+          "f1": 0.6046511627906976,
+          "positive_rows": 20,
+          "prevalence": 0.19230769230769232
+        },
+        "stop": {
+          "precision": 0.3333333333333333,
+          "recall": 0.2,
+          "f1": 0.25,
+          "positive_rows": 10,
+          "prevalence": 0.09615384615384616
+        }
+      },
+      "rows": 104,
+      "templates": 39
+    },
+    "template_test": {
+      "exact_match": 0.2247191011235955,
+      "macro_f1": 0.6294886142174735,
+      "micro_f1": 0.6576819407008087,
+      "template_macro_f1": 0.6408237808918933,
+      "per_tag": {
+        "authentication": {
+          "precision": 0.8947368421052632,
+          "recall": 0.85,
+          "f1": 0.8717948717948718,
+          "positive_rows": 20,
+          "prevalence": 0.2247191011235955
+        },
+        "network": {
+          "precision": 0.40625,
+          "recall": 0.7647058823529411,
+          "f1": 0.5306122448979592,
+          "positive_rows": 17,
+          "prevalence": 0.19101123595505617
+        },
+        "storage": {
+          "precision": 0.9230769230769231,
+          "recall": 0.7272727272727273,
+          "f1": 0.8135593220338984,
+          "positive_rows": 33,
+          "prevalence": 0.3707865168539326
+        },
+        "process": {
+          "precision": 0.7894736842105263,
+          "recall": 0.8823529411764706,
+          "f1": 0.8333333333333334,
+          "positive_rows": 17,
+          "prevalence": 0.19101123595505617
+        },
+        "configuration": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "positive_rows": 5,
+          "prevalence": 0.056179775280898875
+        },
+        "resource": {
+          "precision": 0.4583333333333333,
+          "recall": 0.8461538461538461,
+          "f1": 0.5945945945945946,
+          "positive_rows": 13,
+          "prevalence": 0.14606741573033707
+        },
+        "failure": {
+          "precision": 0.6666666666666666,
+          "recall": 0.9090909090909091,
+          "f1": 0.7692307692307693,
+          "positive_rows": 22,
+          "prevalence": 0.24719101123595505
+        },
+        "success": {
+          "precision": 0.3793103448275862,
+          "recall": 0.4583333333333333,
+          "f1": 0.41509433962264153,
+          "positive_rows": 24,
+          "prevalence": 0.2696629213483146
+        },
+        "start": {
+          "precision": 0.35294117647058826,
+          "recall": 0.8571428571428571,
+          "f1": 0.5,
+          "positive_rows": 7,
+          "prevalence": 0.07865168539325842
+        },
+        "stop": {
+          "precision": 0.1111111111111111,
+          "recall": 0.3333333333333333,
+          "f1": 0.16666666666666666,
+          "positive_rows": 3,
+          "prevalence": 0.033707865168539325
+        }
+      },
+      "rows": 89,
+      "templates": 41
+    },
+    "source_test": {
+      "exact_match": 0.01764705882352941,
+      "macro_f1": 0.1906333289073822,
+      "micro_f1": 0.30141287284144425,
+      "template_macro_f1": 0.22877713830589466,
+      "per_tag": {
+        "authentication": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 0,
+          "prevalence": 0.0
+        },
+        "network": {
+          "precision": 0.8382352941176471,
+          "recall": 0.5816326530612245,
+          "f1": 0.6867469879518072,
+          "positive_rows": 98,
+          "prevalence": 0.5764705882352941
+        },
+        "storage": {
+          "precision": 0.06779661016949153,
+          "recall": 0.2857142857142857,
+          "f1": 0.1095890410958904,
+          "positive_rows": 14,
+          "prevalence": 0.08235294117647059
+        },
+        "process": {
+          "precision": 0.391304347826087,
+          "recall": 0.1875,
+          "f1": 0.2535211267605634,
+          "positive_rows": 48,
+          "prevalence": 0.2823529411764706
+        },
+        "configuration": {
+          "precision": 0.19047619047619047,
+          "recall": 0.3076923076923077,
+          "f1": 0.23529411764705882,
+          "positive_rows": 13,
+          "prevalence": 0.07647058823529412
+        },
+        "resource": {
+          "precision": 0.06976744186046512,
+          "recall": 0.375,
+          "f1": 0.11764705882352941,
+          "positive_rows": 8,
+          "prevalence": 0.047058823529411764
+        },
+        "failure": {
+          "precision": 0.5625,
+          "recall": 0.4090909090909091,
+          "f1": 0.47368421052631576,
+          "positive_rows": 44,
+          "prevalence": 0.25882352941176473
+        },
+        "success": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 17,
+          "prevalence": 0.1
+        },
+        "start": {
+          "precision": 0.03571428571428571,
+          "recall": 0.02564102564102564,
+          "f1": 0.029850746268656716,
+          "positive_rows": 39,
+          "prevalence": 0.22941176470588234
+        },
+        "stop": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 42,
+          "prevalence": 0.24705882352941178
+        }
+      },
+      "rows": 170,
+      "templates": 56
+    }
+  }
+}

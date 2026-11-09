@@ -1,0 +1,104 @@
+{
+  "repository": "https://github.com/logpai/loghub",
+  "commit": "dd61d0952749ee7963bde24220d1be5ede023033",
+  "files": [
+    {
+      "source": "Apache",
+      "path": "data/logtag/Apache_2k.log_structured.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/Apache/Apache_2k.log_structured.csv",
+      "sha256": "54331d12eedf513f2127f4d89f0284c8b15fddfa5471103abf9db2c73d737778",
+      "bytes": 258805
+    },
+    {
+      "source": "Apache",
+      "path": "data/logtag/Apache_2k.log_templates.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/Apache/Apache_2k.log_templates.csv",
+      "sha256": "64e4bf77bb87e6762e59df8ea7eef95ee4dd9be7f29702c767dff88ec951d11f",
+      "bytes": 287
+    },
+    {
+      "source": "OpenSSH",
+      "path": "data/logtag/OpenSSH_2k.log_structured.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/OpenSSH/OpenSSH_2k.log_structured.csv",
+      "sha256": "c0996a11545f4b94b435993760afa441a9e373f7bfc9e787afdb8e62f65acb4f",
+      "bytes": 357677
+    },
+    {
+      "source": "OpenSSH",
+      "path": "data/logtag/OpenSSH_2k.log_templates.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/OpenSSH/OpenSSH_2k.log_templates.csv",
+      "sha256": "c23fb1bb925abd0ca2b110e661f5f0a1e0f66e4783e61a502ef3486a2d84b2c7",
+      "bytes": 1937
+    },
+    {
+      "source": "Linux",
+      "path": "data/logtag/Linux_2k.log_structured.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/Linux/Linux_2k.log_structured.csv",
+      "sha256": "7c86d7b0ecb961a25f00d9475a154df97613b9974f31ce142a146caa2017c71e",
+      "bytes": 327804
+    },
+    {
+      "source": "Linux",
+      "path": "data/logtag/Linux_2k.log_templates.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/Linux/Linux_2k.log_templates.csv",
+      "sha256": "60ed088e0aa899a467c66863c30e2ae460d7bc1def1a65bff70ec47a668df0f7",
+      "bytes": 5469
+    },
+    {
+      "source": "HDFS",
+      "path": "data/logtag/HDFS_2k.log_structured.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/HDFS/HDFS_2k.log_structured.csv",
+      "sha256": "729df59774e3dde934044028546d2a55d5e3d4370b9d12fcebbe4c087b2bf7b4",
+      "bytes": 414635
+    },
+    {
+      "source": "HDFS",
+      "path": "data/logtag/HDFS_2k.log_templates.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/HDFS/HDFS_2k.log_templates.csv",
+      "sha256": "a07307511f67c9dc1f41ae730ae60dcce8360f2c72742f0b8a3a9cf1a403d1db",
+      "bytes": 837
+    },
+    {
+      "source": "Zookeeper",
+      "path": "data/logtag/Zookeeper_2k.log_structured.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/Zookeeper/Zookeeper_2k.log_structured.csv",
+      "sha256": "e4a450c67595828103cfab049d971f54eee778fdded061222ba6581bed2a210a",
+      "bytes": 372360
+    },
+    {
+      "source": "Zookeeper",
+      "path": "data/logtag/Zookeeper_2k.log_templates.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/Zookeeper/Zookeeper_2k.log_templates.csv",
+      "sha256": "c872fa4736247b62a2327742461e6bcbdeae9ccc36977a5c6c5c889d47d537fd",
+      "bytes": 3038
+    },
+    {
+      "source": "Spark",
+      "path": "data/logtag/Spark_2k.log_structured.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/Spark/Spark_2k.log_structured.csv",
+      "sha256": "d7df75f6839b6bcf98ff020b6b0b6e2ee89d8cc53ee3d08d441bd42fd84a2cb5",
+      "bytes": 305002
+    },
+    {
+      "source": "Spark",
+      "path": "data/logtag/Spark_2k.log_templates.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/Spark/Spark_2k.log_templates.csv",
+      "sha256": "50bd23a7c0a8f53055e463ddc6cd203d65c6473c52e2d523d6870a4fd3e93cc3",
+      "bytes": 1951
+    },
+    {
+      "source": "Hadoop",
+      "path": "data/logtag/Hadoop_2k.log_structured.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/Hadoop/Hadoop_2k.log_structured.csv",
+      "sha256": "e88e5bf99d7f23f482517cc79290ad75b90d914af5d6114176e8bbf0f8ae0fad",
+      "bytes": 541144
+    },
+    {
+      "source": "OpenStack",
+      "path": "data/logtag/OpenStack_2k.log_structured.csv",
+      "url": "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033/OpenStack/OpenStack_2k.log_structured.csv",
+      "sha256": "ecc88e7909777181824260e9bdacd1469bd24d55131d6fc14e9c8c17edc49ff0",
+      "bytes": 719703
+    }
+  ]
+}

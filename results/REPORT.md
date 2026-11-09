@@ -1,5 +1,9 @@
 # Prototype evaluation
 
+**Latest:** [Semantic multi-label log tagging](logtag-20261108/REPORT.md) tests
+unseen templates and applications, published human concept annotations, and
+exact versus approximate streaming caches. It finds no decoder advantage.
+
 **Follow-up:** [The supplied six-million-row cyber-log study](kaggle-20261108/REPORT.md)
 adds structured classifiers, reserved-path testing and fresh CPU/GPU profiles.
 The original measurements below remain the evidence for these three tasks.

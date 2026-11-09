@@ -7,9 +7,12 @@ It also compares TF–IDF logistic regression, a frozen sentence encoder, and a
 supervised fine-tuned sentence encoder. It does not edit transformer weights or
 implement an LLM annotation service.
 
-See [the supplied cyber-log comparison](results/kaggle-20261108/REPORT.md) for the
-latest experiment: conventional classifiers, frozen encoders/decoders, CPU/GPU
-costs and refinement failures. [The original three-task report](results/REPORT.md)
+See [the semantic log-tagging pilot](results/logtag-20261108/REPORT.md) for the
+latest experiment: multiple tags, unseen templates/applications, published human
+concept labels, CPU/GPU costs and cache tradeoffs. Operational tags in this pilot
+are assistant-authored and await independent human review.
+[The supplied cyber-log comparison](results/kaggle-20261108/REPORT.md) benchmarks
+the original binary task. [The original three-task report](results/REPORT.md)
 compares the same approach with TF–IDF, MiniLM and supervised fine-tuning.
 Research history and evidence are indexed in [the ontology](ontology/GUIDE.md);
 [AGENTS.md](AGENTS.md) defines the recording and evaluation rules.
@@ -18,6 +21,11 @@ under `results/`; downloaded data, models, feature caches, and trained artifacts
 are excluded from Git.
 
 ## Reproduce
+
+The log-tagging study has a separate pinned protocol and replay command:
+`bash scripts/run-logtag.sh`. It needs both environments and the existing
+checkpoints described below; source data downloads are pinned and hash checked.
+The command reproduces the saved run; new protocols require a new run directory.
 
 Run from this directory. Python 3.12, `uv`, and the Hugging Face `hf` CLI are needed.
 The two checkpoints contain approximately 360 MB of weights, plus tokenizers.

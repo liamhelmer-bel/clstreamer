@@ -1,0 +1,48 @@
+{
+  "repository": "https://github.com/YintongHuo/SemParser",
+  "commit": "581e965959fcfb9e3da191f56f0dcb802737c7df",
+  "files": [
+    {
+      "source": "Linux",
+      "path": "data/logtag/Linux_gt.csv",
+      "url": "https://raw.githubusercontent.com/YintongHuo/SemParser/581e965959fcfb9e3da191f56f0dcb802737c7df/data/test/label/Linux_gt.csv",
+      "sha256": "9d4c4b0b0fff9344c581459f235b562e1751fa6eeb1c6aa6242af135efd8f2c9",
+      "bytes": 747163
+    },
+    {
+      "source": "HDFS",
+      "path": "data/logtag/HDFS_gt.csv",
+      "url": "https://raw.githubusercontent.com/YintongHuo/SemParser/581e965959fcfb9e3da191f56f0dcb802737c7df/data/test/label/HDFS_gt.csv",
+      "sha256": "f2e5014be64d14308167b5c434285b501bf443e952192aa3414771b338d8aa3f",
+      "bytes": 887008
+    },
+    {
+      "source": "Spark",
+      "path": "data/logtag/Spark_gt.csv",
+      "url": "https://raw.githubusercontent.com/YintongHuo/SemParser/581e965959fcfb9e3da191f56f0dcb802737c7df/data/test/label/Spark_gt.csv",
+      "sha256": "936c666798b1cfb5b2732285d5940710a92352f16bd4d55fd599126d72478aef",
+      "bytes": 621147
+    },
+    {
+      "source": "Hadoop",
+      "path": "data/logtag/Hadoop_gt.csv",
+      "url": "https://raw.githubusercontent.com/YintongHuo/SemParser/581e965959fcfb9e3da191f56f0dcb802737c7df/data/test/label/Hadoop_gt.csv",
+      "sha256": "e3f99adb88286fb032e84b0cc64d21433489ef4563788087600c4b7d8124731b",
+      "bytes": 812901
+    },
+    {
+      "source": "Zookeeper",
+      "path": "data/logtag/Zookeeper_gt.csv",
+      "url": "https://raw.githubusercontent.com/YintongHuo/SemParser/581e965959fcfb9e3da191f56f0dcb802737c7df/data/test/label/Zookeeper_gt.csv",
+      "sha256": "65b3c2ba7a254c5bee95bebbbca82caa8bd2a48c00ebc1cd50769f889c22d464",
+      "bytes": 425944
+    },
+    {
+      "source": "OpenStack",
+      "path": "data/logtag/OpenStack_gt.csv",
+      "url": "https://raw.githubusercontent.com/YintongHuo/SemParser/581e965959fcfb9e3da191f56f0dcb802737c7df/data/test/label/OpenStack_gt.csv",
+      "sha256": "f06d3c56c43cdddf0ad2140a6b9b957d1c2ae6b03bc9916c4a4e9679da4d00f5",
+      "bytes": 1111996
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-11-09T02:18:28.099837+00:00",
+  "cpu_tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "exit": 0,
+    "result": "........ss.........                                                      [100%]\n17 passed, 2 skipped in 4.20s"
+  },
+  "rocm_tests": {
+    "command": ".venv-rocm/bin/python -m pytest -q",
+    "exit": 0,
+    "result": "...................                                                      [100%]\n=============================== warnings summary ===============================\ntests/test_invariants.py::test_gpu_features_match_cpu[decoder-models/smollm2-135m-6]\n  /home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:96: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)\n    attn_output = torch.nn.functional.scaled_dot_product_attention(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n19 passed, 1 warning in 4.93s"
+  },
+  "evidence_check": {
+    "command": ".venv/bin/python scripts/verify-logtag.py",
+    "exit": 0,
+    "receipt": "evidence_verification.json"
+  },
+  "syntax_checks": {
+    "commands": [
+      ".venv/bin/python -m compileall -q src/clstreamer scripts/report-logtag.py scripts/verify-logtag.py",
+      "bash -n scripts/run-logtag.sh scripts/profile-logtag.sh"
+    ],
+    "exit": 0
+  },
+  "review": {
+    "receipt": "code_review.md",
+    "quality_delta_exit": 0,
+    "static_test_gate_exit": 4,
+    "independent_reviewer": false
+  },
+  "limitations": [
+    "Software checks do not establish independent semantic accuracy.",
+    "Shared host; early test work briefly overlapped profiling. No energy measurement.",
+    "Sparse human validation labels; frozen registered split retained.",
+    "Refinements reuse evaluated holdouts.",
+    "No arrival queue or bounded production cache."
+  ],
+  "negative_control_backfill": "Both suites reproduced saved winner probabilities exactly; all candidate archives then retained.",
+  "ontology": {
+    "command": ".venv/bin/python -m ontology.validate",
+    "exit": 0,
+    "result": "Ontology valid: 42 typed nodes, 55 edges"
+  },
+  "formatting_correction": "Report CSV writer now emits LF; initial staged diff flagged CRLF as trailing whitespace."
+}

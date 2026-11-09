@@ -1,0 +1,1122 @@
+[
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.16592806125986903,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.0,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.48225236001331784,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.46695202401084757,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.1301638712165028,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.513755119056377,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.547687126250233,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.5748492684977263,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.540032320620556,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.5361631708892817,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.5946663433433335,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.558673079139201,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.5687924999457147,
+    "depth": 6,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.159325577348547,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.0,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.3180168756645637,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.11666666666666665,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.02857142857142857,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.5040961770348859,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.36432147877628507,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.18634920634920635,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.12137681159420291,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.554580206524508,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.6086954980568052,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.5196989966555183,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.33764747264747264,
+    "depth": 6,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.16437608239905205,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.0,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.3663300840617983,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.4180760875869516,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.04523809523809523,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.004878048780487805,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.4874178013103087,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.5703294104550871,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.5862189231956674,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.45143655776715336,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.5196640650584462,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.537453962713635,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.5649165720391254,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.4913048495885821,
+    "depth": 12,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.159325577348547,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.0,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.1667869838665573,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.0,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.2750253325825193,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.11071428571428572,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.03333333333333333,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.35300193255611295,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.23282828282828283,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.11071428571428572,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.11071428571428572,
+    "depth": 12,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.1629140940949585,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.0,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.40833295184950097,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.3994143946699395,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.05794871794871794,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.004878048780487805,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.5768915283143958,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.606963039881642,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.5651377337259691,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.4712547710964253,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.6199148746306911,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.6072692605788614,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.5717492810829591,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.5552197720485472,
+    "depth": 18,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.159325577348547,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.0,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.15779035760140672,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.01818181818181818,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.29098039184964236,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.11071428571428572,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.05454545454545454,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.3725594614678582,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.34481596360628614,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.155184331797235,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.11071428571428572,
+    "depth": 18,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.159325577348547,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.013333333333333332,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.4365164171431493,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.3034019620226517,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.0888655462184874,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.013333333333333332,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.6064090860576891,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.5876616216778489,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.5845531177434431,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.40633603238866395,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.6552173618173095,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.6051102512849793,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.6053290138765977,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.5569058489553846,
+    "depth": 24,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.159325577348547,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.0,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.1592933400822672,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.05185185185185185,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.352559114937174,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.14650793650793653,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.11071428571428572,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.036734693877551024,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.5831081081659863,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.42468977462166324,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.23368686868686867,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.15205627705627706,
+    "depth": 24,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.1605658874260664,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.05357142857142857,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.5144650236309223,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.24046284765462844,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.1311111111111111,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.05523809523809524,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.565396988896316,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.6104309961420964,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.5448357963875206,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.42145299145299137,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.6105493983294383,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.6315721315721315,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.6180901061259797,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.5701421037275822,
+    "depth": 30,
+    "pooling": "last"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.159325577348547,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.0,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.0,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.28671741771715087,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.21843434343434343,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.06333333333333332,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.5125923591069582,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.5291236090681377,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.2786135782026193,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.23205128205128203,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.5942760573299544,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.5664359349879056,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.6335988171248695,
+    "depth": 30,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.5218636466870065,
+    "depth": 30,
+    "pooling": "mean"
+  }
+]

@@ -7,6 +7,10 @@ It is not a model configuration or an automatic claim that a method works.
 Read `results/REPORT.md` for the original three-task study and
 `results/kaggle-20261108/REPORT.md` for the supplied cyber-log study. The graph links
 both to protocols, source hashes, split IDs, measurements and verification.
+The [semantic tagging pilot](../results/logtag-20261108/REPORT.md) adds operational
+proxy tags, a separate published human-concept task and streaming cache audits.
+Keep their label provenance distinct: entity-role evidence does not independently
+validate assistant-authored operational outcomes.
 
 Each node has a stable `id`, declared `type`, `label`, ISO `recorded_utc`, an
 `evidence` class, a factual `detail` and repository-relative `sources`. Edges have

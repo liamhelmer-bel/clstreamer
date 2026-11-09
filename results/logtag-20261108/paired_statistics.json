@@ -1,0 +1,188 @@
+{
+  "operational": [
+    {
+      "split": "template_test",
+      "left": "decoder_selected",
+      "right": "tfidf_char",
+      "template_macro_f1_delta": -0.13258972371564118,
+      "conditional_cluster_ci95": [
+        -0.30065984309661253,
+        0.0160282532873015
+      ],
+      "groups": 41,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "template_test",
+      "left": "decoder_selected",
+      "right": "minilm",
+      "template_macro_f1_delta": -0.08676040894817529,
+      "conditional_cluster_ci95": [
+        -0.22962530973855777,
+        0.05693918134173391
+      ],
+      "groups": 41,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "template_test",
+      "left": "minilm",
+      "right": "tfidf_char",
+      "template_macro_f1_delta": -0.04582931476746587,
+      "conditional_cluster_ci95": [
+        -0.13337953385247997,
+        0.03953095180102804
+      ],
+      "groups": 41,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "template_test",
+      "left": "rules",
+      "right": "minilm",
+      "template_macro_f1_delta": 0.11226502876289823,
+      "conditional_cluster_ci95": [
+        -0.007937847647824979,
+        0.24507032567416032
+      ],
+      "groups": 41,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "template_test",
+      "left": "minilm_descriptions",
+      "right": "minilm",
+      "template_macro_f1_delta": -0.2694263681508991,
+      "conditional_cluster_ci95": [
+        -0.3560667404413344,
+        -0.15172686010159844
+      ],
+      "groups": 41,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "source_test",
+      "left": "decoder_selected",
+      "right": "tfidf_char",
+      "template_macro_f1_delta": 0.05053237517475824,
+      "conditional_cluster_ci95": [
+        -0.031010674964084144,
+        0.13724111196108169
+      ],
+      "groups": 56,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "source_test",
+      "left": "decoder_selected",
+      "right": "minilm",
+      "template_macro_f1_delta": -0.041754925060795076,
+      "conditional_cluster_ci95": [
+        -0.12539719684358525,
+        0.031203397864050176
+      ],
+      "groups": 56,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "source_test",
+      "left": "minilm",
+      "right": "tfidf_char",
+      "template_macro_f1_delta": 0.09228730023555332,
+      "conditional_cluster_ci95": [
+        0.031015648710132175,
+        0.15682506256402776
+      ],
+      "groups": 56,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "source_test",
+      "left": "rules",
+      "right": "minilm",
+      "template_macro_f1_delta": 0.40951466170631823,
+      "conditional_cluster_ci95": [
+        0.30906964800661185,
+        0.4808098554206741
+      ],
+      "groups": 56,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "source_test",
+      "left": "minilm_descriptions",
+      "right": "minilm",
+      "template_macro_f1_delta": 0.12528338623116764,
+      "conditional_cluster_ci95": [
+        0.03564289052693974,
+        0.20203906986450054
+      ],
+      "groups": 56,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    }
+  ],
+  "human": [
+    {
+      "split": "template_test",
+      "left": "decoder_selected",
+      "right": "tfidf_char",
+      "template_macro_f1_delta": 0.04238685496456624,
+      "conditional_cluster_ci95": [
+        -0.10450212477896774,
+        0.22223655164155554
+      ],
+      "groups": 58,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "template_test",
+      "left": "dictionary_rules",
+      "right": "decoder_selected",
+      "template_macro_f1_delta": 0.22107649026253676,
+      "conditional_cluster_ci95": [
+        0.08316583811268562,
+        0.3693904002142638
+      ],
+      "groups": 58,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "source_test",
+      "left": "decoder_selected",
+      "right": "tfidf_char",
+      "template_macro_f1_delta": 0.26278064005576884,
+      "conditional_cluster_ci95": [
+        -0.013294378301522615,
+        0.38161516825190467
+      ],
+      "groups": 93,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    },
+    {
+      "split": "source_test",
+      "left": "dictionary_rules",
+      "right": "decoder_selected",
+      "template_macro_f1_delta": 0.35552669942583176,
+      "conditional_cluster_ci95": [
+        0.2675125235408423,
+        0.6099385545787975
+      ],
+      "groups": 93,
+      "replicates": 500,
+      "limitation": "Conditional on this inventory and annotation conventions; not independent label validation or source-population uncertainty."
+    }
+  ]
+}

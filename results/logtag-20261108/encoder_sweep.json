@@ -1,0 +1,114 @@
+[
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.2072273396383122,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.23416536985164438,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.02857142857142857,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.7119862355144588,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.5659868493521029,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.3040347946064637,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.19128352490421457,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.7200662284329516,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.7318569971447351,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.6970888682230796,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.5996244163667572,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.7477758107825887,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.7507428059213371,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.7381869506846469,
+    "depth": 0,
+    "pooling": "mean"
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.6887742182978637,
+    "depth": 0,
+    "pooling": "mean"
+  }
+]

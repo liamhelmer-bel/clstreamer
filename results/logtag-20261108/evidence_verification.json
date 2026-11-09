@@ -1,0 +1,78 @@
+{
+  "protocol_fingerprints_verified": true,
+  "checkpoint_hashes_verified": true,
+  "operational": {
+    "methods": [
+      "decoder_full",
+      "decoder_selected",
+      "majority",
+      "minilm",
+      "minilm_descriptions",
+      "rules",
+      "shuffled_control",
+      "tfidf_char",
+      "tfidf_word",
+      "word_extra_trees"
+    ],
+    "candidate_npz_files": 58,
+    "neural_validation_candidates": 176
+  },
+  "human": {
+    "methods": [
+      "decoder_full",
+      "decoder_selected",
+      "dictionary_rules",
+      "majority",
+      "minilm",
+      "shuffled_control",
+      "tfidf_char",
+      "tfidf_word",
+      "word_extra_trees"
+    ],
+    "candidate_npz_files": 58,
+    "neural_validation_candidates": 176
+  },
+  "profiles_reconciled": 24,
+  "cache_vs_cpu_uncached": [
+    {
+      "method": "decoder_selected",
+      "mode": "exact",
+      "cpu_whole_record_agreement": 1.0
+    },
+    {
+      "method": "decoder_selected",
+      "mode": "numeric",
+      "cpu_whole_record_agreement": 0.806640625
+    },
+    {
+      "method": "minilm",
+      "mode": "exact",
+      "cpu_whole_record_agreement": 1.0
+    },
+    {
+      "method": "minilm",
+      "mode": "numeric",
+      "cpu_whole_record_agreement": 0.9140625
+    },
+    {
+      "method": "rules",
+      "mode": "exact",
+      "cpu_whole_record_agreement": 1.0
+    },
+    {
+      "method": "rules",
+      "mode": "numeric",
+      "cpu_whole_record_agreement": 1.0
+    },
+    {
+      "method": "tfidf_char",
+      "mode": "exact",
+      "cpu_whole_record_agreement": 1.0
+    },
+    {
+      "method": "tfidf_char",
+      "mode": "numeric",
+      "cpu_whole_record_agreement": 0.978515625
+    }
+  ]
+}

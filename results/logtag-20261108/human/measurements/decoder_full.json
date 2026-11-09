@@ -1,0 +1,225 @@
+{
+  "method": "decoder_full",
+  "C_or_depth": 100,
+  "threshold": 0.2,
+  "val_f1": 0.2074074074074074,
+  "depth": 30,
+  "pooling": "last",
+  "harvest_load_or_cache_wall_s": 20.558455616002902,
+  "head_search_wall_s": 0.8694998520004447,
+  "token_audit": {
+    "max_tokens": 2266,
+    "truncated_rows": 9,
+    "rows": 911
+  },
+  "scores": {
+    "train": {
+      "exact_match": 0.9672727272727273,
+      "macro_f1": 0.9749782331688376,
+      "micro_f1": 0.9693251533742331,
+      "template_macro_f1": 0.9522990508285613,
+      "per_tag": {
+        "identity": {
+          "precision": 0.9565217391304348,
+          "recall": 1.0,
+          "f1": 0.9777777777777777,
+          "positive_rows": 22,
+          "prevalence": 0.08
+        },
+        "network": {
+          "precision": 0.9459459459459459,
+          "recall": 1.0,
+          "f1": 0.9722222222222222,
+          "positive_rows": 35,
+          "prevalence": 0.12727272727272726
+        },
+        "storage": {
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1": 0.9836065573770492,
+          "positive_rows": 30,
+          "prevalence": 0.10909090909090909
+        },
+        "execution": {
+          "precision": 0.9142857142857143,
+          "recall": 1.0,
+          "f1": 0.9552238805970149,
+          "positive_rows": 32,
+          "prevalence": 0.11636363636363636
+        },
+        "resource": {
+          "precision": 0.925,
+          "recall": 1.0,
+          "f1": 0.961038961038961,
+          "positive_rows": 37,
+          "prevalence": 0.13454545454545455
+        },
+        "timing": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "positive_rows": 2,
+          "prevalence": 0.007272727272727273
+        }
+      },
+      "rows": 275,
+      "templates": 167
+    },
+    "val": {
+      "exact_match": 0.5426356589147286,
+      "macro_f1": 0.2092379736057897,
+      "micro_f1": 0.48951048951048953,
+      "template_macro_f1": 0.2074074074074074,
+      "per_tag": {
+        "identity": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 0,
+          "prevalence": 0.0
+        },
+        "network": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 0,
+          "prevalence": 0.0
+        },
+        "storage": {
+          "precision": 1.0,
+          "recall": 0.38095238095238093,
+          "f1": 0.5517241379310345,
+          "positive_rows": 42,
+          "prevalence": 0.32558139534883723
+        },
+        "execution": {
+          "precision": 1.0,
+          "recall": 0.5428571428571428,
+          "f1": 0.7037037037037037,
+          "positive_rows": 35,
+          "prevalence": 0.2713178294573643
+        },
+        "resource": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 0,
+          "prevalence": 0.0
+        },
+        "timing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 8,
+          "prevalence": 0.06201550387596899
+        }
+      },
+      "rows": 129,
+      "templates": 57
+    },
+    "template_test": {
+      "exact_match": 0.5373134328358209,
+      "macro_f1": 0.4491040362075229,
+      "micro_f1": 0.631578947368421,
+      "template_macro_f1": 0.4388699483683846,
+      "per_tag": {
+        "identity": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333333333333333,
+          "positive_rows": 5,
+          "prevalence": 0.03731343283582089
+        },
+        "network": {
+          "precision": 0.5,
+          "recall": 0.7142857142857143,
+          "f1": 0.5882352941176471,
+          "positive_rows": 14,
+          "prevalence": 0.1044776119402985
+        },
+        "storage": {
+          "precision": 0.8620689655172413,
+          "recall": 0.78125,
+          "f1": 0.819672131147541,
+          "positive_rows": 32,
+          "prevalence": 0.23880597014925373
+        },
+        "execution": {
+          "precision": 0.7428571428571429,
+          "recall": 0.7428571428571429,
+          "f1": 0.7428571428571429,
+          "positive_rows": 35,
+          "prevalence": 0.26119402985074625
+        },
+        "resource": {
+          "precision": 0.16,
+          "recall": 0.3076923076923077,
+          "f1": 0.21052631578947367,
+          "positive_rows": 13,
+          "prevalence": 0.09701492537313433
+        },
+        "timing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 0,
+          "prevalence": 0.0
+        }
+      },
+      "rows": 134,
+      "templates": 58
+    },
+    "source_test": {
+      "exact_match": 0.17962466487935658,
+      "macro_f1": 0.15685362158034766,
+      "micro_f1": 0.09885931558935361,
+      "template_macro_f1": 0.20660603772492236,
+      "per_tag": {
+        "identity": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "positive_rows": 1,
+          "prevalence": 0.002680965147453083
+        },
+        "network": {
+          "precision": 0.25757575757575757,
+          "recall": 0.2328767123287671,
+          "f1": 0.2446043165467626,
+          "positive_rows": 73,
+          "prevalence": 0.19571045576407506
+        },
+        "storage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 50,
+          "prevalence": 0.13404825737265416
+        },
+        "execution": {
+          "precision": 0.75,
+          "recall": 0.015228426395939087,
+          "f1": 0.029850746268656716,
+          "positive_rows": 197,
+          "prevalence": 0.5281501340482574
+        },
+        "resource": {
+          "precision": 0.21739130434782608,
+          "recall": 0.13513513513513514,
+          "f1": 0.16666666666666666,
+          "positive_rows": 37,
+          "prevalence": 0.09919571045576407
+        },
+        "timing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 44,
+          "prevalence": 0.11796246648793565
+        }
+      },
+      "rows": 373,
+      "templates": 93
+    }
+  }
+}

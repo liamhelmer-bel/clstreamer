@@ -1,0 +1,131 @@
+{
+  "registered_utc": "2026-11-09T02:04:37.217355+00:00",
+  "phase": "before any model fitting",
+  "hypothesis": "Frozen representations can transfer multiple semantic tags to unseen templates and sources at acceptable streaming cost.",
+  "data": [
+    "downloads.json",
+    "semparser_downloads.json",
+    "audit.json",
+    "human/audit.json"
+  ],
+  "fingerprints": {
+    "downloads.json": "c6e13df5af1b1abfe0f2e9fa72dd4fd72a385e1256610cf5b12870042207fbc8",
+    "semparser_downloads.json": "d8555f1bbf924fa467586338ec300fc16c143a6901ea5d1eb1e034c00f7276c5",
+    "annotations.jsonl": "fa0cef48122b4c82cbcc779a0a88d719d1f6895a373896378656525e54a92518",
+    "rows.csv": "a975fc8d2041a23370d2dc64c8be3eaa3a8f50382fab6ec42de5eadf8a5163c5",
+    "human/rows.csv": "24e967489ca8301e64b4c82cf1c94c650fa1378e4e5979c118a875fadc313c93",
+    "human/families.json": "4788f7b165ab592d59bb4b0c28f96cbf9803e428006e71494feb8ff0f52c1d18"
+  },
+  "operational_target": "10 multi-label topics/status/activity tags, coding-assistant-authored template labels. Exploratory proxy labels, not independently reviewed gold.",
+  "independent_check": "6 semantic entity families projected from SemParser published human concept annotations. Uses ground truth files only, not predictions. Separate task, not independent validation of operational taxonomy.",
+  "features": "Original Content only; no level/component/source/time/template/EventId. All feature fitting on training only. Frozen pretrained backbones.",
+  "split": "SHA256 template hash order, within each training source 60/20/20 train/val/template_test. Entire applications reserved in source_test. Exact content isolated across splits. No chronological claim.",
+  "sources": {
+    "operational_train": [
+      "Linux",
+      "OpenSSH",
+      "HDFS",
+      "Spark"
+    ],
+    "operational_source_test": [
+      "Apache",
+      "Zookeeper"
+    ],
+    "human_train": [
+      "Linux",
+      "HDFS",
+      "Spark",
+      "Hadoop"
+    ],
+    "human_source_test": [
+      "Zookeeper",
+      "OpenStack"
+    ]
+  },
+  "budget": "At most 4 distinct messages/template train,8 in other splits. One seed42. All registered grids complete; no test-driven model selection.",
+  "methods": [
+    "per-tag majority",
+    "inventory-informed semantic regex rules or human-family dictionary",
+    "word TFIDF+OVR logistic",
+    "character TFIDF+OVR logistic",
+    "word TFIDF+ExtraTrees",
+    "frozen MiniLM-L6 mean+OVR logistic",
+    "full30 decoder last+OVR logistic",
+    "validation-selected truncated decoder+OVR logistic",
+    "shuffled-training-label character control"
+  ],
+  "candidate_grid": {
+    "C": [
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "global_threshold": [
+      0.2,
+      0.35,
+      0.5,
+      0.65
+    ],
+    "decoder_depth": [
+      6,
+      12,
+      18,
+      24,
+      30
+    ],
+    "decoder_pooling": [
+      "last",
+      "mean"
+    ],
+    "tree_max_depth": [
+      6,
+      null
+    ],
+    "tree_estimators": 100
+  },
+  "selection": "Template-weighted validation macroF1, each template total weight1. Head chooses best C and global threshold, ties first. Decoder shallowest within .01 of best validation macroF1; tie higher score then pooling. Full decoder always30 last.",
+  "metrics": [
+    "fixed-tag macroF1",
+    "microF1",
+    "exact tag-set accuracy",
+    "template-weighted macroF1",
+    "per-tag prevalence precision recall F1",
+    "per-source metrics",
+    "paired template-cluster bootstrap conditional intervals"
+  ],
+  "performance": {
+    "threads": 4,
+    "precision": "FP32 neural; native conventional",
+    "max_tokens": 128,
+    "batch": 32,
+    "fresh_process": true,
+    "timing": "existing runtime():128 raw messages,5 repeated trials>=.2seconds,32 singleton latencies; includes text preparation/tokenization/pooling/head. Excludes load/train. p95 is service time, not arrival-to-output SLA.",
+    "cache": "Exploratory after first results: exact-text and conservative numeric/IP masking, cold stream replay and cached-vs-uncached output agreement. No gold template IDs at inference."
+  },
+  "models": {
+    "minilm-l6": {
+      "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b"
+    },
+    "smollm2-135m": {
+      "config.json": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+      "model.safetensors": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+      "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+      "tokenizer_config.json": "4bb9af56a342753d39374f4016a16574cab299fe088e896f425ce3c433f61424"
+    }
+  },
+  "environment": "Separate .venv CPU and .venv-rocm GPU. Device ACL restored for this user using sudo setfacl after ROCm check initially failed. Small frozen models; other services untouched.",
+  "stopping_rule": "Finish fixed grids on both suites, report failures. Refinements reuse holdouts and must be marked exploratory; no confirmed improvement without new independent holdout.",
+  "limitations": [
+    "Single small sample per source; pretraining exposure unknown.",
+    "Operational tags LLM-authored; label conventions and parameter-sensitive semantics require human review.",
+    "Published human concepts are a narrower task, mapping informed by dataset vocabulary.",
+    "Template labels audit inventory before splitting, so regex baseline not blind.",
+    "Random template split, no chronological testing; unseen templates may be near-duplicates."
+  ]
+}

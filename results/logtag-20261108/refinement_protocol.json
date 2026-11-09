@@ -1,0 +1,54 @@
+{
+  "registered_utc": "2026-11-09T02:07:24.480099+00:00",
+  "phase": "after first predictions, before refinement fitting",
+  "descriptions": {
+    "authentication": [
+      "A user logs in or signs out of an authenticated session.",
+      "Password verification, access permissions, or authentication of a user account."
+    ],
+    "network": [
+      "A network connection, socket, client session, or communication channel.",
+      "Sending or receiving messages between hosts over a network."
+    ],
+    "storage": [
+      "Reading, writing, deleting, or replicating files and data blocks.",
+      "A filesystem directory, disk, snapshot, or stored data."
+    ],
+    "process": [
+      "A process, worker thread, service, or daemon runs or changes state.",
+      "Executing a computational task, coordinating workers, or electing a leader."
+    ],
+    "configuration": [
+      "Setting configuration options, environment values, or software parameters.",
+      "A feature is enabled or disabled, or a deprecated setting needs changing."
+    ],
+    "resource": [
+      "Memory capacity, allocation, cache sizes, or available resources.",
+      "Hardware initialization and information about processors and devices."
+    ],
+    "failure": [
+      "An operation failed, encountered an exception, or could not complete.",
+      "An error, rejection, timeout, invalid request, or unavailable connection."
+    ],
+    "success": [
+      "An operation successfully completed, succeeded, or returned OK.",
+      "A request was accepted, work finished, or data was successfully received."
+    ],
+    "start": [
+      "A service, worker, or subsystem is starting or being initialized.",
+      "Opening a session, establishing a connection, or beginning an operation."
+    ],
+    "stop": [
+      "A service, worker, or process is stopping or shutting down.",
+      "Closing a connection, ending a session, terminating, or disconnecting."
+    ]
+  },
+  "methods": [
+    "MiniLM description prototypes",
+    "exact-text and numeric-mask streaming caches"
+  ],
+  "selection": "Prototype max over two descriptions per tag; mapped cosine score. Global threshold .5 through .85 step .025 on template-weighted validation macroF1 only.",
+  "cache_workload": "512 messages sampled without replacement from 12000 original rows, seed104, sorted sampled row indices for stable replay. Mixed sources; original rows can have identical text. Performance replay overlaps training and is not an accuracy test. Three cold passes, reset cache each pass, batch32; include key preparation, lookup, miss inference, reassembly.",
+  "cache_key": "Exact raw content, or IPv4 then hex literals then digit sequences replaced by placeholders. No gold template IDs. Audit tag collisions over all12000 raw rows and compare replay cached predictions to uncached.",
+  "confirmation": "Exploratory reused holdouts, no claim of independently confirmed improvement."
+}

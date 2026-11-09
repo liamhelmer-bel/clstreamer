@@ -37,8 +37,8 @@ def save_record(name, probabilities, parts, metadata):
     print(json.dumps([{k: r[k] for k in ['method', 'split', 'accuracy', 'macro_f1']} for r in rows]), flush=True)
 
 
-def save_artifact(name, artifact):
-    directory = RUN / 'artifacts'
+def save_artifact(name, artifact, output=RUN):
+    directory = output / 'artifacts'
     directory.mkdir(exist_ok=True)
     (directory / f'{name}.pkl').write_bytes(pickle.dumps(artifact))
 

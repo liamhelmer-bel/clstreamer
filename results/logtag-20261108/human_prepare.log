@@ -1,0 +1,187 @@
+{
+  "raw_rows": 12000,
+  "selected_rows": 911,
+  "families": {
+    "identity": [
+      "user",
+      "uid",
+      "euid",
+      "ruser",
+      "logname",
+      "authentication",
+      "permission",
+      "kerberos",
+      "user.name"
+    ],
+    "network": [
+      "rhost",
+      "host",
+      "address",
+      "port",
+      "src",
+      "dest",
+      "client",
+      "session",
+      "sessionid",
+      "channel",
+      "server",
+      "network",
+      "route",
+      "proxy",
+      "transport",
+      "source"
+    ],
+    "storage": [
+      "block",
+      "block*",
+      "blockmap",
+      "file",
+      "files",
+      "disk",
+      "image",
+      "partition",
+      "split",
+      "variable",
+      "snapshot",
+      "invalidset",
+      "namesystem.addstoredblock",
+      "namesystem.delete",
+      "namesystem.allocateblock",
+      "datanode",
+      "used_disk",
+      "phys_disk"
+    ],
+    "execution": [
+      "task",
+      "taskattempt",
+      "stage",
+      "tid",
+      "thread",
+      "packetresponder",
+      "sendworker",
+      "executor",
+      "container",
+      "containerid",
+      "instance",
+      "instances",
+      "vm",
+      "hypervisor",
+      "process"
+    ],
+    "resource": [
+      "size",
+      "bytes",
+      "free",
+      "capacity",
+      "memory",
+      "vcores",
+      "vcpus",
+      "vcpu",
+      "pages",
+      "cpu",
+      "totalpages",
+      "resources",
+      "resource",
+      "headroom",
+      "used_ram",
+      "phys_ram"
+    ],
+    "timing": [
+      "time",
+      "timeout",
+      "seconds",
+      "boot",
+      "init",
+      "finish",
+      "total",
+      "sleeptime",
+      "maxretries",
+      "minsessiontimeout",
+      "maxsessiontimeout",
+      "ticktime"
+    ]
+  },
+  "raw_positive_counts": {
+    "identity": 890,
+    "network": 2072,
+    "storage": 2956,
+    "execution": 2570,
+    "resource": 1345,
+    "timing": 1669
+  },
+  "splits": {
+    "source_test": {
+      "rows": 373,
+      "templates": 93,
+      "sources": [
+        "OpenStack",
+        "Zookeeper"
+      ],
+      "positive_counts": {
+        "identity": 1,
+        "network": 73,
+        "storage": 50,
+        "execution": 197,
+        "resource": 37,
+        "timing": 44
+      }
+    },
+    "template_test": {
+      "rows": 134,
+      "templates": 58,
+      "sources": [
+        "HDFS",
+        "Hadoop",
+        "Linux",
+        "Spark"
+      ],
+      "positive_counts": {
+        "identity": 5,
+        "network": 14,
+        "storage": 32,
+        "execution": 35,
+        "resource": 13,
+        "timing": 0
+      }
+    },
+    "train": {
+      "rows": 275,
+      "templates": 167,
+      "sources": [
+        "HDFS",
+        "Hadoop",
+        "Linux",
+        "Spark"
+      ],
+      "positive_counts": {
+        "identity": 22,
+        "network": 35,
+        "storage": 30,
+        "execution": 32,
+        "resource": 37,
+        "timing": 2
+      }
+    },
+    "val": {
+      "rows": 129,
+      "templates": 57,
+      "sources": [
+        "HDFS",
+        "Hadoop",
+        "Linux",
+        "Spark"
+      ],
+      "positive_counts": {
+        "identity": 0,
+        "network": 0,
+        "storage": 42,
+        "execution": 35,
+        "resource": 0,
+        "timing": 8
+      }
+    }
+  },
+  "rows_sha256": "24e967489ca8301e64b4c82cf1c94c650fa1378e4e5979c118a875fadc313c93",
+  "provenance": "SemParser data/test/label/*_gt.csv human concept column only; never prediction files. Author-defined fixed entity-family projection; does not validate operational outcome tags.",
+  "alignment": "All 12000 human token sequences match original Content after removing nonalphanumerics and case."
+}

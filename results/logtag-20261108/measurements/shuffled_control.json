@@ -1,0 +1,328 @@
+{
+  "method": "shuffled_control",
+  "C_or_depth": 0.1,
+  "threshold": 0.2,
+  "val_f1": 0.159325577348547,
+  "scores": {
+    "train": {
+      "exact_match": 0.0,
+      "macro_f1": 0.20018487376981886,
+      "micro_f1": 0.36578171091445427,
+      "template_macro_f1": 0.17526509089919656,
+      "per_tag": {
+        "authentication": {
+          "precision": 0.2676767676767677,
+          "recall": 1.0,
+          "f1": 0.42231075697211157,
+          "positive_rows": 53,
+          "prevalence": 0.2676767676767677
+        },
+        "network": {
+          "precision": 0.23232323232323232,
+          "recall": 1.0,
+          "f1": 0.3770491803278688,
+          "positive_rows": 46,
+          "prevalence": 0.23232323232323232
+        },
+        "storage": {
+          "precision": 0.23737373737373738,
+          "recall": 1.0,
+          "f1": 0.3836734693877551,
+          "positive_rows": 47,
+          "prevalence": 0.23737373737373738
+        },
+        "process": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 26,
+          "prevalence": 0.13131313131313133
+        },
+        "configuration": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 13,
+          "prevalence": 0.06565656565656566
+        },
+        "resource": {
+          "precision": 0.24242424242424243,
+          "recall": 1.0,
+          "f1": 0.3902439024390244,
+          "positive_rows": 48,
+          "prevalence": 0.24242424242424243
+        },
+        "failure": {
+          "precision": 0.2727272727272727,
+          "recall": 1.0,
+          "f1": 0.42857142857142855,
+          "positive_rows": 54,
+          "prevalence": 0.2727272727272727
+        },
+        "success": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 31,
+          "prevalence": 0.15656565656565657
+        },
+        "start": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 27,
+          "prevalence": 0.13636363636363635
+        },
+        "stop": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 21,
+          "prevalence": 0.10606060606060606
+        }
+      },
+      "rows": 198,
+      "templates": 115
+    },
+    "val": {
+      "exact_match": 0.0,
+      "macro_f1": 0.14294380590441313,
+      "micro_f1": 0.2571428571428571,
+      "template_macro_f1": 0.159325577348547,
+      "per_tag": {
+        "authentication": {
+          "precision": 0.1346153846153846,
+          "recall": 1.0,
+          "f1": 0.23728813559322035,
+          "positive_rows": 14,
+          "prevalence": 0.1346153846153846
+        },
+        "network": {
+          "precision": 0.057692307692307696,
+          "recall": 1.0,
+          "f1": 0.10909090909090909,
+          "positive_rows": 6,
+          "prevalence": 0.057692307692307696
+        },
+        "storage": {
+          "precision": 0.3173076923076923,
+          "recall": 1.0,
+          "f1": 0.48175182481751827,
+          "positive_rows": 33,
+          "prevalence": 0.3173076923076923
+        },
+        "process": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 46,
+          "prevalence": 0.4423076923076923
+        },
+        "configuration": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 1,
+          "prevalence": 0.009615384615384616
+        },
+        "resource": {
+          "precision": 0.21153846153846154,
+          "recall": 1.0,
+          "f1": 0.3492063492063492,
+          "positive_rows": 22,
+          "prevalence": 0.21153846153846154
+        },
+        "failure": {
+          "precision": 0.14423076923076922,
+          "recall": 1.0,
+          "f1": 0.25210084033613445,
+          "positive_rows": 15,
+          "prevalence": 0.14423076923076922
+        },
+        "success": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 13,
+          "prevalence": 0.125
+        },
+        "start": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 20,
+          "prevalence": 0.19230769230769232
+        },
+        "stop": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 10,
+          "prevalence": 0.09615384615384616
+        }
+      },
+      "rows": 104,
+      "templates": 39
+    },
+    "template_test": {
+      "exact_match": 0.0,
+      "macro_f1": 0.18800091577834394,
+      "micro_f1": 0.3465346534653465,
+      "template_macro_f1": 0.17426963152410724,
+      "per_tag": {
+        "authentication": {
+          "precision": 0.2247191011235955,
+          "recall": 1.0,
+          "f1": 0.3669724770642202,
+          "positive_rows": 20,
+          "prevalence": 0.2247191011235955
+        },
+        "network": {
+          "precision": 0.19101123595505617,
+          "recall": 1.0,
+          "f1": 0.32075471698113206,
+          "positive_rows": 17,
+          "prevalence": 0.19101123595505617
+        },
+        "storage": {
+          "precision": 0.3707865168539326,
+          "recall": 1.0,
+          "f1": 0.5409836065573771,
+          "positive_rows": 33,
+          "prevalence": 0.3707865168539326
+        },
+        "process": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 17,
+          "prevalence": 0.19101123595505617
+        },
+        "configuration": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 5,
+          "prevalence": 0.056179775280898875
+        },
+        "resource": {
+          "precision": 0.14606741573033707,
+          "recall": 1.0,
+          "f1": 0.2549019607843137,
+          "positive_rows": 13,
+          "prevalence": 0.14606741573033707
+        },
+        "failure": {
+          "precision": 0.24719101123595505,
+          "recall": 1.0,
+          "f1": 0.3963963963963964,
+          "positive_rows": 22,
+          "prevalence": 0.24719101123595505
+        },
+        "success": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 24,
+          "prevalence": 0.2696629213483146
+        },
+        "start": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 7,
+          "prevalence": 0.07865168539325842
+        },
+        "stop": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 3,
+          "prevalence": 0.033707865168539325
+        }
+      },
+      "rows": 89,
+      "templates": 41
+    },
+    "source_test": {
+      "exact_match": 0.0,
+      "macro_f1": 0.13846197903460342,
+      "micro_f1": 0.2796248934356351,
+      "template_macro_f1": 0.11695502647004821,
+      "per_tag": {
+        "authentication": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 0,
+          "prevalence": 0.0
+        },
+        "network": {
+          "precision": 0.5764705882352941,
+          "recall": 1.0,
+          "f1": 0.7313432835820896,
+          "positive_rows": 98,
+          "prevalence": 0.5764705882352941
+        },
+        "storage": {
+          "precision": 0.08235294117647059,
+          "recall": 1.0,
+          "f1": 0.15217391304347827,
+          "positive_rows": 14,
+          "prevalence": 0.08235294117647059
+        },
+        "process": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 48,
+          "prevalence": 0.2823529411764706
+        },
+        "configuration": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 13,
+          "prevalence": 0.07647058823529412
+        },
+        "resource": {
+          "precision": 0.047058823529411764,
+          "recall": 1.0,
+          "f1": 0.0898876404494382,
+          "positive_rows": 8,
+          "prevalence": 0.047058823529411764
+        },
+        "failure": {
+          "precision": 0.25882352941176473,
+          "recall": 1.0,
+          "f1": 0.411214953271028,
+          "positive_rows": 44,
+          "prevalence": 0.25882352941176473
+        },
+        "success": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 17,
+          "prevalence": 0.1
+        },
+        "start": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 39,
+          "prevalence": 0.22941176470588234
+        },
+        "stop": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "positive_rows": 42,
+          "prevalence": 0.24705882352941178
+        }
+      },
+      "rows": 170,
+      "templates": 56
+    }
+  }
+}

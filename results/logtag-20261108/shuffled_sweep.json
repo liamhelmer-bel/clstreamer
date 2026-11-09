@@ -1,0 +1,82 @@
+[
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.2,
+    "val_f1": 0.159325577348547
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.35,
+    "val_f1": 0.0
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.5,
+    "val_f1": 0.0
+  },
+  {
+    "C_or_depth": 0.1,
+    "threshold": 0.65,
+    "val_f1": 0.0
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.2,
+    "val_f1": 0.1407456272822228
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.35,
+    "val_f1": 0.0
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.5,
+    "val_f1": 0.0
+  },
+  {
+    "C_or_depth": 1,
+    "threshold": 0.65,
+    "val_f1": 0.0
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.2,
+    "val_f1": 0.12666331329412675
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.35,
+    "val_f1": 0.09569114017575181
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.5,
+    "val_f1": 0.043420469649977846
+  },
+  {
+    "C_or_depth": 10,
+    "threshold": 0.65,
+    "val_f1": 0.0
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.2,
+    "val_f1": 0.10777279597825742
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.35,
+    "val_f1": 0.0983847487196757
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.5,
+    "val_f1": 0.09280564685079476
+  },
+  {
+    "C_or_depth": 100,
+    "threshold": 0.65,
+    "val_f1": 0.06243181093139889
+  }
+]

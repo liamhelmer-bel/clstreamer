@@ -1,0 +1,4 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/openclaw/repos/clstreamer/.venv-rocm/lib/python3.12/site-packages/transformers/models/bert/modeling_bert.py:413: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+minilm_descriptions {"train": {"macro_f1": 0.48369164814919524, "template_macro_f1": 0.4531062082956593, "exact_match": 0.13636363636363635}, "val": {"macro_f1": 0.41380830602195706, "template_macro_f1": 0.4685370796134169, "exact_match": 0.0673076923076923}, "template_test": {"macro_f1": 0.4296319211675364, "template_macro_f1": 0.4581578216891695, "exact_match": 0.0898876404494382}, "source_test": {"macro_f1": 0.3829106094651772, "template_macro_f1": 0.3958154495978573, "exact_match": 0.0058823529411764705}}

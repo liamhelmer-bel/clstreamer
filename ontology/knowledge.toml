@@ -526,3 +526,139 @@ object = "kaggle-uncertainty-20261108"
 subject = "kaggle-performance-20261108"
 predicate = "uses"
 object = "host-20261107"
+
+[[nodes]]
+id = "logtag-data-20261108"
+type = "Dataset"
+label = "Real multi-source log samples and distinct annotation provenance"
+recorded_utc = "2026-11-09T02:17:24.894423+00:00"
+evidence = "data_audit"
+detail = "Two overlapping 12000-row collections, union16000 source-row IDs. Operational6sources251templates6297uniqueContent; assistant-authored10tags, no independent review. Human SemParser6sources concept annotations projected into6author-defined families, all12000 token sequences aligned with raw Content. Immutable upstream commits and byte hashes retained; downloaded originals ignored."
+sources = ["results/logtag-20261108/downloads.json", "results/logtag-20261108/semparser_downloads.json", "results/logtag-20261108/annotations.jsonl", "results/logtag-20261108/audit.json", "results/logtag-20261108/human/audit.json", "results/logtag-20261108/rows.csv", "results/logtag-20261108/human/rows.csv"]
+
+[[nodes]]
+id = "logtag-study-20261108"
+type = "Experiment"
+label = "Registered multi-label template and application transfer study"
+recorded_utc = "2026-11-09T02:17:24.894423+00:00"
+evidence = "registered_protocol"
+detail = "Protocol frozen before fitting. Content-only features; all preprocessing fitted on training; template hash split60/20/20 within training applications, separate held-out applications; text and group isolation;4distinct train and8test messages per template. Majority, inventory-informed rules,word/charTFIDF logistic,ExtraTrees,frozen MiniLM,full30decoder and validation-selected depth/pooling; all candidates and shuffled controls retained. Performance separately measured in fresh processes."
+sources = ["results/logtag-20261108/protocol.json", "results/logtag-20261108/encoder_sweep.json", "results/logtag-20261108/decoder_sweep.json", "results/logtag-20261108/human/decoder_sweep.json", "results/logtag-20261108/shuffled_sweep.json"]
+
+[[nodes]]
+id = "logtag-operational-result-20261108"
+type = "Result"
+label = "Operational proxy labels show no decoder advantage"
+recorded_utc = "2026-11-09T02:17:24.894423+00:00"
+evidence = "measured_comparison"
+detail = "Template-weighted macroF1 unseen-template/held-out-source: rules .840/.680;charTFIDF .773/.178;MiniLM .728/.271;full30decoder .659/.195;selected24last .641/.229. Fixed10tag scores, source_test authentication absent implies ceiling.9. Provisional assistant-authored labels and inventory-informed rules limit interpretation; no human semantic accuracy claim."
+sources = ["results/logtag-20261108/comparison.csv", "results/logtag-20261108/measurements/rules.json", "results/logtag-20261108/measurements/minilm.json", "results/logtag-20261108/measurements/decoder_selected.json", "results/logtag-20261108/REPORT.md"]
+
+[[nodes]]
+id = "logtag-human-result-20261108"
+type = "Result"
+label = "Published human entity concepts favor dictionary rules"
+recorded_utc = "2026-11-09T02:17:24.894423+00:00"
+evidence = "measured_comparison"
+detail = "Template-weighted macroF1 unseen-template/held-out-source: dictionary .724/.734;char .461/.115;MiniLM .506/.219;full30last .439/.207;selected30mean .503/.378. Selection retains full decoder depth. Entity-role annotations are independent of coding-assistant operational labels, but their family projection and dictionary are inventory-informed and this is a different target."
+sources = ["results/logtag-20261108/human/audit.json", "results/logtag-20261108/human/measurements/dictionary_rules.json", "results/logtag-20261108/human/measurements/minilm.json", "results/logtag-20261108/human/measurements/decoder_selected.json", "results/logtag-20261108/comparison.csv"]
+
+[[nodes]]
+id = "logtag-support-limit-20261108"
+type = "Constraint"
+label = "Sparse class support and provisional taxonomy constrain claims"
+recorded_utc = "2026-11-09T02:17:24.894423+00:00"
+evidence = "data_audit"
+detail = "Operational labels are not independent human gold. Human validation has zero identity/network/resource positives; timing has2train positives and zero unseen-template positives (44held-out-source positives). Original split retained and weakness reported rather than silently changed after fitting. One small split per source, near-template overlap and possible pretraining exposure. Bootstrap intervals condition on template inventory; do not validate taxonomy or unseen-source populations."
+sources = ["results/logtag-20261108/human/audit.json", "results/logtag-20261108/audit.json", "results/logtag-20261108/paired_statistics.json", "results/logtag-20261108/REPORT.md"]
+
+[[nodes]]
+id = "logtag-performance-20261108"
+type = "Result"
+label = "Fresh end-to-end CPU and ROCm tagging cost"
+recorded_utc = "2026-11-09T02:17:24.894423+00:00"
+evidence = "measured_comparison"
+detail = "Four CPU threads,batch32,FP32,raw128message workload,five trials,32singleton latencies. CPU records/s rules20608,char10440,MiniLM156.35,full30decoder13.35,selected24decoder18.05; CPUms/record .0485,.0967,18.163,201.381,153.363 respectively. Includes preprocessing/tokenization/pooling/head; excludes load/training. ROCm MiniLM556.09,selecteddecoder72.46records/s. Shared host, no energy measurement; raw repeat timings and RSS/model bytes separate."
+sources = ["results/logtag-20261108/performance.csv", "results/logtag-20261108/profiles/minilm_cpu.json", "results/logtag-20261108/profiles/decoder_selected_cpu.json", "results/logtag-20261108/profiles/minilm_cuda.json", "results/logtag-20261108/profiles/decoder_selected_cuda.json"]
+
+[[nodes]]
+id = "logtag-description-refinement-20261108"
+type = "Finding"
+label = "Description prototypes trade exact-set accuracy for source macroF1"
+recorded_utc = "2026-11-09T02:17:24.894423+00:00"
+evidence = "exploratory_refinement"
+detail = "Two descriptions/tag with frozen MiniLM cosine and validation-selected threshold. Source macroF1 .271 to .396 but source exact sets17.6percent to.6percent; template macroF1 .728 to.458. Exploratory reused holdouts; no confirmed overall improvement."
+sources = ["results/logtag-20261108/refinement_protocol.json", "results/logtag-20261108/measurements/minilm_descriptions.json", "results/logtag-20261108/REPORT.md"]
+
+[[nodes]]
+id = "logtag-cache-refinement-20261108"
+type = "Result"
+label = "Exact caching preserves outputs; numeric masking changes neural tag sets"
+recorded_utc = "2026-11-09T02:17:24.894423+00:00"
+evidence = "exploratory_refinement"
+detail = "512message source-ordered replay,3trials with fresh cache,batch32; performance-only workload overlaps training. Exact cache359misses(29.9percent hits),numeric130misses(74.6percent hits). Exact preserves all tag decisions on rules,char,MiniLM,decoder. Numeric changes complete tagsets on8.59percent MiniLM and19.34percent decoder records despite zero annotation conflicts in fullinventory. CPU MiniLM uncached215.77,exact283.55,numeric716.74records/s; decoder24.91,32.14,87.51. No inference template IDs, unbounded finite-replay cache, no correctness guarantee for masking."
+sources = ["results/logtag-20261108/cache_audit.json", "results/logtag-20261108/stream_profiles/minilm_cpu_none.json", "results/logtag-20261108/stream_profiles/minilm_cpu_exact.json", "results/logtag-20261108/stream_profiles/minilm_cpu_numeric.json", "results/logtag-20261108/stream_profiles/decoder_selected_cpu_numeric.json", "results/logtag-20261108/evidence_verification.json"]
+
+[[nodes]]
+id = "logtag-verification-20261108"
+type = "Verification"
+label = "Saved prediction reconciliation and CPU/ROCm invariants"
+recorded_utc = "2026-11-09T02:17:24.894423+00:00"
+evidence = "automated_checks"
+detail = "Independent NumPy metrics reconcile19selected methods,58candidate probability archives per suite,176neural validation candidates per suite, classical selection,24fresh-process profiles, source and checkpoint hashes and split isolation. Exact cached outputs checked against CPU uncached references. CPU17passed2skipped;ROCm19passed1experimentalAMDattention warning. Static review scoped to source, runtime Python call protocols cause dead-code false positives; no independent model-quality validation."
+sources = ["results/logtag-20261108/verification.json", "results/logtag-20261108/evidence_verification.json", "results/logtag-20261108/tests_cpu.log", "results/logtag-20261108/tests_rocm.log", "results/logtag-20261108/code_review.md"]
+
+[[edges]]
+subject = "logtag-study-20261108"
+predicate = "uses"
+object = "logtag-data-20261108"
+
+[[edges]]
+subject = "logtag-study-20261108"
+predicate = "evaluates"
+object = "design"
+
+[[edges]]
+subject = "logtag-study-20261108"
+predicate = "verified_by"
+object = "logtag-verification-20261108"
+
+[[edges]]
+subject = "logtag-operational-result-20261108"
+predicate = "derived_from"
+object = "logtag-study-20261108"
+
+[[edges]]
+subject = "logtag-human-result-20261108"
+predicate = "derived_from"
+object = "logtag-study-20261108"
+
+[[edges]]
+subject = "logtag-support-limit-20261108"
+predicate = "derived_from"
+object = "logtag-study-20261108"
+
+[[edges]]
+subject = "logtag-performance-20261108"
+predicate = "derived_from"
+object = "logtag-study-20261108"
+
+[[edges]]
+subject = "logtag-description-refinement-20261108"
+predicate = "derived_from"
+object = "logtag-study-20261108"
+
+[[edges]]
+subject = "logtag-cache-refinement-20261108"
+predicate = "derived_from"
+object = "logtag-study-20261108"
+
+[[edges]]
+subject = "logtag-operational-result-20261108"
+predicate = "constrained_by"
+object = "logtag-support-limit-20261108"
+
+[[edges]]
+subject = "logtag-human-result-20261108"
+predicate = "constrained_by"
+object = "logtag-support-limit-20261108"

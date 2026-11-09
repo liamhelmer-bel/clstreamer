@@ -1,0 +1,81 @@
+{
+  "cache_mode": "none",
+  "stream_rows": 512,
+  "repeats": 3,
+  "batch_size": 32,
+  "trial_wall_s": [
+    20.370557406000444,
+    20.727273159995093,
+    20.553987265004253
+  ],
+  "trial_cpu_s": [
+    57.116077923,
+    57.50477672900001,
+    57.723934076000006
+  ],
+  "inferred_rows_per_trial": [
+    512,
+    512,
+    512
+  ],
+  "hit_fraction": 0.0,
+  "records_per_second": 24.910008622596763,
+  "cpu_ms_per_record": 112.31401704882813,
+  "batch_p95_ms": 2123.194882097959,
+  "method": "decoder_selected",
+  "device": "cpu",
+  "arithmetic": "fp32",
+  "load_wall_s": 0.217221935003181,
+  "environment": {
+    "platform": "Linux-6.17.0-1033-oem-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "logical_cpus": 32,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "threads": 4,
+    "device": "cpu",
+    "torch": "2.6.0+cpu",
+    "transformers": "4.57.6",
+    "sklearn": "1.9.1",
+    "host_load_average": [
+      10.7783203125,
+      10.15625,
+      7.8603515625
+    ],
+    "memory_available_gib": 79.00532531738281
+  },
+  "warm_rss_mib": 945.57421875,
+  "model_mib": 432.2110996246338
+}

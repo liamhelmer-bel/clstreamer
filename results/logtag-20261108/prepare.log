@@ -1,0 +1,128 @@
+{
+  "raw_rows": 12000,
+  "unique_messages": 6297,
+  "templates": {
+    "Apache": 6,
+    "HDFS": 14,
+    "Linux": 118,
+    "OpenSSH": 27,
+    "Spark": 36,
+    "Zookeeper": 50
+  },
+  "tag_order": [
+    "authentication",
+    "network",
+    "storage",
+    "process",
+    "configuration",
+    "resource",
+    "failure",
+    "success",
+    "start",
+    "stop"
+  ],
+  "full_row_prevalence": {
+    "authentication": 0.1965,
+    "network": 0.26125,
+    "storage": 0.19691666666666666,
+    "process": 0.38725,
+    "configuration": 0.00625,
+    "resource": 0.0255,
+    "failure": 0.312,
+    "success": 0.13175,
+    "start": 0.148,
+    "stop": 0.14158333333333334
+  },
+  "splits": {
+    "source_test": {
+      "rows": 170,
+      "templates": 56,
+      "sources": [
+        "Apache",
+        "Zookeeper"
+      ],
+      "tag_counts": {
+        "authentication": 0,
+        "network": 98,
+        "storage": 14,
+        "process": 48,
+        "configuration": 13,
+        "resource": 8,
+        "failure": 44,
+        "success": 17,
+        "start": 39,
+        "stop": 42
+      }
+    },
+    "template_test": {
+      "rows": 89,
+      "templates": 41,
+      "sources": [
+        "HDFS",
+        "Linux",
+        "OpenSSH",
+        "Spark"
+      ],
+      "tag_counts": {
+        "authentication": 20,
+        "network": 17,
+        "storage": 33,
+        "process": 17,
+        "configuration": 5,
+        "resource": 13,
+        "failure": 22,
+        "success": 24,
+        "start": 7,
+        "stop": 3
+      }
+    },
+    "train": {
+      "rows": 198,
+      "templates": 115,
+      "sources": [
+        "HDFS",
+        "Linux",
+        "OpenSSH",
+        "Spark"
+      ],
+      "tag_counts": {
+        "authentication": 53,
+        "network": 46,
+        "storage": 47,
+        "process": 26,
+        "configuration": 13,
+        "resource": 48,
+        "failure": 54,
+        "success": 31,
+        "start": 27,
+        "stop": 21
+      }
+    },
+    "val": {
+      "rows": 104,
+      "templates": 39,
+      "sources": [
+        "HDFS",
+        "Linux",
+        "OpenSSH",
+        "Spark"
+      ],
+      "tag_counts": {
+        "authentication": 14,
+        "network": 6,
+        "storage": 33,
+        "process": 46,
+        "configuration": 1,
+        "resource": 22,
+        "failure": 15,
+        "success": 13,
+        "start": 20,
+        "stop": 10
+      }
+    }
+  },
+  "annotations_sha256": "fa0cef48122b4c82cbcc779a0a88d719d1f6895a373896378656525e54a92518",
+  "rows_sha256": "a975fc8d2041a23370d2dc64c8be3eaa3a8f50382fab6ec42de5eadf8a5163c5",
+  "label_source": "Coding assistant (LLM) authors template labels before fitting; no independent human reviewer. Template labels propagated to rows; parameter-sensitive semantics may be missed.",
+  "feature_policy": "Content only. No source, component, level, timestamps, event IDs, or templates in model input."
+}
