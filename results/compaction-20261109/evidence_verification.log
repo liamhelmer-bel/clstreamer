@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-09T20:46:48.548779+00:00",
+  "data": {
+    "fresh_disjoint_entities": 2000,
+    "eligible_fresh_entities": 56916,
+    "fresh_source_rows": 33498,
+    "overlap_previous_source_rows": 0,
+    "causal_windows_checked": 11106,
+    "train_only_codebook_reproduced": true,
+    "timestamp_correction": "Registered snapshots timestamp mixes pandas milliseconds for reused historical rows with seconds for new rows. Derived canonical_windows.jsonl uses explicit timestamp_seconds from source events. Classifiers/rendering use events, not this manifest timestamp; no model feature changed."
+  },
+  "methods_reconciled": 32,
+  "linear_candidate_probability_arrays_checked": 87,
+  "profiles_reconciled": 24,
+  "registration_hashes_unchanged": true,
+  "scope": "Evidence/invariant reconciliation, not independent model-quality evidence. Tree/Markov metrics checked; their internal grids not independently refitted."
+}

@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-09T19:50:45.703440+00:00",
+  "phase": "before all compaction fitting/features/model scoring",
+  "sha256": {
+    "results/compaction-20261109/protocol.json": "ce0836d38fc6c4d02caaa54754169d4a0b56143ff66b9a48bc447148541e3d16",
+    "results/compaction-20261109/entities.csv": "07f1d9d4d56e391210630184ae56ac4b184961df53e28861915257cbab5c8602",
+    "results/compaction-20261109/snapshots.jsonl": "8132906cc05b24e162d522ab446058cf346c6edc8356a237fd6266dfdeaa13e7",
+    "results/compaction-20261109/data_audit.json": "1ae67aad4ba6c6eb12791cfcaabfe722810765e9753f077f41a5207748e69050",
+    "results/temporal-20261109/entities.csv": "05969e637b93edd80553e7b7271949ee234e8381ad635c82b594f1da36a33379",
+    "results/temporal-20261109/protocol.json": "b2429d610aa704b7a4508f05e9130279eac277ac9a1b31e5fdcdde639942f4d7",
+    "data/temporal/HDFS_v1.zip": "04f919f2185821f23f045dca611a7586429bdabc601bd7b43f30005f8e289b01",
+    "data/temporal/bounds.csv": "931d46ed7f5537ef8803c28945462c47e789f96c1cde3da123eab4295eaf1745",
+    "data/compaction-20261109/base_snapshots.jsonl": "dae6565deb8918c89f9c412e74edb62e15d28ada4c8c47c8ed6a1280d3663aa5"
+  }
+}

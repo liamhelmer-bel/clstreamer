@@ -1,0 +1,6 @@
+{
+  "registered_utc": "2026-11-09T19:52:10.247989+00:00",
+  "phase": "before phrase mining, fitting or feature harvesting",
+  "clarification": "If a self-contained compact candidate exceeds the relevant tokenizer384-token budget, use original normalized plain history instead. This prevents left truncation removing code definitions. Tokenizer preflight is included in warm service cost. Character fallback remains. Token audits report both fallbacks and effective full input lengths. Generic serialization now retains fractional seconds; HDFS whole-second inputs unchanged.",
+  "reason": "Codec design inspection exposed dangling references when left truncation removes definitions; no model results inspected."
+}

@@ -1,0 +1,86 @@
+{
+  "rows": [
+    {
+      "field": "line",
+      "train_rows": 2979,
+      "train_unique_inputs": 80,
+      "fresh_complete_rows": 2000,
+      "fresh_complete_unique_inputs": 82,
+      "fresh_complete_inputs_seen_in_train": 1988,
+      "all_splits_inputs_with_conflicting_labels": 34
+    },
+    {
+      "field": "bag",
+      "train_rows": 2979,
+      "train_unique_inputs": 2878,
+      "fresh_complete_rows": 2000,
+      "fresh_complete_unique_inputs": 1856,
+      "fresh_complete_inputs_seen_in_train": 0,
+      "all_splits_inputs_with_conflicting_labels": 6
+    },
+    {
+      "field": "sequence",
+      "train_rows": 2979,
+      "train_unique_inputs": 2897,
+      "fresh_complete_rows": 2000,
+      "fresh_complete_unique_inputs": 1966,
+      "fresh_complete_inputs_seen_in_train": 0,
+      "all_splits_inputs_with_conflicting_labels": 4
+    },
+    {
+      "field": "decoder_plain",
+      "train_rows": 2979,
+      "train_unique_inputs": 2979,
+      "fresh_complete_rows": 2000,
+      "fresh_complete_unique_inputs": 2000,
+      "fresh_complete_inputs_seen_in_train": 0,
+      "all_splits_inputs_with_conflicting_labels": 0
+    },
+    {
+      "field": "decoder_repeat",
+      "train_rows": 2979,
+      "train_unique_inputs": 2979,
+      "fresh_complete_rows": 2000,
+      "fresh_complete_unique_inputs": 2000,
+      "fresh_complete_inputs_seen_in_train": 0,
+      "all_splits_inputs_with_conflicting_labels": 0
+    },
+    {
+      "field": "decoder_phrase",
+      "train_rows": 2979,
+      "train_unique_inputs": 2979,
+      "fresh_complete_rows": 2000,
+      "fresh_complete_unique_inputs": 2000,
+      "fresh_complete_inputs_seen_in_train": 0,
+      "all_splits_inputs_with_conflicting_labels": 0
+    },
+    {
+      "field": "minilm_plain",
+      "train_rows": 2979,
+      "train_unique_inputs": 2979,
+      "fresh_complete_rows": 2000,
+      "fresh_complete_unique_inputs": 2000,
+      "fresh_complete_inputs_seen_in_train": 0,
+      "all_splits_inputs_with_conflicting_labels": 0
+    },
+    {
+      "field": "minilm_repeat",
+      "train_rows": 2979,
+      "train_unique_inputs": 2979,
+      "fresh_complete_rows": 2000,
+      "fresh_complete_unique_inputs": 2000,
+      "fresh_complete_inputs_seen_in_train": 0,
+      "all_splits_inputs_with_conflicting_labels": 0
+    },
+    {
+      "field": "minilm_phrase",
+      "train_rows": 2979,
+      "train_unique_inputs": 2979,
+      "fresh_complete_rows": 2000,
+      "fresh_complete_unique_inputs": 2000,
+      "fresh_complete_inputs_seen_in_train": 0,
+      "all_splits_inputs_with_conflicting_labels": 0
+    }
+  ],
+  "scope": "Normalized inputs can repeat across independent source rows/entities. Chronological entity split, not unseen-template split. No fitting/configuration change follows this audit."
+}

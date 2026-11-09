@@ -22,7 +22,7 @@ def serialize(events, current, mode='history'):
         rng.shuffle(past)
     rows = []
     for event in past:
-        rows.append(f'[{int(event.timestamp - current.timestamp)}s] {event.text}')
+        rows.append(f'[{event.timestamp - current.timestamp:.17g}s] {event.text}')
     rows.append('[now] ' + current.text)
     return '\n'.join(rows)
 

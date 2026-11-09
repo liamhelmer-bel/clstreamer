@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "results/compaction-20261109/protocol.json": "ce0836d38fc6c4d02caaa54754169d4a0b56143ff66b9a48bc447148541e3d16",
+    "results/compaction-20261109/protocol_addendum.json": "5018c1a9375629d046dd525130ba76c0b80848830a91c052d38197f4d991ac32",
+    "results/compaction-20261109/codebook.json": "7377947b8855284a56658374476de58b9a6132d814d988cee631edbc8a0b8080",
+    "data/compaction-20261109/rendered_snapshots.jsonl": "83573a1f535707a5f5001c5551d2b7ec3a9f4689f3be1dd7e742f192f2d9dc77",
+    "src/clstreamer/compaction_study.py": "f4d38eb8460e330b3abdafde2b000db4c31664c3ef88327d53c43cc0ad19b123",
+    "src/clstreamer/compaction.py": "4be74b907bff4c2b7cb9b44656afd6bab40b28910dd589f0bbc20fa62d9672bc"
+  },
+  "phase": "before classifier fitting or feature harvesting"
+}

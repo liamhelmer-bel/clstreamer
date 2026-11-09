@@ -7,8 +7,14 @@ It also compares TF–IDF logistic regression, a frozen sentence encoder, and a
 supervised fine-tuned sentence encoder. It does not edit transformer weights or
 implement an LLM annotation service.
 
+See [the deterministic compaction study](results/compaction-20261109/REPORT.md)
+for relative-time histories, repeated-event and phrase encodings, external
+metadata, matched classifier comparisons and preprocessing-inclusive profiles.
+[The compiler design](docs/COMPACTION.md) records the deferred requirement for
+privacy-preserving PII pseudonyms; this prototype does not implement them.
+
 See [the temporal entity-history pilot](results/temporal-20261109/REPORT.md) for
-the latest experiment: causal per-entity replay, full-HDFS auditing, chronological
+causal per-entity replay, full-HDFS auditing, chronological
 trace sampling, sequence/counter baselines, decoder controls and a later holdout.
 Recent-event features outperform the decoder; early detection remains weak.
 [The streaming harness](docs/TEMPORAL.md) shares model weights across entity contexts.

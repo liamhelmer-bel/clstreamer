@@ -1,0 +1,2 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+minilm_phrase_d0_mean cpu 48.64350735453919

@@ -1,0 +1,170 @@
+{
+  "minilm_plain_d0_mean": {
+    "path": "results/compaction-20261109/cache/minilm_plain.npz",
+    "key": "d0_mean",
+    "family": "minilm",
+    "mode": "plain",
+    "depth": 0,
+    "pooling": "mean"
+  },
+  "minilm_repeat_d0_mean": {
+    "path": "results/compaction-20261109/cache/minilm_repeat.npz",
+    "key": "d0_mean",
+    "family": "minilm",
+    "mode": "repeat",
+    "depth": 0,
+    "pooling": "mean"
+  },
+  "minilm_phrase_d0_mean": {
+    "path": "results/compaction-20261109/cache/minilm_phrase.npz",
+    "key": "d0_mean",
+    "family": "minilm",
+    "mode": "phrase",
+    "depth": 0,
+    "pooling": "mean"
+  },
+  "decoder_plain_d6_last": {
+    "path": "results/compaction-20261109/cache/decoder_plain.npz",
+    "key": "d6_last",
+    "family": "decoder",
+    "mode": "plain",
+    "depth": 6,
+    "pooling": "last"
+  },
+  "decoder_plain_d6_mean": {
+    "path": "results/compaction-20261109/cache/decoder_plain.npz",
+    "key": "d6_mean",
+    "family": "decoder",
+    "mode": "plain",
+    "depth": 6,
+    "pooling": "mean"
+  },
+  "decoder_plain_d18_last": {
+    "path": "results/compaction-20261109/cache/decoder_plain.npz",
+    "key": "d18_last",
+    "family": "decoder",
+    "mode": "plain",
+    "depth": 18,
+    "pooling": "last"
+  },
+  "decoder_plain_d18_mean": {
+    "path": "results/compaction-20261109/cache/decoder_plain.npz",
+    "key": "d18_mean",
+    "family": "decoder",
+    "mode": "plain",
+    "depth": 18,
+    "pooling": "mean"
+  },
+  "decoder_plain_d30_last": {
+    "path": "results/compaction-20261109/cache/decoder_plain.npz",
+    "key": "d30_last",
+    "family": "decoder",
+    "mode": "plain",
+    "depth": 30,
+    "pooling": "last"
+  },
+  "decoder_plain_d30_mean": {
+    "path": "results/compaction-20261109/cache/decoder_plain.npz",
+    "key": "d30_mean",
+    "family": "decoder",
+    "mode": "plain",
+    "depth": 30,
+    "pooling": "mean"
+  },
+  "decoder_repeat_d6_last": {
+    "path": "results/compaction-20261109/cache/decoder_repeat.npz",
+    "key": "d6_last",
+    "family": "decoder",
+    "mode": "repeat",
+    "depth": 6,
+    "pooling": "last"
+  },
+  "decoder_repeat_d6_mean": {
+    "path": "results/compaction-20261109/cache/decoder_repeat.npz",
+    "key": "d6_mean",
+    "family": "decoder",
+    "mode": "repeat",
+    "depth": 6,
+    "pooling": "mean"
+  },
+  "decoder_repeat_d18_last": {
+    "path": "results/compaction-20261109/cache/decoder_repeat.npz",
+    "key": "d18_last",
+    "family": "decoder",
+    "mode": "repeat",
+    "depth": 18,
+    "pooling": "last"
+  },
+  "decoder_repeat_d18_mean": {
+    "path": "results/compaction-20261109/cache/decoder_repeat.npz",
+    "key": "d18_mean",
+    "family": "decoder",
+    "mode": "repeat",
+    "depth": 18,
+    "pooling": "mean"
+  },
+  "decoder_repeat_d30_last": {
+    "path": "results/compaction-20261109/cache/decoder_repeat.npz",
+    "key": "d30_last",
+    "family": "decoder",
+    "mode": "repeat",
+    "depth": 30,
+    "pooling": "last"
+  },
+  "decoder_repeat_d30_mean": {
+    "path": "results/compaction-20261109/cache/decoder_repeat.npz",
+    "key": "d30_mean",
+    "family": "decoder",
+    "mode": "repeat",
+    "depth": 30,
+    "pooling": "mean"
+  },
+  "decoder_phrase_d6_last": {
+    "path": "results/compaction-20261109/cache/decoder_phrase.npz",
+    "key": "d6_last",
+    "family": "decoder",
+    "mode": "phrase",
+    "depth": 6,
+    "pooling": "last"
+  },
+  "decoder_phrase_d6_mean": {
+    "path": "results/compaction-20261109/cache/decoder_phrase.npz",
+    "key": "d6_mean",
+    "family": "decoder",
+    "mode": "phrase",
+    "depth": 6,
+    "pooling": "mean"
+  },
+  "decoder_phrase_d18_last": {
+    "path": "results/compaction-20261109/cache/decoder_phrase.npz",
+    "key": "d18_last",
+    "family": "decoder",
+    "mode": "phrase",
+    "depth": 18,
+    "pooling": "last"
+  },
+  "decoder_phrase_d18_mean": {
+    "path": "results/compaction-20261109/cache/decoder_phrase.npz",
+    "key": "d18_mean",
+    "family": "decoder",
+    "mode": "phrase",
+    "depth": 18,
+    "pooling": "mean"
+  },
+  "decoder_phrase_d30_last": {
+    "path": "results/compaction-20261109/cache/decoder_phrase.npz",
+    "key": "d30_last",
+    "family": "decoder",
+    "mode": "phrase",
+    "depth": 30,
+    "pooling": "last"
+  },
+  "decoder_phrase_d30_mean": {
+    "path": "results/compaction-20261109/cache/decoder_phrase.npz",
+    "key": "d30_mean",
+    "family": "decoder",
+    "mode": "phrase",
+    "depth": 30,
+    "pooling": "mean"
+  }
+}

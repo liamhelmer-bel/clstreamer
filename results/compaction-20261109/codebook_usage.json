@@ -1,0 +1,114 @@
+[
+  {
+    "split": "confirm",
+    "family": "decoder",
+    "snapshots": 3980,
+    "phrase_text_equals_repeat": 3874,
+    "snapshots_with_phrase_definitions": 106,
+    "definition_occurrences": {
+      "P11:": 15,
+      "P12:": 79,
+      "P1:": 5,
+      "P21:": 6,
+      "P16:": 1
+    }
+  },
+  {
+    "split": "confirm",
+    "family": "minilm",
+    "snapshots": 3980,
+    "phrase_text_equals_repeat": 3874,
+    "snapshots_with_phrase_definitions": 106,
+    "definition_occurrences": {
+      "P11:": 15,
+      "P12:": 79,
+      "P1:": 5,
+      "P21:": 6,
+      "P16:": 1
+    }
+  },
+  {
+    "split": "test",
+    "family": "decoder",
+    "snapshots": 2787,
+    "phrase_text_equals_repeat": 2763,
+    "snapshots_with_phrase_definitions": 24,
+    "definition_occurrences": {
+      "P12:": 16,
+      "P21:": 2,
+      "P11:": 1,
+      "P1:": 1,
+      "P3:": 4
+    }
+  },
+  {
+    "split": "test",
+    "family": "minilm",
+    "snapshots": 2787,
+    "phrase_text_equals_repeat": 2763,
+    "snapshots_with_phrase_definitions": 24,
+    "definition_occurrences": {
+      "P12:": 16,
+      "P21:": 2,
+      "P11:": 1,
+      "P1:": 1,
+      "P3:": 4
+    }
+  },
+  {
+    "split": "train",
+    "family": "decoder",
+    "snapshots": 2979,
+    "phrase_text_equals_repeat": 2794,
+    "snapshots_with_phrase_definitions": 185,
+    "definition_occurrences": {
+      "P12:": 8,
+      "P23:": 51,
+      "P29:": 65,
+      "P28:": 36,
+      "P30:": 24,
+      "P11:": 1
+    }
+  },
+  {
+    "split": "train",
+    "family": "minilm",
+    "snapshots": 2979,
+    "phrase_text_equals_repeat": 2794,
+    "snapshots_with_phrase_definitions": 185,
+    "definition_occurrences": {
+      "P12:": 8,
+      "P23:": 51,
+      "P29:": 65,
+      "P28:": 36,
+      "P30:": 24,
+      "P11:": 1
+    }
+  },
+  {
+    "split": "val",
+    "family": "decoder",
+    "snapshots": 1360,
+    "phrase_text_equals_repeat": 1345,
+    "snapshots_with_phrase_definitions": 15,
+    "definition_occurrences": {
+      "P12:": 9,
+      "P11:": 1,
+      "P3:": 3,
+      "P21:": 2
+    }
+  },
+  {
+    "split": "val",
+    "family": "minilm",
+    "snapshots": 1360,
+    "phrase_text_equals_repeat": 1345,
+    "snapshots_with_phrase_definitions": 15,
+    "definition_occurrences": {
+      "P12:": 9,
+      "P11:": 1,
+      "P3:": 3,
+      "P21:": 2
+    }
+  }
+]

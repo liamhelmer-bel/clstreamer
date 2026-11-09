@@ -1,0 +1,115 @@
+{
+  "method": "decoder_repeat_d30_mean",
+  "threshold": 0.5,
+  "config": {
+    "C": 10,
+    "field": "decoder_repeat"
+  },
+  "fit_wall_s": 0.07591192900144961,
+  "metrics": {
+    "confirm/complete": {
+      "n": 2000,
+      "positives": 28,
+      "prevalence": 0.014,
+      "accuracy": 0.9965,
+      "macro_f1": 0.9377088422298454,
+      "average_precision": 0.8189534852476511,
+      "precision": 0.8620689655172413,
+      "recall": 0.8928571428571429,
+      "negative_recall": 0.9979716024340771,
+      "false_positives": 4,
+      "false_negatives": 3
+    },
+    "confirm/prefix10": {
+      "n": 1980,
+      "positives": 8,
+      "prevalence": 0.00404040404040404,
+      "accuracy": 0.9949494949494949,
+      "macro_f1": 0.49873417721518987,
+      "average_precision": 0.0050886494445846805,
+      "precision": 0.0,
+      "recall": 0.0,
+      "negative_recall": 0.9989858012170385,
+      "false_positives": 2,
+      "false_negatives": 8
+    },
+    "test/complete": {
+      "n": 1400,
+      "positives": 35,
+      "prevalence": 0.025,
+      "accuracy": 0.995,
+      "macro_f1": 0.9464805500488775,
+      "average_precision": 0.9365259356205099,
+      "precision": 0.9375,
+      "recall": 0.8571428571428571,
+      "negative_recall": 0.9985347985347985,
+      "false_positives": 2,
+      "false_negatives": 5
+    },
+    "test/prefix10": {
+      "n": 1387,
+      "positives": 22,
+      "prevalence": 0.015861571737563085,
+      "accuracy": 0.9826964671953857,
+      "macro_f1": 0.49563636363636365,
+      "average_precision": 0.07299811926765007,
+      "precision": 0.0,
+      "recall": 0.0,
+      "negative_recall": 0.9985347985347985,
+      "false_positives": 2,
+      "false_negatives": 22
+    },
+    "train/complete": {
+      "n": 1500,
+      "positives": 59,
+      "prevalence": 0.03933333333333333,
+      "accuracy": 0.93,
+      "macro_f1": 0.7120526532291238,
+      "average_precision": 0.7485424705879116,
+      "precision": 0.33088235294117646,
+      "recall": 0.7627118644067796,
+      "negative_recall": 0.9368494101318529,
+      "false_positives": 91,
+      "false_negatives": 14
+    },
+    "train/prefix10": {
+      "n": 1479,
+      "positives": 38,
+      "prevalence": 0.025693035835023664,
+      "accuracy": 0.8647734956051386,
+      "macro_f1": 0.508931535958563,
+      "average_precision": 0.12646530072327297,
+      "precision": 0.054945054945054944,
+      "recall": 0.2631578947368421,
+      "negative_recall": 0.8806384455239417,
+      "false_positives": 172,
+      "false_negatives": 28
+    },
+    "val/complete": {
+      "n": 700,
+      "positives": 42,
+      "prevalence": 0.06,
+      "accuracy": 0.9971428571428571,
+      "macro_f1": 0.9876110580156454,
+      "average_precision": 0.9988793967199284,
+      "precision": 0.9545454545454546,
+      "recall": 1.0,
+      "negative_recall": 0.9969604863221885,
+      "false_positives": 2,
+      "false_negatives": 0
+    },
+    "val/prefix10": {
+      "n": 660,
+      "positives": 2,
+      "prevalence": 0.0030303030303030303,
+      "accuracy": 0.996969696969697,
+      "macro_f1": 0.4992412746585736,
+      "average_precision": 0.005583356500787694,
+      "precision": 0.0,
+      "recall": 0.0,
+      "negative_recall": 1.0,
+      "false_positives": 0,
+      "false_negatives": 2
+    }
+  }
+}

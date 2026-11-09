@@ -1,0 +1,67 @@
+[
+  {
+    "method": "minilm_plain_d0_mean",
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "clstreamer.temporal_stream",
+      "--artifact",
+      "results/compaction-20261109/artifacts/minilm_plain_d0_mean.joblib",
+      "--namespace",
+      "block"
+    ],
+    "events": 10,
+    "final_row_id": 8541457,
+    "entity": "blk_729746078688455848",
+    "input_sha256": "359be4e790802d625ea550a0c440b171e805af17c1a8bcb4470831c2d9c3a2c3",
+    "compiled_text_matches": true,
+    "provenance_matches": true,
+    "probability_error": 4.948921206171519e-08,
+    "decision_matches": true,
+    "stderr": "`torch_dtype` is deprecated! Use `dtype` instead!\n"
+  },
+  {
+    "method": "minilm_repeat_d0_mean",
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "clstreamer.temporal_stream",
+      "--artifact",
+      "results/compaction-20261109/artifacts/minilm_repeat_d0_mean.joblib",
+      "--namespace",
+      "block"
+    ],
+    "events": 10,
+    "final_row_id": 8541457,
+    "entity": "blk_729746078688455848",
+    "input_sha256": "359be4e790802d625ea550a0c440b171e805af17c1a8bcb4470831c2d9c3a2c3",
+    "compiled_text_matches": true,
+    "provenance_matches": true,
+    "probability_error": 6.122062684577045e-08,
+    "decision_matches": true,
+    "stderr": "`torch_dtype` is deprecated! Use `dtype` instead!\n"
+  },
+  {
+    "method": "minilm_phrase_d0_mean",
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "clstreamer.temporal_stream",
+      "--artifact",
+      "results/compaction-20261109/artifacts/minilm_phrase_d0_mean.joblib",
+      "--namespace",
+      "block",
+      "--codebook",
+      "results/compaction-20261109/codebook.json"
+    ],
+    "events": 10,
+    "final_row_id": 8541457,
+    "entity": "blk_729746078688455848",
+    "input_sha256": "359be4e790802d625ea550a0c440b171e805af17c1a8bcb4470831c2d9c3a2c3",
+    "compiled_text_matches": true,
+    "provenance_matches": true,
+    "probability_error": 5.4868240340066876e-08,
+    "decision_matches": true,
+    "stderr": "`torch_dtype` is deprecated! Use `dtype` instead!\n"
+  }
+]

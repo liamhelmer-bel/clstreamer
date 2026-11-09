@@ -1,0 +1,95 @@
+{
+  "resamples": 1000,
+  "seed": 42,
+  "unit": "fresh complete entity, fixed fitted models; same installation, not external validity",
+  "comparisons": [
+    {
+      "candidate": "decoder_repeat_d6_last",
+      "reference": "decoder_plain_d6_last",
+      "delta_macro_f1": -0.008630207775565446,
+      "paired_bootstrap_95pct": [
+        -0.030315783372496102,
+        0.0
+      ],
+      "within_1point_lower_bound": false,
+      "changed_decisions": 1
+    },
+    {
+      "candidate": "decoder_phrase_d6_last",
+      "reference": "decoder_plain_d6_last",
+      "delta_macro_f1": -0.008630207775565446,
+      "paired_bootstrap_95pct": [
+        -0.030315783372496102,
+        0.0
+      ],
+      "within_1point_lower_bound": false,
+      "changed_decisions": 1
+    },
+    {
+      "candidate": "decoder_repeat_d6_mean",
+      "reference": "decoder_plain_d6_mean",
+      "delta_macro_f1": 0.0013866128534928412,
+      "paired_bootstrap_95pct": [
+        -0.05100465527593104,
+        0.05711591612993684
+      ],
+      "within_1point_lower_bound": false,
+      "changed_decisions": 7
+    },
+    {
+      "candidate": "decoder_phrase_d6_mean",
+      "reference": "decoder_plain_d6_mean",
+      "delta_macro_f1": -0.013540625985064558,
+      "paired_bootstrap_95pct": [
+        -0.07029739464931108,
+        0.04513406293864503
+      ],
+      "within_1point_lower_bound": false,
+      "changed_decisions": 9
+    },
+    {
+      "candidate": "minilm_repeat_d0_mean",
+      "reference": "minilm_plain_d0_mean",
+      "delta_macro_f1": 0.011498906918258722,
+      "paired_bootstrap_95pct": [
+        0.0,
+        0.039546777971216085
+      ],
+      "within_1point_lower_bound": true,
+      "changed_decisions": 1
+    },
+    {
+      "candidate": "minilm_phrase_d0_mean",
+      "reference": "minilm_plain_d0_mean",
+      "delta_macro_f1": 0.011498906918258722,
+      "paired_bootstrap_95pct": [
+        0.0,
+        0.039546777971216085
+      ],
+      "within_1point_lower_bound": true,
+      "changed_decisions": 1
+    },
+    {
+      "candidate": "decoder_repeat_d6_last",
+      "reference": "event_sequence",
+      "delta_macro_f1": -0.04996844873971129,
+      "paired_bootstrap_95pct": [
+        -0.11819754836328511,
+        0.0076269241242261756
+      ],
+      "within_1point_lower_bound": false,
+      "changed_decisions": 10
+    },
+    {
+      "candidate": "decoder_phrase_d6_last",
+      "reference": "event_sequence",
+      "delta_macro_f1": -0.04996844873971129,
+      "paired_bootstrap_95pct": [
+        -0.11819754836328511,
+        0.0076269241242261756
+      ],
+      "within_1point_lower_bound": false,
+      "changed_decisions": 10
+    }
+  ]
+}

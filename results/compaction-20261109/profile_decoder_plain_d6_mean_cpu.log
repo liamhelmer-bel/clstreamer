@@ -1,0 +1,2 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+decoder_plain_d6_mean cpu 13.861694090598744

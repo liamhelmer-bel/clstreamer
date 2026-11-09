@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/openclaw/repos/clstreamer/ontology/validate.py", line 40, in <module>
+    main()
+  File "/home/openclaw/repos/clstreamer/ontology/validate.py", line 35, in main
+    validate(graph, root)
+  File "/home/openclaw/repos/clstreamer/ontology/validate.py", line 24, in validate
+    raise ValueError(f'Missing or external repository source: {source}')
+ValueError: Missing or external repository source: results/compaction-20261109/profiles

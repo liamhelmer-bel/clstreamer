@@ -1,0 +1,156 @@
+{
+  "schema": "clstreamer.codebook.v1",
+  "patterns": [
+    [
+      "PacketResponder <N> for block <BLOCK> terminating\r",
+      "Received block <BLOCK> of size <N> from /<IP>\r"
+    ],
+    [
+      "PacketResponder <N> for block <BLOCK> terminating\r",
+      "Received block <BLOCK> of size <N> from /<IP>\r",
+      "PacketResponder <N> for block <BLOCK> terminating\r"
+    ],
+    [
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r"
+    ],
+    [
+      "Received block <BLOCK> of size <N> from /<IP>\r",
+      "PacketResponder <N> for block <BLOCK> terminating\r",
+      "Received block <BLOCK> of size <N> from /<IP>\r"
+    ],
+    [
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r",
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r"
+    ],
+    [
+      "Received block <BLOCK> of size <N> from /<IP>\r",
+      "PacketResponder <N> for block <BLOCK> terminating\r"
+    ],
+    [
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r",
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r",
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r"
+    ],
+    [
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r"
+    ],
+    [
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r",
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r"
+    ],
+    [
+      "Received block <BLOCK> of size <N> from /<IP>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r"
+    ],
+    [
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "PacketResponder <N> for block <BLOCK> terminating\r",
+      "Received block <BLOCK> of size <N> from /<IP>\r"
+    ],
+    [
+      "PacketResponder <N> for block <BLOCK> terminating\r",
+      "Received block <BLOCK> of size <N> from /<IP>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r"
+    ],
+    [
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r",
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r",
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r"
+    ],
+    [
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "PacketResponder <N> for block <BLOCK> terminating\r"
+    ],
+    [
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "PacketResponder <N> for block <BLOCK> terminating\r"
+    ],
+    [
+      "Received block <BLOCK> of size <N> from /<IP>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r"
+    ],
+    [
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r"
+    ],
+    [
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r",
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r"
+    ],
+    [
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r",
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r"
+    ],
+    [
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r"
+    ],
+    [
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r",
+      "PacketResponder <N> for block <BLOCK> terminating\r",
+      "Received block <BLOCK> of size <N> from /<IP>\r"
+    ],
+    [
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r",
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r"
+    ],
+    [
+      "<IP>:Got exception while serving <BLOCK> to /<IP>:\r",
+      "<IP> Served block <BLOCK> to /<IP>\r"
+    ],
+    [
+      "<IP> Served block <BLOCK> to /<IP>\r",
+      "<IP>:Got exception while serving <BLOCK> to /<IP>:\r"
+    ],
+    [
+      "BLOCK* NameSystem.addStoredBlock: blockMap updated: <IP> is added to <BLOCK> size <N>\r",
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r"
+    ],
+    [
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r",
+      "PacketResponder <N> for block <BLOCK> terminating\r"
+    ],
+    [
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r",
+      "Receiving block <BLOCK> src: /<IP> dest: /<IP>\r",
+      "PacketResponder <N> for block <BLOCK> terminating\r"
+    ],
+    [
+      "<IP> Served block <BLOCK> to /<IP>\r",
+      "<IP>:Got exception while serving <BLOCK> to /<IP>:\r",
+      "<IP> Served block <BLOCK> to /<IP>\r"
+    ],
+    [
+      "<IP> Served block <BLOCK> to /<IP>\r",
+      "<IP> Served block <BLOCK> to /<IP>\r",
+      "<IP>:Got exception while serving <BLOCK> to /<IP>:\r"
+    ],
+    [
+      "<IP> Served block <BLOCK> to /<IP>\r",
+      "<IP> Served block <BLOCK> to /<IP>\r"
+    ],
+    [
+      "Verification succeeded for <BLOCK>\r",
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r",
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r"
+    ],
+    [
+      "<IP> Served block <BLOCK> to /<IP>\r",
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r",
+      "BLOCK* NameSystem.delete: <BLOCK> is added to invalidSet of <IP>\r"
+    ]
+  ],
+  "sha256": "8c8a40d98e50b9a8d9a0c60bc1a07ad2c6eef073d98646e39edeca340610bd18",
+  "training_rows": 2979,
+  "source_manifest_sha256": "8132906cc05b24e162d522ab446058cf346c6edc8356a237fd6266dfdeaa13e7",
+  "scope": "Patterns mined without labels from training windows only."
+}

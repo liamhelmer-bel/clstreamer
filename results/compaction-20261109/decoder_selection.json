@@ -1,0 +1,140 @@
+{
+  "plain": {
+    "candidates": [
+      {
+        "name": "decoder_plain_d6_last",
+        "depth": 6,
+        "pooling": "last",
+        "val_f1": 0.9870461527073541
+      },
+      {
+        "name": "decoder_plain_d6_mean",
+        "depth": 6,
+        "pooling": "mean",
+        "val_f1": 0.9870461527073541
+      },
+      {
+        "name": "decoder_plain_d18_last",
+        "depth": 18,
+        "pooling": "last",
+        "val_f1": 0.9353587588881707
+      },
+      {
+        "name": "decoder_plain_d18_mean",
+        "depth": 18,
+        "pooling": "mean",
+        "val_f1": 0.9870461527073541
+      },
+      {
+        "name": "decoder_plain_d30_last",
+        "depth": 30,
+        "pooling": "last",
+        "val_f1": 0.9870461527073541
+      },
+      {
+        "name": "decoder_plain_d30_mean",
+        "depth": 30,
+        "pooling": "mean",
+        "val_f1": 0.9807887586793644
+      }
+    ],
+    "selected": {
+      "name": "decoder_plain_d6_last",
+      "depth": 6,
+      "pooling": "last",
+      "val_f1": 0.9870461527073541
+    }
+  },
+  "repeat": {
+    "candidates": [
+      {
+        "name": "decoder_repeat_d6_last",
+        "depth": 6,
+        "pooling": "last",
+        "val_f1": 0.9870461527073541
+      },
+      {
+        "name": "decoder_repeat_d6_mean",
+        "depth": 6,
+        "pooling": "mean",
+        "val_f1": 0.9876110580156454
+      },
+      {
+        "name": "decoder_repeat_d18_last",
+        "depth": 18,
+        "pooling": "last",
+        "val_f1": 0.9870461527073541
+      },
+      {
+        "name": "decoder_repeat_d18_mean",
+        "depth": 18,
+        "pooling": "mean",
+        "val_f1": 0.9870461527073541
+      },
+      {
+        "name": "decoder_repeat_d30_last",
+        "depth": 30,
+        "pooling": "last",
+        "val_f1": 0.9870461527073541
+      },
+      {
+        "name": "decoder_repeat_d30_mean",
+        "depth": 30,
+        "pooling": "mean",
+        "val_f1": 0.9876110580156454
+      }
+    ],
+    "selected": {
+      "name": "decoder_repeat_d6_mean",
+      "depth": 6,
+      "pooling": "mean",
+      "val_f1": 0.9876110580156454
+    }
+  },
+  "phrase": {
+    "candidates": [
+      {
+        "name": "decoder_phrase_d6_last",
+        "depth": 6,
+        "pooling": "last",
+        "val_f1": 0.9870461527073541
+      },
+      {
+        "name": "decoder_phrase_d6_mean",
+        "depth": 6,
+        "pooling": "mean",
+        "val_f1": 0.9876110580156454
+      },
+      {
+        "name": "decoder_phrase_d18_last",
+        "depth": 18,
+        "pooling": "last",
+        "val_f1": 0.9870461527073541
+      },
+      {
+        "name": "decoder_phrase_d18_mean",
+        "depth": 18,
+        "pooling": "mean",
+        "val_f1": 0.9937374189219415
+      },
+      {
+        "name": "decoder_phrase_d30_last",
+        "depth": 30,
+        "pooling": "last",
+        "val_f1": 0.9870461527073541
+      },
+      {
+        "name": "decoder_phrase_d30_mean",
+        "depth": 30,
+        "pooling": "mean",
+        "val_f1": 0.9876110580156454
+      }
+    ],
+    "selected": {
+      "name": "decoder_phrase_d6_mean",
+      "depth": 6,
+      "pooling": "mean",
+      "val_f1": 0.9876110580156454
+    }
+  }
+}

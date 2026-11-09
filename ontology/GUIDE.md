@@ -15,6 +15,12 @@ The [temporal history pilot](../results/temporal-20261109/REPORT.md) adds causal
 entity replay and chronological HDFS trace comparisons. Completed-trace labels
 do not supply incident onset or validate early detection; keep those conclusions
 separate from software routing invariants and model-service timings.
+The [compaction study](../results/compaction-20261109/REPORT.md) compares matched
+event coverage and self-contained code definitions, with external provenance.
+Its fresh entities come from the same previously inspected installation/time
+regime. Keep token savings, fixed-depth quality changes and model-depth selection
+distinct. PII pseudonymization is a deferred requirement, not an implemented
+privacy guarantee.
 
 Each node has a stable `id`, declared `type`, `label`, ISO `recorded_utc`, an
 `evidence` class, a factual `detail` and repository-relative `sources`. Edges have

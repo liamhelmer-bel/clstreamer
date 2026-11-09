@@ -1,0 +1,71 @@
+{
+  "recorded_utc": "2026-11-09T19:50:45.697902+00:00",
+  "fresh_eligible": 56916,
+  "confirmation": {
+    "traces": 2000,
+    "positives": 28,
+    "source_events": 33498
+  },
+  "split_support": [
+    {
+      "split": "confirm",
+      "stage": "complete",
+      "count": 2000,
+      "sum": 28,
+      "mean": 0.014
+    },
+    {
+      "split": "confirm",
+      "stage": "prefix10",
+      "count": 1980,
+      "sum": 8,
+      "mean": 0.00404040404040404
+    },
+    {
+      "split": "test",
+      "stage": "complete",
+      "count": 1400,
+      "sum": 35,
+      "mean": 0.025
+    },
+    {
+      "split": "test",
+      "stage": "prefix10",
+      "count": 1387,
+      "sum": 22,
+      "mean": 0.015861571737563085
+    },
+    {
+      "split": "train",
+      "stage": "complete",
+      "count": 1500,
+      "sum": 59,
+      "mean": 0.03933333333333333
+    },
+    {
+      "split": "train",
+      "stage": "prefix10",
+      "count": 1479,
+      "sum": 38,
+      "mean": 0.025693035835023664
+    },
+    {
+      "split": "val",
+      "stage": "complete",
+      "count": 700,
+      "sum": 42,
+      "mean": 0.06
+    },
+    {
+      "split": "val",
+      "stage": "prefix10",
+      "count": 660,
+      "sum": 2,
+      "mean": 0.0030303030303030303
+    }
+  ],
+  "excluded_previous_entities": 4200,
+  "new_entities_overlap_previous": 0,
+  "wall_s": 13.704113457002677,
+  "scope": "Additional traces in previously inspected final time regime, not new installation. Old test exploratory; confirmation row IDs previously unused."
+}

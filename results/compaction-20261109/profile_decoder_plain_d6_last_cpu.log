@@ -1,0 +1,2 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+decoder_plain_d6_last cpu 13.85836493787862

@@ -81,3 +81,12 @@ See [the measured study](../results/temporal-20261109/REPORT.md) for comparisons
 negative controls, refinement, provenance and limits. LANL authentication data
 would test a different kind of entity association, but access remains pending the
 required email/usage form. No LANL measurements are included.
+
+## Deterministic context compilation
+
+[The compaction layer](COMPACTION.md) adds self-contained repeated-event/phrase
+encodings and external metadata to this same routed history path. Classifier
+outputs carry the representation and supporting row IDs. [The matched study](../results/compaction-20261109/REPORT.md)
+compares quality, prompt size and total prepared-window service cost with plain
+history and established baselines. Raw metadata is not anonymized; the required
+future PII privacy function is documented and intentionally deferred.

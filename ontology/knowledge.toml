@@ -812,3 +812,134 @@ object = "temporal-verification-20261109"
 subject = "temporal-harness-20261109"
 predicate = "verified_by"
 object = "temporal-verification-20261109"
+
+[[nodes]]
+id = "compaction-pipeline-20261109"
+type = "Pipeline"
+label = "Deterministic self-contained event compiler with external provenance"
+recorded_utc = "2026-11-09T20:08:00Z"
+evidence = "automated_checks"
+detail = "Plain, repeated-event and train-only2/3event phrase formats preserve normalized event order, exact relative timestamps, repetitions and source IDs. Base timestamp, context keys, per-row keys/times, dictionary and expansion program are external to model input. Every used alias is defined in the prompt; character/token-budget fallbacks restore plain history. Existing shared model/entity-state harness attaches representation packets to decisions. Generic serialize now preserves fractional seconds. This is lossless for supplied normalized events, not raw data before masking; no autonomous LLM optimizer, online weight updates or longer-history predictive claim."
+sources = ["src/clstreamer/compaction.py", "src/clstreamer/temporal_stream.py", "src/clstreamer/temporal_snapshots.py", "tests/test_compaction.py", "docs/COMPACTION.md", "results/compaction-20261109/streaming_verification.json"]
+
+[[nodes]]
+id = "compaction-privacy-deferred-20261109"
+type = "Constraint"
+label = "PII privacy-preserving pseudonymization required later, not implemented"
+recorded_utc = "2026-11-09T20:08:00Z"
+evidence = "design_proposal"
+detail = "User explicitly requested documenting a future one-way hash or other privacy-preserving function without implementing it now. Prefer scoped keyed pseudonyms such as HMAC over unsalted hashes of enumerable IP/user values; preserve required equality/routing/joins and design key rotation, retention and protected reidentification. Current metadata may contain raw PII. Aliases, normalization placeholders and integrity/codebook hashes do not establish anonymization."
+sources = ["docs/COMPACTION.md", "src/clstreamer/compaction.py", "results/compaction-20261109/protocol.json"]
+
+[[nodes]]
+id = "compaction-cohort-20261109"
+type = "Dataset"
+label = "New HDFS entity cohort in previously inspected final chronological window"
+recorded_utc = "2026-11-09T20:08:00Z"
+evidence = "data_audit"
+detail = "Original HDFS archive SHA25604f919f2185821f23f045dca611a7586429bdabc601bd7b43f30005f8e289b01. Reuse exact1500train/700val/1400exploratorytest completed entities and matched causal windows. Exclude all4200previous entities including old reserve. Select2000by label-independent SHA256(compaction42:+entity) from56916eligible whole traces in previous final window, purge crossings;28positive1.4%,33498source events,zero entity or source-row overlap. Event10has1980entities8positives, excluding20anomalies that end earlier. New rows within same inspected installation/time regime, not independent external validation. Available features Content only with previous identifier/number masks; oracle complete-trace closure not incident onset."
+sources = ["results/compaction-20261109/data_audit.json", "results/compaction-20261109/data_registration.json", "results/compaction-20261109/entities.csv", "results/compaction-20261109/snapshots.jsonl", "results/compaction-20261109/data_verification.log", "scripts/prepare-compaction.py"]
+
+[[nodes]]
+id = "compaction-protocol-20261109"
+type = "Experiment"
+label = "Registered matched-coverage repetition and phrase compaction comparison"
+recorded_utc = "2026-11-09T20:08:00Z"
+evidence = "registered_protocol"
+detail = "Registered before compaction learning/features/fitting, with prefit token-budget addendum. Same13event windows for all3formats; training-only phrase mining and vectorizers. Frozen MiniLM and decoder6/18/30last/mean plus majority,word/charTFIDF,currentline,count/eventngrams,treecounters,Markov,shuffled-label control.32named methods. C/threshold and depth validation-only, completed macroF1; lock every fitted head before one fresh cohort scoring pass. Fixed6last control isolates representation from depth. Registered no-loss claim needs paired1000entitybootstrap lower95%F1 bound>=-.01 and CPU-time reduction. Fresh process profiles include packet/JSON/tokenization/pooling/head; no backbone weights changed or expanded-history prediction test."
+sources = ["results/compaction-20261109/protocol.json", "results/compaction-20261109/protocol_addendum.json", "results/compaction-20261109/fit_registration.json", "src/clstreamer/compaction_study.py", "src/clstreamer/compaction_profile.py"]
+
+[[nodes]]
+id = "compaction-audit-correction-20261109"
+type = "Finding"
+label = "Explicit audit timestamp units derived without changing model inputs"
+recorded_utc = "2026-11-09T20:08:00Z"
+evidence = "data_audit"
+detail = "Reused pandas historical timestamp values serialized in milliseconds while newly prepared float values serialized in seconds in registered snapshots timestamp column. Retain registered manifest and derive canonical_windows.jsonl with explicit timestamp_seconds from source events. All rendering/model inputs already use correct event timestamps; classifications unchanged. Initial prefit render registration retained after correction of source-manifest field naming; neither render scored models."
+sources = ["results/compaction-20261109/canonical_windows.jsonl", "results/compaction-20261109/data_verification.log", "results/compaction-20261109/render_registration_initial.json", "src/clstreamer/compaction_verify.py"]
+
+[[edges]]
+subject = "compaction-pipeline-20261109"
+predicate = "constrained_by"
+object = "compaction-privacy-deferred-20261109"
+
+[[edges]]
+subject = "compaction-protocol-20261109"
+predicate = "uses"
+object = "compaction-pipeline-20261109"
+
+[[edges]]
+subject = "compaction-protocol-20261109"
+predicate = "uses"
+object = "compaction-cohort-20261109"
+
+[[edges]]
+subject = "compaction-protocol-20261109"
+predicate = "compares_with"
+object = "baseline-methods"
+
+[[edges]]
+subject = "compaction-audit-correction-20261109"
+predicate = "derived_from"
+object = "compaction-cohort-20261109"
+
+[[nodes]]
+id = "compaction-quality-20261109"
+type = "Result"
+label = "Compaction saves prompt tokens without establishing a decoder quality advantage"
+recorded_utc = "2026-11-09T20:38:00Z"
+evidence = "measured_comparison"
+detail = "Single locked confirmation on2000complete HDFS entities,28anomalies. Event ngrams macroF1.956993,recall27/28,4FP1FN; word history.939241,0FP6FN. Fixed6last decoder plain.915655,0FP8FN; repeat/phrase.907024,1FP8FN. Validation-selected6mean repeat.917041,4FP5FN; phrase.902114,6FP5FN. MiniLM plain.918987 vsrepeat.930486. Historical repeat6mean.954784 vsplain6mean.766836 did not yield superiority over event ngrams on confirmation. Secondary mean-pooling diagnostics were registered after historical results before confirmation; primary remains6last. Same installation, few positives, no temporal-reasoning or external-generalization claim."
+sources = ["results/compaction-20261109/confirmation_receipt.json", "results/compaction-20261109/selection_lock.json", "results/compaction-20261109/decoder_selection.json", "results/compaction-20261109/secondary_analysis_registration.json", "results/compaction-20261109/quality.csv", "results/compaction-20261109/REPORT.md"]
+
+[[nodes]]
+id = "compaction-token-findings-20261109"
+type = "Finding"
+label = "Repetition interning accounts for almost all measured prompt savings"
+recorded_utc = "2026-11-09T20:38:00Z"
+evidence = "data_audit"
+detail = "Across3980fresh complete/event10 snapshots, decoder mean full tokens plain338.906,repeat255.940,phrase255.760 including definitions/fallbacks. Fraction above384token budget falls32.236% to.0251%; one token-budget fallback retains long plain prompt. Phrase equals repeat on3874/3980prompts97.3%,106use definitions,only5of32phrasesused. MiniLM mean299.517 to238.908. These are fixed13event coverage savings, not evidence for expanded-history prediction. Future codebooks should score marginal tokenizer savings after repetition and definition costs; unimplemented refinement, not measured improvement."
+sources = ["results/compaction-20261109/token_audit.json", "results/compaction-20261109/codebook_usage.json", "results/compaction-20261109/codebook.json", "results/compaction-20261109/input_duplicate_audit.json", "results/compaction-20261109/REPORT.md"]
+
+[[edges]]
+subject = "compaction-quality-20261109"
+predicate = "derived_from"
+object = "compaction-protocol-20261109"
+
+[[edges]]
+subject = "compaction-token-findings-20261109"
+predicate = "derived_from"
+object = "compaction-protocol-20261109"
+
+[[nodes]]
+id = "compaction-performance-20261109"
+type = "Result"
+label = "Compaction substantially reduces neural CPU cost while conventional methods remain cheaper"
+recorded_utc = "2026-11-09T20:47:00Z"
+evidence = "measured_comparison"
+detail = "24fresh-process profiles,prepared128confirm complete windows,4threads FP32 batch16,3raw timing trials,32singletons. Fixed6last decoder plain249.832CPUms/window13.858windows/s; repeat135.940ms25.541/s(-45.6%CPU); phrase140.467ms24.748/s. Full30plain1271.204ms2.732/s. Event ngrams.054909CPUms18321.636/s; repeatdecoder still2476times CPUcost. MiniLM106.093to74.770ms. Selectedplain6last ROCm58.458/s,selectedrepeat6mean116.190/s; changedpooling,not fixedhead GPUablation. Includes packet/JSON/preflight/tokenization/pooling/head; excludes parsing,replay,full-prefix accumulation,loading/training/transport. CPUtime notenergy,sharedhost. Fixed6last F1delta-.008630,paired95%[-.030316,0],so registered lowerbound>=-.01 plusCPUcriterion notestablished. Mean-pooling secondary delta+.001387,95%[-.051005,.057116]."
+sources = ["results/compaction-20261109/performance.csv", "results/compaction-20261109/profile_manifest.json", "results/compaction-20261109/paired_statistics.json", "results/compaction-20261109/hardware_cpu.json", "results/compaction-20261109/hardware_gpu.log", "results/compaction-20261109/REPORT.md"]
+
+[[nodes]]
+id = "compaction-verification-20261109"
+type = "Verification"
+label = "Compaction invariants, live streaming and evidence reconciliation"
+recorded_utc = "2026-11-09T20:47:00Z"
+evidence = "automated_checks"
+detail = "CPU35passed2model-dependent skips; ROCm37passed1experimental AMDattention warning. RealJSONL subprocess3MiniLM format streams reproduce archived decisions/text/provenance. Reconciliation checks11106causal windows,zero entity/source-row overlap,train-only phrases,registered source/data/model/head hashes,32method metrics,87linear candidate probability arrays and validation selection;24profiles identicalworkload,all21classifierprofiles hardagreement1. Tree/Markovmetrics independently checked butinternal grids notrefitted. Staticgate has reviewed smallCLIduplication and newexperiment orchestration complexity; accepted limitation,not clean quality gate. Invariants notproof ofmodelquality,privacy,earlydetection orproduction readiness."
+sources = ["results/compaction-20261109/verification.json", "results/compaction-20261109/tests_cpu.log", "results/compaction-20261109/tests_rocm.log", "results/compaction-20261109/streaming_verification.json", "results/compaction-20261109/evidence_verification.json", "results/compaction-20261109/quality_delta.xml", "results/compaction-20261109/code_review.md"]
+
+[[edges]]
+subject = "compaction-performance-20261109"
+predicate = "derived_from"
+object = "compaction-protocol-20261109"
+
+[[edges]]
+subject = "compaction-protocol-20261109"
+predicate = "verified_by"
+object = "compaction-verification-20261109"
+
+[[edges]]
+subject = "compaction-pipeline-20261109"
+predicate = "verified_by"
+object = "compaction-verification-20261109"

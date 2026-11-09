@@ -1,0 +1,73 @@
+{
+  "registered_utc": "2026-11-09T19:50:31.738902+00:00",
+  "phase": "before compaction fitting, feature harvesting or scoring",
+  "hypothesis": "Deterministic, self-contained repetition and phrase compaction reduce tokens and total warm service cost without materially worsening classification on matched causal event windows.",
+  "data": "Official full HDFS archive and audit from temporal-20261109. Reuse original1500train/700val/1400test; exclude all original4200entities from new2000entity confirmation cohort in original last chronological window. Select by SHA256(compaction42:+entity), no labels. Entire traces, purge boundary crossings. Confirmation is new source rows in same installation/time regime, not independent dataset.",
+  "fingerprints": "Save data_registration.json with archive, old input, new entity and snapshot hashes before any model fitting.",
+  "features": "Normalized Content only. Same last12prior+current for plain, repeat and phrase. Relative times exact, current last, identifiers remain external metadata. Full prefix counts and counters available to suitable baselines. No severity/component/gold template/labels in representation. No general numeric masking safety or privacy guarantee.",
+  "formats": {
+    "plain": "Existing temporal serialize: normalized repeated text and relative seconds.",
+    "repeat": "Self-contained repeated-event dictionary; consecutive equal events grouped, with all exact offsets. Choose original plain text if candidate is not shorter in characters.",
+    "phrase": "Repeat representation plus deterministic greedy2/3event phrase codebook mined on train snapshots only, min5occurrences, top32 by frequency times character length, stable lexical tiebreak. All used phrase/event definitions included in each prompt; exact offsets retained. Same character-length fallback. Unknown events literal; no dropping rare events."
+  },
+  "codebook_learning": "No labels; train snapshots only, immutable codebook content hash. No test-driven grammar changes. Model inputs include all required definitions, no external dictionary assumed in frozen model memory.",
+  "methods": [
+    "majority",
+    "word/charTFIDF current line",
+    "event count and1-3gram logistic",
+    "counter ExtraTrees",
+    "normal Markov",
+    "word TFIDF each rendered history",
+    "MiniLM each rendered history",
+    "decoder each history depth6/18/30 last/mean",
+    "shuffled-label event-count control"
+  ],
+  "grid": {
+    "C": [
+      0.1,
+      1,
+      10
+    ],
+    "threshold": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "decoder_depth": [
+      6,
+      18,
+      30
+    ],
+    "decoder_pooling": [
+      "last",
+      "mean"
+    ],
+    "tree_depth": [
+      6,
+      null
+    ],
+    "tree_estimators": 100
+  },
+  "fit": "Frozen backbones; balanced logistic heads max_iter2000 seed42, both prefix10/complete train snapshots per-entity total weight1; vectorizers train-only. Original temporal implementation reused for matched baselines. Markov normal train additive1 with validation-quantile threshold; scores not calibrated probabilities.",
+  "selection": "C/threshold maximize validation complete macroF1, enumeration ties. Per-format decoder shallowest within .01 of best validation F1, then highest F1/pooling. Full30last control each format. Primary compaction comparison at fixed6last as well as per-format selected depth; separate speed effect of representation from depth selection.",
+  "evaluation": "Old test exploratory. Fresh confirmation cohort untouched until heads/configurations locked; archive all candidate predictions, threshold choices and losing depths. Primary completed-trace macroF1, accuracy, AP, class prevalence, both class recalls/confusions. Event10 diagnostic excludes shorter traces. Retrospective end boundary; no incident onset or early-alert-delay claim.",
+  "performance": {
+    "CPU_threads": 4,
+    "precision": "FP32",
+    "max_tokens": 384,
+    "truncation": "left",
+    "harvest_batch": 32,
+    "profile_batch": 16,
+    "profile_rows": 128,
+    "repeats": 3,
+    "singletons": 32,
+    "scope": "Fresh process per method/device; identical confirmation snapshots. Include deterministic envelope creation and metadata JSON serialization, vectorization/tokenization/pooling/head. Exclude raw parsing/entity-store replay/loading/training/queues; measure codec separately too. GPU synchronize; CPU time is not energy. Record raw timings, RSS, model size, software, input token distributions incl definitions and truncation."
+  },
+  "confirm_rule": "Report paired entity bootstrap1000seed42 on confirmation, fixed fitted models. A practical no-loss claim requires lower95% bound on compact-minus-plain macroF1 >= -.01 at fixed6last AND CPU-time reduction; otherwise describe as unconfirmed tradeoff. No general superiority claim over established baselines.",
+  "expanded_history": "Not a predictive experiment in this registration. Same event coverage first; token savings do not prove larger-context benefit.",
+  "improvement_loop": "Sample normal/rare/uncertain/disagreement cases; LLM may propose rules, codebooks or labels for offline evaluation; deterministic runtime uses frozen version. No live LLM self-modification, unattended promotion or unverified pseudo-label training implemented.",
+  "privacy": "Future requirement: PII fields need a one-way privacy-preserving pseudonymization scheme, preferably keyed and scoped (e.g. HMAC) rather than unsalted hashes of low-entropy values. Alias equality needed for routing/joins. Key management, retention and protected reidentification mapping require design. Not implemented in this prototype, per user request.",
+  "stopping_rule": "Finish fixed formats/grids, score confirmation once after selections, profile controls and selected methods, run invariants and evidence checks. Do not refine after inspecting confirmation; record failures. No backbone weight updates or learned online summaries."
+}

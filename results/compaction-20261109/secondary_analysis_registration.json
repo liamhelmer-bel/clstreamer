@@ -1,0 +1,6 @@
+{
+  "registered_utc": "2026-11-09T20:28:26.569700+00:00",
+  "phase": "after historical repetition results, before confirmation scoring",
+  "addition": "Secondary fixed6mean comparisons and live CPU profiles for all three already registered/fitted format/pooling heads. No new training/configuration/grammar candidate. Primary six-block last-pooling no-loss criterion is unchanged.",
+  "motivation": "Historical repetition improves6mean macroF1 .766836 to .954784 but worsens6last .894364 to .860904; report interaction and distinguish rare-event reweighting from temporal reasoning."
+}

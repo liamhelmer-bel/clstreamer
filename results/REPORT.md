@@ -1,6 +1,11 @@
 # Prototype evaluation
 
-**Latest:** [Entity-aware temporal replay](temporal-20261109/REPORT.md) tests
+**Latest:** [Deterministic context compaction](compaction-20261109/REPORT.md)
+compares plain history, repetition encoding and train-only event phrases on
+matched source windows, with a fresh entity cohort and preprocessing-inclusive
+CPU/GPU profiles. PII pseudonymization is documented as required future work.
+
+**Previous:** [Entity-aware temporal replay](temporal-20261109/REPORT.md) tests
 causal block histories on chronological HDFS trace samples against line, count,
 sequence, GRU and transformer controls. Recent-event features lead; no decoder
 advantage or effective early detector is established.

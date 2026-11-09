@@ -1,0 +1,78 @@
+{
+  "recorded_utc": "2026-11-09T20:48:00.986811+00:00",
+  "cpu_tests": {
+    "passed": 35,
+    "skipped": 2,
+    "receipt": "tests_cpu.log"
+  },
+  "rocm_tests": {
+    "passed": 37,
+    "warnings": 1,
+    "receipt": "tests_rocm.log",
+    "warning": "AMD experimental attention backend"
+  },
+  "streaming_receipt": "streaming_verification.json",
+  "evidence_receipt": "evidence_verification.json",
+  "registered_hashes_unchanged": true,
+  "methods_reconciled": 32,
+  "candidate_probability_arrays_checked": 87,
+  "profiles_reconciled": 24,
+  "fresh_entities": 2000,
+  "fresh_anomalies": 28,
+  "fresh_source_rows": 33498,
+  "overlap_previous_entities": 0,
+  "overlap_previous_source_rows": 0,
+  "primary_no_loss_plus_cpu_criterion": "not established; paired F1 lower bound -0.030316 below -0.01, despite CPU reduction",
+  "pii_protection": "Future requirement documented; intentionally not implemented at this stage. Metadata can retain identifiers.",
+  "limitations": [
+    "Same previously inspected installation/time regime; not external generalization.",
+    "Oracle complete-trace closure; event-ten diagnostic excludes 20 of 28 fresh anomalies.",
+    "Prepared-window performance excludes raw parsing, replay and full-prefix feature accumulation.",
+    "Mean-pooling diagnostics were added after historical results, before confirmation; primary comparison unchanged.",
+    "Tree/Markov metrics reconciled; internal grids not independently refitted.",
+    "Static quality delta includes accepted CLI duplication and new orchestration complexity; not a clean gate.",
+    "No autonomous LLM optimizer, online weight updates, longer-history predictive evaluation or privacy transform."
+  ],
+  "source_sha256": {
+    "src/clstreamer/compaction_study.py": "7f11ea46a3315c5f3c86f1af13b70b8ccfdbc62365a77915f452eef96d7123af",
+    "src/clstreamer/compaction_profile.py": "a2cabd387106e8f4bdc7bb8bc5f0d3cd5a8deb9b3ceeada93d908b38c4d0b8ac",
+    "src/clstreamer/compaction.py": "4be74b907bff4c2b7cb9b44656afd6bab40b28910dd589f0bbc20fa62d9672bc",
+    "src/clstreamer/compaction_verify.py": "081176779cf260ab6c1503714ca4a0d513b5df3199e6a66f5bbd67bf10b29435",
+    "src/clstreamer/temporal_stream.py": "1412b82864810cb7adf6b711158e487eef804ecc6967209fda02b596f01158b1",
+    "src/clstreamer/temporal_snapshots.py": "25aa115a73a1b400125fa891fc16d7dc1a4e5b2711c1bfa4b6764b0b27e3c938",
+    "tests/test_compaction.py": "bdb1ee6122b0ff03975ddc050026b43825686be5591617ee3d7b987ad70b515d",
+    "scripts/profile-compaction.sh": "adbaefd6f2637dd829d82c099d78cd50f0499a50abcc8a814ff9914ad3374073",
+    "scripts/smoke-compaction.py": "9c089d4e80f238fd00e5f154d56e6722598f3eb9d91941b1d5a1b94f8ffbc7ba",
+    "scripts/report-compaction.py": "66babe015193736d58ae6cce6f9195f25f94236d65f92a52b47fbf9aa27dcd7b",
+    "scripts/prepare-compaction.py": "74ff78aa5e6aeb82ea6322b9b11bbbb624c4489549b37946bfe0cfdc3c63bfe5"
+  },
+  "final_checks": {
+    "ontology_validation": {
+      "exit_code": 0,
+      "receipt": "ontology_validation.log"
+    },
+    "compileall": {
+      "exit_code": 0,
+      "scope": "src/clstreamer, test_compaction and preparation/report/smoke scripts"
+    },
+    "git_diff_cached_check": {
+      "exit_code": 0,
+      "receipt": "diff_check.log"
+    },
+    "ripwire_quality_delta": {
+      "exit_code": 2,
+      "receipt": "quality_delta.xml",
+      "review": "code_review.md",
+      "accepted": "118-token simple CLI clone in registered experiment runner; new-symbol orchestration findings retained"
+    },
+    "ripwire_change_context": {
+      "exit_code": 0,
+      "receipt": "change_context.xml"
+    }
+  },
+  "nonpredictive_corrections": [
+    "Derived canonical timestamp manifest repairs mixed audit serialization units without changing model inputs.",
+    "Initial ontology validation rejected a directory as an evidence source; replaced with profile_manifest.json and revalidated.",
+    "Generated SVG trailing whitespace stripped before final diff check."
+  ]
+}

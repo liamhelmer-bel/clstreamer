@@ -1,0 +1,98 @@
+[
+  {
+    "method": "word_line",
+    "device": "cpu"
+  },
+  {
+    "method": "char_line",
+    "device": "cpu"
+  },
+  {
+    "method": "event_counts",
+    "device": "cpu"
+  },
+  {
+    "method": "event_sequence",
+    "device": "cpu"
+  },
+  {
+    "method": "counters",
+    "device": "cpu"
+  },
+  {
+    "method": "word_plain",
+    "device": "cpu"
+  },
+  {
+    "method": "word_repeat",
+    "device": "cpu"
+  },
+  {
+    "method": "word_phrase",
+    "device": "cpu"
+  },
+  {
+    "method": "minilm_plain_d0_mean",
+    "device": "cpu"
+  },
+  {
+    "method": "minilm_repeat_d0_mean",
+    "device": "cpu"
+  },
+  {
+    "method": "minilm_phrase_d0_mean",
+    "device": "cpu"
+  },
+  {
+    "method": "decoder_plain_d6_last",
+    "device": "cpu"
+  },
+  {
+    "method": "decoder_repeat_d6_last",
+    "device": "cpu"
+  },
+  {
+    "method": "decoder_phrase_d6_last",
+    "device": "cpu"
+  },
+  {
+    "method": "decoder_plain_d6_mean",
+    "device": "cpu"
+  },
+  {
+    "method": "decoder_repeat_d6_mean",
+    "device": "cpu"
+  },
+  {
+    "method": "decoder_phrase_d6_mean",
+    "device": "cpu"
+  },
+  {
+    "method": "decoder_plain_d30_last",
+    "device": "cpu"
+  },
+  {
+    "method": "codec_decoder_plain",
+    "device": "cpu"
+  },
+  {
+    "method": "codec_decoder_repeat",
+    "device": "cpu"
+  },
+  {
+    "method": "codec_decoder_phrase",
+    "device": "cpu"
+  },
+  {
+    "method": "decoder_plain_d6_last",
+    "device": "cuda"
+  },
+  {
+    "method": "decoder_repeat_d6_mean",
+    "device": "cuda"
+  },
+  {
+    "method": "decoder_phrase_d6_mean",
+    "device": "cuda"
+  }
+]
